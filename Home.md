@@ -18,6 +18,8 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 
 ---
 
+<!-- screenshot: Dashboard-Übersicht -->
+
 ## Auf einen Blick
 
 - **Ausgangsrechnungen** erstellen, als PDF ausgeben, per E-Mail versenden

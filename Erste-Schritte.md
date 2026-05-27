@@ -29,6 +29,8 @@ chmod +x RechnungsFee_*.AppImage
 
 Beim ersten Start öffnet sich der Setup-Wizard (4 Schritte):
 
+<!-- screenshot: Setup-Wizard Schritt 1 (Unternehmensdaten) -->
+
 ### Schritt 1 – Unternehmensdaten
 Name, Adresse, Steuernummer/USt-ID. Pflichtfelder für die Rechnung.
 

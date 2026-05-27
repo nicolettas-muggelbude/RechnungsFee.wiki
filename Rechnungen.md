@@ -6,6 +6,8 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 
 ## Ausgangsrechnung erstellen
 
+<!-- screenshot: Ausgangsrechnung Formular mit ausgefüllten Positionen -->
+
 1. **Rechnungen → Ausgang → „+ Neu"**
 2. Felder ausfüllen:
 
@@ -41,6 +43,8 @@ In der Beschreibungsspalte kann über die Suche ein Artikel aus dem Artikelstamm
 
 ## Rechnung importieren (PDF / ZUGFeRD / XRechnung)
 
+<!-- screenshot: Import-Workflow mit amber-markierten Feldern -->
+
 1. **„Importieren"** klicken → Datei wählen
 2. RechnungsFee erkennt automatisch: Lieferant, Datum, Betrag, Positionen, USt
 3. Erkannte Felder werden vorausgefüllt (amber markiert = niedrige Konfidenz → prüfen)
@@ -66,6 +70,9 @@ Mehrere Zahlungen auf eine Rechnung möglich. Der Restbetrag wird automatisch be
 ---
 
 ## Skonto
+
+<!-- screenshot: ZahlungsDialog mit grüner Skonto-Hinweis-Box -->
+<!-- screenshot: PDF-Ausschnitt mit Skonto-Zeile und zwei QR-Codes -->
 
 Wenn auf der Rechnung Skonto hinterlegt ist und das Zahlungsdatum **innerhalb der Skonto-Frist** liegt, erscheint im Zahlungs-Dialog eine **grüne Hinweis-Box**:
 
