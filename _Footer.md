@@ -1,0 +1,1 @@
+[🏠 Startseite](Home) · [Releases](https://github.com/nicolettas-muggelbude/RechnungsFee/releases) · [Issue melden](https://github.com/nicolettas-muggelbude/RechnungsFee/issues) · [Quellcode](https://github.com/nicolettas-muggelbude/RechnungsFee)
