@@ -103,7 +103,24 @@ In der Rechnungsdetailansicht:
 
 ## Storno
 
-Ausgangsrechnung → **„Stornieren"** → Stornorechnung wird automatisch angelegt (negative Beträge, GoBD-konform). Original bleibt unveränderlich.
+1. Rechnung öffnen → **„Stornieren"**
+2. Begründung auswählen:
+
+| Schnellauswahl | Beschreibung |
+|----------------|-------------|
+| Doppelt ausgestellt | Rechnung wurde versehentlich zweimal erstellt |
+| Falsche Adresse | Empfänger oder Rechnungsadresse war falsch |
+| Kundenwiderspruch | Kunde hat die Rechnung reklamiert oder storniert |
+| Sonstiges… | Freitexteingabe |
+
+3. **„Stornieren"** – der Button ist erst aktiv wenn eine Begründung gewählt wurde.
+
+**Was passiert im Hintergrund:**
+- Die Rechnung wird als `Storniert` markiert und ist nicht mehr bearbeitbar
+- Hat die Rechnung bereits gebuchte Zahlungen, werden automatisch **GoBD-konforme Gegenbuchungen** im Journal erstellt
+- Die Begründung erscheint in der Journal-Buchung und im Rechnungs-Detail
+
+> **Hinweis:** Ein Storno ist **irreversibel**. Die ursprüngliche Rechnung bleibt im System erhalten (GoBD-Anforderung).
 
 ---
 
