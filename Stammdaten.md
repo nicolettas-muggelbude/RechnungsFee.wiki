@@ -37,16 +37,53 @@ Gleiche Felder wie Kunden, zusätzlich:
 
 Erreichbar über **Stammdaten → Artikel**.
 
-Artikelstamm für Schnellauswahl in Rechnungspositionen.
+Artikelstamm für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen und Fremdleistungen werden gemeinsam verwaltet und über den **Typ** unterschieden.
+
+### Typen
+
+| Typ | Bedeutung | Besondere Felder |
+|-----|-----------|-----------------|
+| **Artikel** | Handelsware, physische Produkte | EK-Preis, Hersteller, Artikelcode, **Warengruppe** |
+| **Dienstleistung** | Eigene Leistungen | **Servicegruppe** |
+| **Fremdleistung** | Zugekaufte Leistungen (Subunternehmer) | EK-Preis, Lieferant (Pflicht), **Fremdleistungsgruppe** |
+
+### Felder
 
 | Feld | Hinweis |
 |------|---------|
 | Artikelnummer | Wird automatisch vergeben (`ART-####`) |
-| Bezeichnung | Erscheint als Positions-Beschreibung |
-| Einheit | z. B. Stück, Stunden, Pauschal |
-| VK-Netto | Verkaufspreis netto |
-| VK-Brutto | Verkaufspreis brutto (wird aus Netto berechnet) |
+| Bezeichnung | Erscheint als Positions-Beschreibung auf der Rechnung |
+| Einheit | z. B. Stück, Stunde, Pauschal – oder Freitext |
 | USt-Satz | Steuersatz für diesen Artikel |
+| VK-Netto / VK-Brutto | Verkaufspreis – Netto und Brutto werden gegenseitig berechnet |
+| EK-Netto / EK-Brutto | Einkaufspreis (nur Artikel + Fremdleistung) |
+| Lieferant | Verknüpfung mit Lieferantenstamm (bei Fremdleistung Pflicht) |
+| Hersteller / Artikelcode | Herstellerangaben (nur Artikel) |
+| Beschreibung | Langer Freitext – erscheint nicht automatisch auf der Rechnung |
+| Warengruppe / Servicegruppe / Fremdleistungsgruppe | Zuordnung zu einer Gruppe – siehe unten |
+
+### Gruppen (Warengruppe, Servicegruppe, Fremdleistungsgruppe)
+
+Artikel können Gruppen zugeordnet werden. Gruppen sind je Typ getrennt:
+
+- **Artikel** → Warengruppen (z. B. „IT-Hardware", „Büromaterial")
+- **Dienstleistung** → Servicegruppen (z. B. „IT-Beratung", „Schulung")
+- **Fremdleistung** → Fremdleistungsgruppen (z. B. „Subunternehmer", „Fremdmontage")
+
+**Gruppen verwalten:** Button **„Gruppen"** oben rechts auf der Artikelseite öffnet das Verwaltungs-Modal.
+
+| Aktion | Beschreibung |
+|--------|-------------|
+| Anlegen | Name eingeben → **„Anlegen"** |
+| Umbenennen | ✎-Symbol – Umbenennung gilt sofort für alle zugeordneten Artikel |
+| Deaktivieren | ⊘-Symbol – Gruppe verschwindet aus dem Dropdown, Zuordnungen bleiben erhalten |
+| Löschen | 🗑-Symbol – nur möglich wenn kein Artikel die Gruppe verwendet |
+
+> **Hinweis:** Gruppen haben keine direkte buchhalterische Funktion. Sie dienen der Übersicht und ermöglichen spätere Auswertungen nach Artikel-Kategorien.
+
+### Artikel deaktivieren
+
+Über **„Als inaktiv markieren"** im Detail-Panel. Inaktive Artikel erscheinen nicht mehr im Rechnungsformular, bleiben aber in bestehenden Rechnungen erhalten.
 
 ---
 
