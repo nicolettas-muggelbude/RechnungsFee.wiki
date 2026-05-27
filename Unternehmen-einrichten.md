@@ -1,0 +1,73 @@
+# Unternehmen einrichten
+
+Erreichbar über **Einstellungen → Unternehmen** in der Seitenleiste.
+
+---
+
+## Stammdaten
+
+| Feld | Hinweis |
+|------|---------|
+| Firmenname / Vor- und Nachname | Erscheint auf Rechnungen und im Briefkopf |
+| Adresse | Straße, PLZ, Ort |
+| Steuernummer | Format je Finanzamt (z. B. `12/345/67890`) |
+| USt-ID | Nur wenn vorhanden (z. B. `DE123456789`) |
+| E-Mail, Telefon | Optional, erscheint im Rechnungs-Footer |
+| Berufsbezeichnung | Optional (z. B. „Grafikdesignerin") |
+
+---
+
+## §19 UStG – Kleinunternehmer
+
+Checkbox **„Kleinunternehmer §19 UStG"** aktivieren wenn der Jahresumsatz unter dem Freibetrag liegt.
+
+Effekt:
+- Alle USt-Sätze werden auf 0% gesperrt
+- Auf Rechnungen erscheint der gesetzliche Hinweis „Gemäß §19 UStG wird keine Umsatzsteuer berechnet"
+- Keine USt-Zeilen in der Summenberechnung
+
+---
+
+## Bankverbindung & Giro-Code
+
+| Feld | Hinweis |
+|------|---------|
+| IBAN | Pflicht für Zahlungshinweis auf der Rechnung |
+| BIC | Optional, empfohlen für internationale Überweisungen |
+| Bank | Name der Bank (erscheint auf Rechnung) |
+| **Giro-Code aktiv** | QR-Code auf Ausgangsrechnungen einblenden |
+
+Mit aktivem Giro-Code erscheint auf offenen Ausgangsrechnungen ein EPC-QR-Code (GiroCode). Wenn Skonto gesetzt ist, werden automatisch **zwei QR-Codes** nebeneinander gedruckt – links der Skonto-Betrag mit Frist, rechts der Vollbetrag.
+
+---
+
+## Standard-Zahlungsziel & Skonto
+
+| Feld | Bedeutung |
+|------|-----------|
+| Standard-Zahlungsziel | Tage bis Fälligkeit (Vorgabe für neue Rechnungen, z. B. `14`) |
+| Standard-Skonto % | Rabatt bei frühzeitiger Zahlung, z. B. `2` für 2% |
+| Standard-Skonto-Frist | Tage ab Rechnungsdatum, innerhalb derer Skonto gilt, z. B. `7` |
+
+Diese Werte werden als Vorschlag in neue Rechnungen übernommen. Pro Kunde und pro Rechnung überschreibbar (→ [Stammdaten: Kunden](Stammdaten) / [Rechnungen](Rechnungen)).
+
+---
+
+## PDF-Vorlage
+
+| Vorlage | Design |
+|---------|--------|
+| Vorlage 0 (Standard) | DIN 5008, grau, klassisches Layout |
+| Vorlage 1 | Grün, mit Datum-Spalte, Bezahldaten-Block |
+
+---
+
+## Logo
+
+Bild hochladen (PNG/JPG, max. empfohlen 300×100 px). Erscheint oben links auf der Rechnung.
+
+---
+
+## Digitale Unterschrift
+
+Bild der Unterschrift hochladen und **„Unterschrift auf Rechnung drucken"** aktivieren → erscheint unterhalb der Notizen.

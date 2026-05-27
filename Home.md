@@ -1,1 +1,32 @@
-Welcome to the RechnungsFee wiki!
+# RechnungsFee – Handbuch
+
+RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Kleinunternehmer und Vereine.
+
+---
+
+## Inhaltsverzeichnis
+
+| Thema | Inhalt |
+|-------|--------|
+| [Erste Schritte](Erste-Schritte) | Installation, Setup-Wizard, erster Start |
+| [Unternehmen einrichten](Unternehmen-einrichten) | Stammdaten, IBAN, Logo, PDF-Vorlage, Skonto-Standard |
+| [Rechnungen](Rechnungen) | Ausgangs- und Eingangsrechnungen, Zahlung, Skonto, Import |
+| [Journal & Buchungen](Journal-und-Buchungen) | Manuelle Buchungen, Tagesabschluss |
+| [Stammdaten](Stammdaten) | Kunden, Lieferanten, Artikel, Kategorien |
+| [Auswertungen & Export](Auswertungen-und-Export) | EÜR, Anlage EKS, GoBD-Export |
+| [Häufige Fragen](Haeufige-Fragen) | FAQ, bekannte Probleme |
+
+---
+
+## Auf einen Blick
+
+- **Ausgangsrechnungen** erstellen, als PDF ausgeben, per E-Mail versenden
+- **Eingangsrechnungen** erfassen oder direkt aus ZUGFeRD / XRechnung / PDF importieren
+- **Journal** für manuelle Einnahmen und Ausgaben (GoBD-konform, unveränderlich nach Tagesabschluss)
+- **§19 UStG** – Kleinunternehmer-Modus wird automatisch berücksichtigt
+- **Skonto** – auf Rechnung ausweisen, zwei Giro-Codes (Skonto-Betrag + Vollbetrag)
+- **Anlage EKS** – Einkommenserklärung für Bürgergeld/Jobcenter direkt als PDF
+
+---
+
+> Aktuelle Version: [Releases](https://github.com/nicolettas-muggelbude/RechnungsFee/releases) | Fragen & Fehler: [Issues](https://github.com/nicolettas-muggelbude/RechnungsFee/issues)
