@@ -152,6 +152,16 @@ Kategorien steuern die steuerliche Zuordnung jeder Buchung.
 ### SKR03 / SKR04
 Jede Kategorie hat ein DATEV-Konto (SKR03 und SKR04). Die Standardwerte entsprechen dem DATEV-Kontenrahmen 2026. Anpassen: Kategorie öffnen → Kontonummer eingeben → **„Speichern"**. Reset auf Standard: **„Zurücksetzen"**.
 
+### Beschreibung / Verwendungshinweis
+
+Jede Kategorie kann eine **Beschreibung** haben. Der Text erscheint als Hinweis im Buchungsformular – direkt neben der Kategorieauswahl – und hilft dabei, die richtige Kategorie zu wählen ohne den DATEV-Kontenrahmen auswendig kennen zu müssen.
+
+Die mitgelieferten Kategorien haben bereits Beschreibungen. Beispiel:
+
+> **Fahrtkosten (km-Pauschale)** – *„Fahrten mit eigenem PKW zur Pauschalrate (0,30 €/km). Alternativ: tatsächliche Kfz-Kosten unter ‚Kfz-Kosten'. Nicht für Bahn, Bus oder Taxi."*
+
+Beschreibung anpassen: Kategorie öffnen → Textfeld **„Beschreibung"** bearbeiten → **„Speichern"**.
+
 ### Eigene Kategorien
 **„+ Kategorie"** → Name, Kontenart, USt-Satz, SKR03/04-Konto eingeben.
 
