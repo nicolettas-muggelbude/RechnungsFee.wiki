@@ -81,6 +81,56 @@ Artikel können Gruppen zugeordnet werden. Gruppen sind je Typ getrennt:
 
 > **Hinweis:** Gruppen haben keine direkte buchhalterische Funktion. Sie dienen der Übersicht und ermöglichen spätere Auswertungen nach Artikel-Kategorien.
 
+### Differenzbesteuerung §25a UStG
+
+Die Differenzbesteuerung gilt für den gewerblichen Handel mit **Gebrauchtgegenständen**, die ohne Umsatzsteuer eingekauft wurden (z. B. von Privatpersonen, anderen §25a-Händlern oder aus dem Ausland ohne USt-Ausweis). Typische Branchen: Gebrauchtwarenhandel, Antiquitäten, Gebrauchtelektronik, KfZ-Handel.
+
+**Checkbox „Differenzbesteuerung §25a UStG"** beim Anlegen oder Bearbeiten eines Artikels aktivieren.
+
+Wenn aktiviert, verhält sich der Artikel so:
+
+| Eigenschaft | Regelbesteuerung | §25a Differenzbesteuerung |
+|-------------|-----------------|--------------------------|
+| USt auf Rechnung | Separat ausgewiesen (z. B. 19%) | **Nicht** ausgewiesen (gesetzlich verboten) |
+| Verkaufspreis | Netto + USt = Brutto | Rechnungspreis = Brutto = Netto |
+| USt-Spalte auf Rechnung | `19 %` | `§25a` |
+| Buchung im Journal | Erlös + USt-Gegenkonto | Erlös, kein USt-Gegenkonto (0%) |
+| Einkaufspreis (EK) | Mit USt (Brutto/Netto) | Ankaufspreis ohne USt |
+
+#### Felder bei §25a
+
+| Feld | Hinweis |
+|------|---------|
+| Verkaufspreis | Der Rechnungspreis – enthält die Margensteuer eingebettet (nicht aufgedruckt) |
+| Ankaufspreis | Was du für den Gegenstand bezahlt hast – typischerweise von einer Privatperson ohne USt |
+| Steuersatz | Wird ausgeblendet – kein gesonderter Ausweis |
+
+#### Margenberechnung
+
+Im Formular und im Detailpanel wird die Marge live berechnet, sobald VK und EK eingetragen sind:
+
+> **Beispiel:** EK 100 €, VK 200 €  
+> Marge: 100,00 €  
+> USt auf Marge (19/119): 15,97 €  
+> Netto-Marge: 84,03 €
+
+Die tatsächlich geschuldete Umsatzsteuer (Margensteuer) wird **nicht im Journal** ausgewiesen – sie fließt in die USt-Voranmeldung unter „Differenzbesteuerung §25a UStG".
+
+#### Gemischte Rechnungen
+
+Eine Rechnung kann reguläre und §25a-Positionen enthalten. Jede Position trägt das Flag individuell. Auf der Rechnung erscheint dann:
+- Reguläre Positionen: `19 %` / `7 %` in der USt-Spalte
+- §25a-Positionen: `§25a`
+- Pflichthinweis unter dem Summenblock: *„Sonderregelung nach § 25a UStG: Für gekennzeichnete Positionen gilt die Differenzbesteuerung …"*
+
+#### Artikel-Schnellauswahl in Rechnungen
+
+Beim Eintippen in der Positionsbeschreibung erscheinen §25a-Artikel mit einem **orangenen `§25a`-Badge**. Nach der Auswahl wird automatisch USt-Satz 0 gesetzt und der Brutto-VK eingetragen.
+
+> **Steuerlicher Hinweis:** §25a UStG ist eine Option, keine Pflicht. Voraussetzung: Du bist **kein Kleinunternehmer** und hast die Gegenstände ohne Vorsteuerabzug erworben. Im Zweifel Steuerberater fragen.
+
+---
+
 ### Artikel deaktivieren
 
 Über **„Als inaktiv markieren"** im Detail-Panel. Inaktive Artikel erscheinen nicht mehr im Rechnungsformular, bleiben aber in bestehenden Rechnungen erhalten.

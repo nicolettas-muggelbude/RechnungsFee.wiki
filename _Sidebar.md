@@ -10,8 +10,10 @@
 
 **Arbeiten**
 - [Rechnungen](Rechnungen)
+  - [Gutschriften](Rechnungen#gutschriften)
 - [Journal & Buchungen](Journal-und-Buchungen)
 - [Stammdaten](Stammdaten)
+  - [§25a Differenzbesteuerung](Stammdaten#differenzbesteuerung-25a-ustg)
 
 **Auswertungen**
 - [Auswertungen & Export](Auswertungen-und-Export)

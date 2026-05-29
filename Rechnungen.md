@@ -31,6 +31,10 @@ Der Umschalter oberhalb der Positionstabelle wechselt zwischen:
 ### Artikel-Schnellauswahl
 In der Beschreibungsspalte kann über die Suche ein Artikel aus dem Artikelstamm ausgewählt werden – Preis und USt-Satz werden automatisch übernommen.
 
+Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orangenen `§25a`-Badge** gekennzeichnet. Nach der Auswahl wird automatisch `§25a` in der USt-Spalte angezeigt statt eines Prozentsatzes.
+
+→ Mehr zur §25a-Einrichtung: [Stammdaten → Differenzbesteuerung §25a UStG](Stammdaten#differenzbesteuerung-25a-ustg)
+
 ---
 
 ## Eingangsrechnung erfassen
@@ -121,6 +125,71 @@ In der Rechnungsdetailansicht:
 - Die Begründung erscheint in der Journal-Buchung und im Rechnungs-Detail
 
 > **Hinweis:** Ein Storno ist **irreversibel**. Die ursprüngliche Rechnung bleibt im System erhalten (GoBD-Anforderung).
+
+---
+
+## Gutschriften
+
+Eine Gutschrift korrigiert oder erstattet eine bereits ausgestellte **Ausgangsrechnung** – vollständig oder teilweise.
+
+### Gutschrift erstellen
+
+1. Finalisierte Ausgangsrechnung öffnen
+2. **„Gutschrift erstellen"** klicken
+3. RechnungsFee legt automatisch an:
+   - Eigene Gutschrift-Nummer (`GS-YY####`)
+   - Alle Positionen der Originalrechnung mit **negativen Mengen** (spiegelt die Rechnung)
+   - Status: **Entwurf** – noch bearbeitbar
+4. Im Entwurf kannst du Positionen anpassen (z. B. nur einzelne Positionen gutschreiben)
+5. **„Finalisieren"** → Gutschrift ist unveränderlich und kann erstattet werden
+
+> **Betragslimit:** Die Summe aller Gutschriften zu einer Rechnung darf den Original-Bruttobetrag nicht überschreiten. RechnungsFee prüft das beim Speichern und Finalisieren.
+
+### Rückerstattung buchen
+
+Nach dem Finalisieren:
+
+1. Gutschrift öffnen → **„Rückerstattung buchen"**
+2. Betrag, Datum, Zahlungsart wählen
+3. **„Bestätigen"**
+
+Die Gutschrift wechselt auf `bezahlt`. Erst jetzt gilt sie als vollständig abgeschlossen.
+
+**Buchung im Journal:** Die Rückerstattung erscheint als **Einnahme mit negativem Betrag** (= Erlösminderung in der EÜR). Dies ist die korrekte Darstellung: die ursprüngliche Einnahme wird gemindert.
+
+### PDF der Gutschrift
+
+Das PDF-Deckblatt zeigt **„Gutschrift"** statt „Rechnung" und enthält einen Hinweis auf die Originalrechnung:
+
+> *„Gutschrift zu Rechnung RE-260042"*
+
+Vor der Rückerstattung kann nur eine **Vorschau** geöffnet werden (kein `ausgegeben`-Flag). Das endgültige PDF steht erst nach der Buchung der Rückerstattung zur Verfügung.
+
+### Teilgutschrift
+
+Statt alle Positionen zu übernehmen, kannst du im Entwurf einzelne Positionen löschen oder Mengen anpassen. Beispiel: Rechnung über 3 Positionen → Gutschrift nur für Position 2.
+
+Das Betragslimit gilt auch für Teilgutschriften: mehrere Teilgutschriften zur selben Rechnung dürfen in Summe den Originalbrutto nicht überschreiten.
+
+### Gutschrift stornieren
+
+Wenn eine Gutschrift fehlerhaft ist, kann sie (solange finalisiert und noch nicht erstattet) storniert werden:
+
+1. Gutschrift öffnen → **„Stornieren"**
+2. Begründung angeben
+3. War die Gutschrift bereits erstattet, werden GoBD-konforme Gegenbuchungen im Journal angelegt (die Erlösminderung wird rückgängig gemacht)
+
+Nach dem Storno kann eine neue Gutschrift zur gleichen Rechnung erstellt werden.
+
+### Übersicht: Gutschrift vs. Storno
+
+| | Gutschrift | Storno |
+|---|---|---|
+| **Zweck** | Geld an den Kunden zurück | Rechnung ungültig machen |
+| **Neue Nummer** | Ja (`GS-...`) | Nein (Original wird markiert) |
+| **Rückerstattung** | Wird separat gebucht | Automatische Gegenbuchung |
+| **Teilweise möglich** | Ja | Nein (immer vollständig) |
+| **Typischer Anlass** | Reklamation, Rabatt im Nachhinein | Doppelt ausgestellt, falsche Adresse |
 
 ---
 
