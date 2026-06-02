@@ -45,17 +45,40 @@ Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orang
 
 ---
 
-## Rechnung importieren (PDF / ZUGFeRD / XRechnung)
+## Rechnung importieren (PDF / ZUGFeRD / XRechnung / Scan)
 
 <!-- screenshot: Import-Workflow mit amber-markierten Feldern -->
 
-1. **„Importieren"** klicken → Datei wählen
+1. **„Importieren"** klicken → Datei wählen (PDF, XML oder Foto)
 2. RechnungsFee erkennt automatisch: Lieferant, Datum, Betrag, Positionen, USt
 3. Erkannte Felder werden vorausgefüllt (amber markiert = niedrige Konfidenz → prüfen)
 4. Originaldatei wird automatisch als Beleganhang gespeichert
 5. **„Rechnung erstellen"** zum Speichern
 
-Unterstützte Formate: ZUGFeRD, XRechnung (UBL/CII), PDF (Texterkennung), POS-Kassenbons
+### Unterstützte Formate
+
+| Format | Erkennung | Hinweis |
+|--------|-----------|---------|
+| **ZUGFeRD / Factur-X** | ✅ Vollautomatisch | Strukturierte E-Rechnung im PDF eingebettet |
+| **XRechnung (UBL/CII)** | ✅ Vollautomatisch | XML-Datei direkt importieren |
+| **PDF (maschinenlesbar)** | ✅ Automatisch | Texterkennung aus PDF-Textlayer |
+| **PDF (gescannt) / Foto** | ✅ Mit Tesseract OCR | Kassenbons, Handy-Fotos, eingescannte Rechnungen |
+| **POS-Kassenbon** | ✅ Automatisch | Erkennt Kassenbon-Layout (Beleg-Nr., USt-Tabelle) |
+
+### OCR für gescannte Belege und Kassenbons
+
+Kassenbons, Handy-Fotos und eingescannte Rechnungen enthalten keinen digitalen Text – RechnungsFee nutzt dafür **Tesseract OCR**, um den Text zu erkennen.
+
+**Tesseract muss einmalig installiert sein** (wird beim Erststart geprüft):
+
+| Betriebssystem | Installation |
+|----------------|-------------|
+| 🪟 **Windows** | Automatisch durch den Installer |
+| 🐧 **Linux (install.sh)** | Wird beim Installationsskript angeboten |
+| 🐧 **Linux (manuell)** | `sudo apt install tesseract-ocr tesseract-ocr-deu` |
+| 🍎 **macOS** | `brew install tesseract tesseract-lang` |
+
+Fehlt Tesseract, erscheint im Import-Dialog ein Hinweis mit dem passenden Installationsbefehl. Alle anderen Formate (ZUGFeRD, maschinenlesbare PDFs) funktionieren ohne Tesseract.
 
 ---
 

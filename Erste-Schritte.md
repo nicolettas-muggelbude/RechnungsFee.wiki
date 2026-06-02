@@ -6,22 +6,46 @@
 1. Installer `RechnungsFee_x.x.x_x64-setup.exe` herunterladen und ausführen
 2. App über das Startmenü starten
 
+> **OCR für gescannte Belege (Kassenbons, Fotos):** Der Installer richtet Tesseract OCR automatisch ein – kein weiterer Schritt nötig.
+
 ### Linux
-Schnellinstallation per Skript:
+Schnellinstallation per Skript (empfohlen):
 ```bash
 curl -fsSL https://github.com/nicolettas-muggelbude/RechnungsFee/releases/latest/download/install-linux.sh | bash
 ```
+Das Skript prüft alle Abhängigkeiten und bietet an, **Tesseract OCR** (für gescannte Kassenbons und Rechnungsfotos) gleich mitzuinstallieren.
+
 Oder AppImage manuell herunterladen, ausführbar machen und starten:
 ```bash
 chmod +x RechnungsFee_*.AppImage
 ./RechnungsFee_*.AppImage
 ```
 
+> **OCR nachinstallieren** (falls AppImage ohne `install-linux.sh` gestartet):
+> ```bash
+> # Ubuntu / Debian / Mint
+> sudo apt install tesseract-ocr tesseract-ocr-deu
+>
+> # Fedora / RHEL
+> sudo dnf install tesseract tesseract-langpack-deu
+>
+> # Arch / Manjaro
+> sudo pacman -S tesseract tesseract-data-deu
+> ```
+> Nach der Installation muss RechnungsFee neu gestartet werden.
+
 ### macOS (Apple Silicon)
 1. DMG herunterladen und öffnen
 2. App in den Programme-Ordner ziehen
 3. Beim ersten Start: **Rechtsklick → Öffnen** (Gatekeeper-Bypass, da nicht signiert)
    Oder im Terminal: `xattr -cr /Applications/RechnungsFee.app`
+
+> **OCR für gescannte Belege (Kassenbons, Fotos):** Tesseract OCR muss einmalig nachinstalliert werden.
+> ```bash
+> # Homebrew installieren falls noch nicht vorhanden: https://brew.sh
+> brew install tesseract tesseract-lang
+> ```
+> Nach der Installation muss RechnungsFee neu gestartet werden.
 
 ---
 
