@@ -11,6 +11,7 @@
 **Arbeiten**
 - [Rechnungen](Rechnungen)
   - [Gutschriften](Rechnungen#gutschriften)
+  - [Belege scannen & OCR](Belege-scannen-und-OCR)
 - [Journal & Buchungen](Journal-und-Buchungen)
 - [Stammdaten](Stammdaten)
   - [§25a Differenzbesteuerung](Stammdaten#differenzbesteuerung-25a-ustg)

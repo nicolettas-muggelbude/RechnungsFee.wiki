@@ -80,6 +80,8 @@ Kassenbons, Handy-Fotos und eingescannte Rechnungen enthalten keinen digitalen T
 
 Fehlt Tesseract, erscheint im Import-Dialog ein Hinweis mit dem passenden Installationsbefehl. Alle anderen Formate (ZUGFeRD, maschinenlesbare PDFs) funktionieren ohne Tesseract.
 
+→ Tipps für bessere Scan-Ergebnisse: [Belege scannen & OCR](Belege-scannen-und-OCR)
+
 ---
 
 ## Zahlung buchen

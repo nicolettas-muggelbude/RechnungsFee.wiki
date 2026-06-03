@@ -11,6 +11,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 | [Erste Schritte](Erste-Schritte) | Installation, Setup-Wizard, erster Start |
 | [Unternehmen einrichten](Unternehmen-einrichten) | Stammdaten, IBAN, Logo, PDF-Vorlage, Skonto-Standard |
 | [Rechnungen](Rechnungen) | Ausgangs- und Eingangsrechnungen, Zahlung, Skonto, Import |
+| [Belege scannen & OCR](Belege-scannen-und-OCR) | Scanner-Einstellungen, DPI, Graustufen, Kassenbons, Handy-Fotos |
 | [Journal & Buchungen](Journal-und-Buchungen) | Manuelle Buchungen, Tagesabschluss |
 | [Stammdaten](Stammdaten) | Kunden, Lieferanten, Artikel, Kategorien |
 | [Auswertungen & Export](Auswertungen-und-Export) | EÜR, Anlage EKS, GoBD-Export |
