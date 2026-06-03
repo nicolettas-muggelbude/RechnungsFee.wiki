@@ -11,7 +11,7 @@ Diese Seite erklärt, mit welchen Einstellungen du die besten Ergebnisse bekomms
 | Einstellung | Empfehlung |
 |-------------|-----------|
 | **Auflösung (DPI)** | **300 DPI** für Rechnungen auf A4 · **600 DPI** für Kassenbons & Thermopapier |
-| **Farbmodus** | **Graustufen** – in fast allen Fällen besser als Farbe oder reines S/W |
+| **Farbmodus** | **S/W** für frische Kassenbons (Hintergrund wird weggeschnitten) · **Graustufen** für verblasste Belege und Handy-Fotos · Farbe bringt nichts |
 | **Dateiformat** | **PDF** (bevorzugt) · PNG · JPEG nur mit hoher Qualität (≥ 80 %) |
 | **Ausrichtung** | Gerade, kein Schräglauf |
 | **Kontrast** | Automatisch oder leicht erhöht – kein Überstrahlen |
@@ -36,26 +36,40 @@ OCR braucht ausreichend Pixel pro Buchstaben. Zu wenige → die Zeichen werden v
 
 ## Farbmodus
 
-Deine Vermutung stimmt: **Farbe bringt bei Texterkennung nichts** – der OCR-Algorithmus arbeitet mit Helligkeitswerten, nicht mit Farbe.
+**Farbe bringt bei Texterkennung nichts** – der OCR-Algorithmus arbeitet mit Helligkeitswerten, nicht mit Farbe. Die entscheidende Frage ist S/W vs. Graustufen.
 
-### Graustufen (empfohlen)
-- Erfasst feine Kontrast-Abstufungen, besonders wichtig bei **verblasstem Thermopapier**
-- Vergibt kein Information durch hartes Schwellenwert-Zuschneiden
-- Datei kleiner als Farbe, mehr Information als reines S/W
-- **Beste Wahl für fast alle Belege**
+### Schwarz/Weiß (1 Bit) – oft die beste Wahl für Kassenbons
 
-### Schwarz/Weiß (1 Bit)
+Beim S/W-Scan legt der Scanner einen **Schwellenwert** an: alles über dem Schwellenwert wird weiß, alles darunter schwarz. Das hat einen entscheidenden Vorteil:
+
+- **Farbiger oder grauer Hintergrund wird weggeschnitten** – typisch bei Thermopapier-Kassenbons (blaugrauer Untergrund): nach dem S/W-Scan weißer Hintergrund, schwarzer Text → maximaler Kontrast für OCR
+- Tesseract bekommt bereits binäre Eingabe und muss nicht selbst nachbinarisieren
 - Sehr kleine Dateien, schnell
-- Funktioniert gut bei **frisch gedruckten Rechnungen** auf weißem Papier mit schwarzem Toner
-- Risiko: Verblasste Stellen (Thermopapier, Tintenstrahl) werden weiß abgeschnitten → Zeichen fehlen
-- Nur empfehlenswert wenn Druck frisch und klar ist
+
+**Risiko:** Ist der Druck verblasst (Text nur noch hellgrau), kann der Schwellenwert Text und Hintergrund gemeinsam zu „weiß" machen → Zeichen verschwinden. Dieses Risiko gilt besonders für **alte Kassenbons**.
+
+### Graustufen – besser bei verblasstem Druck und ungleichmäßiger Beleuchtung
+
+- Erhält feine Helligkeitsabstufungen
+- Tesseract wendet intern **adaptives Thresholding** (Otsu-Methode) an – ermittelt den optimalen Schwellenwert lokal, nicht global
+- Besser wenn der Kontrast zwischen Text und Hintergrund gering ist (verblasstes Thermopapier, Handy-Foto mit Schatten)
+- Datei kleiner als Farbe, aber größer als S/W
+
+**Nachteil:** Ein farbiger oder grauer Untergrund bleibt als Graufläche erhalten – Tesseract muss diesen selbst herausrechnen.
 
 ### Farbe (RGB/CMYK)
 - Datei 3× bis 6× größer als Graustufen
 - **Kein OCR-Vorteil** – Tesseract rechnet intern auf Graustufen um
 - Sinnvoll nur wenn der Scan auch visuell als Farbdokument archiviert werden soll (z. B. Briefköpfe mit Logo)
 
-**Fazit:** Graustufen ist der sichere Mittelweg für alle Fälle.
+### Empfehlung nach Dokument
+
+| Dokument | Empfehlung |
+|----------|-----------|
+| Frischer Kassenbon, Thermopapier (ggf. farbiger Hintergrund) | **S/W** – Hintergrund wird weggeschnitten, maximaler Kontrast |
+| Verblasster Kassenbon, alter Beleg | **Graustufen** – Text bleibt als Graufläche erhalten, Tesseract erkennt ihn noch |
+| A4-Rechnung, weißes Papier, klarer Druck | **S/W** oder Graustufen – gleichwertig |
+| Handy-Foto, ungleichmäßige Beleuchtung | **Graustufen** – adaptives Threshold von Tesseract kompensiert Schatten |
 
 ---
 
@@ -65,7 +79,8 @@ Thermopapier-Kassenbons sind besonders anfällig:
 
 - **Verblassen** schon nach wenigen Monaten, schneller durch Licht und Wärme
 - **Scan so früh wie möglich** – im Zweifel noch am Kauftag
-- **Graustufen statt S/W** – feine Grautöne des verblassten Drucks bleiben erhalten
+- **Frischer Bon:** S/W scannen – der farbige/graue Thermopapier-Hintergrund wird zu reinem Weiß, Text zu reinem Schwarz → maximaler Kontrast
+- **Alter, verblasster Bon:** Graustufen – der schwach erkennbare Text bleibt als Graufläche erhalten statt zusammen mit dem Hintergrund wegzufallen
 - **600 DPI** – die Schrift auf Kassenbons ist oft kleiner als 8 pt
 - Bon vor dem Scan **glatt legen** – Knicke werfen Schatten auf den Text
 - Keine direkte Sonneneinstrahlung vor dem Scan (beschleunigt das Verblassen)
