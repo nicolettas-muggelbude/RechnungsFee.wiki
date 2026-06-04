@@ -15,6 +15,8 @@ Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalend
 | `kunden.csv` | Kundenstammdaten |
 | `lieferanten.csv` | Lieferantenstammdaten |
 | `tagesabschluesse.csv` | Kassenabschlüsse |
+| `belege.csv` | Index aller angehängten Belege mit SHA256-Prüfsumme |
+| `belege/` | Die zugehörigen Dateien (PDF/A wenn verfügbar, sonst Original) |
 | `prüfbericht.pdf` | Übersicht mit Summen und Validierungsergebnis |
 
 **Verwendung:** Für Steuerberater, Betriebsprüfung oder eigene Archivierung. Jährlich exportieren und sicher aufbewahren (GoBD: 10 Jahre Aufbewahrungspflicht).

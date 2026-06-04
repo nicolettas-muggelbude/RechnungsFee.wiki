@@ -224,3 +224,16 @@ An Eingangsrechnungen kann ein Beleg (PDF, JPG, PNG) angehängt werden:
 - Drag & Drop auf die Rechnung oder **„Beleg hochladen"**
 - **„Beleg öffnen"** → Inline-Viewer
 - SHA256-Hash wird gespeichert (GoBD-Anforderung)
+
+### PDF/A-Archivierung
+
+Sobald du einen Beleg anhängst, erstellt RechnungsFee automatisch eine **PDF/A-3-Version** – ein genormtes Langzeitarchiv-Format, das garantiert, dass die Datei auch in 10 Jahren noch geöffnet werden kann.
+
+Wenn die Archivdatei bereit ist, erscheint unter dem Dateinamen der Link **„✓ PDF/A-3 (GoBD-Archiv)"**. Ein Klick öffnet diese Version.
+
+| Dateityp | PDF/A wann verfügbar |
+|----------|----------------------|
+| ZUGFeRD / XRechnung | sofort (sind bereits PDF/A-3) |
+| Normales PDF, Scan, Foto | kurz nach dem Upload, im Hintergrund |
+
+Die Originalversion bleibt immer erhalten und ist weiterhin über den Dateinamen erreichbar.
