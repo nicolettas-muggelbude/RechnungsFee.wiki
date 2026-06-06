@@ -114,7 +114,7 @@ Im Formular und im Detailpanel wird die Marge live berechnet, sobald VK und EK e
 > USt auf Marge (19/119): 15,97 €  
 > Netto-Marge: 84,03 €
 
-Die tatsächlich geschuldete Umsatzsteuer (Margensteuer) wird **nicht im Journal** ausgewiesen – sie fließt in die USt-Voranmeldung unter „Differenzbesteuerung §25a UStG".
+Ab v0.3 wird die Buchung im Journal korrekt aufgeteilt: Die USt wird nur auf die **Brutto-Marge** (VK_brutto − EK_netto × Menge) berechnet, nicht auf den vollen Verkaufspreis. Die Marge fließt automatisch in die UStVA unter KZ 81 (19 %) bzw. KZ 86 (7 %) ein – kein manueller Eintrag nötig.
 
 #### Gemischte Rechnungen
 
