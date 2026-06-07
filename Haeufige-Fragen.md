@@ -34,7 +34,7 @@ Wenn auf der Rechnung Skonto hinterlegt ist, erscheinen zwei QR-Codes: links der
 ## Lieferscheine
 
 **Wo aktiviere ich Lieferscheine?**
-Unter **Einstellungen → Unternehmen** → Abschnitt „Lieferscheine" → Checkbox aktivieren. Danach erscheint der Tab „Lieferscheine" im Rechnungsbereich.
+Unter **Einstellungen → Unternehmen** → Abschnitt „Lieferscheine" → Checkbox aktivieren. Danach erscheint **„Lieferscheine"** als eigener Menüpunkt in der Sidebar.
 
 **Wie unterscheidet sich ein Lieferschein von einer Rechnung?**
 Ein Lieferschein enthält **keine Preise** – nur Beschreibung, Menge und Einheit. Er dokumentiert die Übergabe von Waren und wird nachträglich mit einer Rechnung verknüpft.

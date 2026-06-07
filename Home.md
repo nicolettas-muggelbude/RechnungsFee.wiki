@@ -11,10 +11,11 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 | [Erste Schritte](Erste-Schritte) | Installation, Setup-Wizard, erster Start |
 | [Unternehmen einrichten](Unternehmen-einrichten) | Stammdaten, IBAN, Logo, PDF-Vorlage, Skonto-Standard |
 | [Rechnungen](Rechnungen) | Ausgangs- und Eingangsrechnungen, Zahlung, Skonto, Import |
+| [Lieferscheine](Rechnungen#lieferscheine) | Lieferschein erstellen, Einzel- und Sammelrechnung |
 | [Belege scannen & OCR](Belege-scannen-und-OCR) | Scanner-Einstellungen, DPI, Graustufen, Kassenbons, Handy-Fotos |
 | [Journal & Buchungen](Journal-und-Buchungen) | Manuelle Buchungen, Tagesabschluss |
-| [Stammdaten](Stammdaten) | Kunden, Lieferanten, Artikel, Kategorien |
-| [Auswertungen & Export](Auswertungen-und-Export) | EÜR, Anlage EKS, GoBD-Export |
+| [Stammdaten](Stammdaten) | Kunden, Lieferanten, Artikel |
+| [Auswertungen & Export](Auswertungen-und-Export) | EÜR, UStVA, ZM, Anlage EKS, GoBD-Export |
 | [Häufige Fragen](Haeufige-Fragen) | FAQ, bekannte Probleme |
 
 ---
@@ -25,7 +26,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 
 - **Ausgangsrechnungen** erstellen, als PDF ausgeben, per E-Mail versenden
 - **Eingangsrechnungen** erfassen oder direkt aus ZUGFeRD / XRechnung / PDF importieren
-- **Lieferscheine** – ohne Preisausweis; direkt → Einzelrechnung oder Sammelrechnung aus mehreren Lieferscheinen
+- **Lieferscheine** – eigener Bereich; ohne Preisausweis; direkt → Einzelrechnung oder Sammelrechnung aus mehreren Lieferscheinen
 - **Journal** für manuelle Einnahmen und Ausgaben (GoBD-konform, unveränderlich nach Tagesabschluss)
 - **§19 UStG** – Kleinunternehmer-Modus wird automatisch berücksichtigt
 - **Skonto** – auf Rechnung ausweisen, zwei Giro-Codes (Skonto-Betrag + Vollbetrag)

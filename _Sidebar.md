@@ -8,21 +8,28 @@
 - [Erste Schritte](Erste-Schritte)
 - [Unternehmen einrichten](Unternehmen-einrichten)
 
-**Arbeiten**
+**Fakturierung**
 - [Rechnungen](Rechnungen)
-  - [Lieferscheine](Rechnungen#lieferscheine)
   - [Gutschriften](Rechnungen#gutschriften)
-  - [Belege scannen & OCR](Belege-scannen-und-OCR)
+- [Lieferscheine](Rechnungen#lieferscheine)
+  - [Sammelrechnung](Rechnungen#sammelrechnung)
+- [Belege scannen & OCR](Belege-scannen-und-OCR)
+
+**Buchhaltung**
 - [Journal & Buchungen](Journal-und-Buchungen)
+
+**Stammdaten & Einstellungen**
 - [Stammdaten](Stammdaten)
-  - [Lieferadressen](Stammdaten#lieferadressen)
+  - [Kunden & Lieferadressen](Stammdaten#lieferadressen)
   - [§25a Differenzbesteuerung](Stammdaten#differenzbesteuerung-25a-ustg)
 
-**Auswertungen**
+**Auswertung**
 - [Auswertungen & Export](Auswertungen-und-Export)
-  - [EÜR – Einnahmen-Überschuss-Rechnung](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
-  - [UStVA – Umsatzsteuer-Voranmeldung](Auswertungen-und-Export#ustva-umsatzsteuer-voranmeldung)
+  - [EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
+  - [UStVA](Auswertungen-und-Export#ustva-umsatzsteuer-voranmeldung)
   - [ZM – Zusammenfassende Meldung](Auswertungen-und-Export#zm--zusammenfassende-meldung-18a-ustg)
+  - [EKS – Anlage EKS](Auswertungen-und-Export#anlage-eks-einkommenserklärung-für-selbstständige)
+  - [GoBD-Export](Auswertungen-und-Export#goBD-Export)
 
 ---
 

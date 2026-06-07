@@ -222,11 +222,11 @@ Nach dem Storno kann eine neue Gutschrift zur gleichen Rechnung erstellt werden.
 
 Lieferscheine dokumentieren die Übergabe von Waren oder die Erbringung einer Leistung – **ohne Preisausweis**. Sie werden anschließend mit einer Rechnung verknüpft.
 
-> **Voraussetzung:** Lieferscheine müssen unter **Einstellungen → Unternehmen → „Lieferscheine aktivieren"** eingeschaltet werden. Danach erscheint der Tab **„Lieferscheine"** im Rechnungsbereich.
+> **Voraussetzung:** Lieferscheine müssen unter **Einstellungen → Unternehmen → „Lieferscheine aktivieren"** eingeschaltet werden. Danach erscheint **„Lieferscheine"** als eigener Menüpunkt in der Sidebar.
 
 ### Lieferschein erstellen
 
-1. **Rechnungen → Lieferscheine → „+ Neuer Lieferschein"**
+1. **Lieferscheine → „+ Neuer Lieferschein"**
 2. Felder ausfüllen:
 
 | Feld | Hinweis |
@@ -281,7 +281,7 @@ Im Rechnungs-Detail erscheint danach ein Button mit der Lieferscheinnummer (z. B
 
 Mehrere Lieferscheine desselben Kunden lassen sich zu einer einzigen Rechnung zusammenfassen:
 
-1. Tab **„Lieferscheine"** öffnen
+1. **Lieferscheine** in der Sidebar öffnen
 2. Gewünschte Lieferscheine per Checkbox markieren (nur nicht-abgerechnete sind wählbar)
 3. **„Sammelrechnung erstellen →"** klicken
 4. Leistungszeitraum prüfen – wird aus frühestem und spätestem Lieferschein-Datum vorbelegt

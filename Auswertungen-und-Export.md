@@ -4,7 +4,7 @@
 
 ## GoBD-Export
 
-Erreichbar über **Exporte → GoBD-Export**.
+Erreichbar über **Auswertung → GoBD-Export**.
 
 Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalenderjahr:
 
@@ -42,7 +42,7 @@ Wenn noch keine Buchungen für den Zeitraum vorliegen: Hochrechnung aus dem Vorj
 
 ## EÜR (Einnahmen-Überschuss-Rechnung)
 
-Erreichbar über **Exporte → EÜR**.
+Erreichbar über **Auswertung → EÜR**.
 
 RechnungsFee berechnet die EÜR automatisch aus dem Journal und stellt sie als **Anzeigehilfe** bereit – zum Übertragen in ELSTER oder zur Weitergabe an den Steuerberater.
 
@@ -89,7 +89,7 @@ Die Abschreibungsberechnung (AfA) ist für eine spätere Version geplant.
 
 ### Workflow
 
-1. **Exporte → EÜR** öffnen, Wirtschaftsjahr wählen
+1. **Auswertung → EÜR** öffnen, Wirtschaftsjahr wählen
 2. Ergebnis prüfen – insbesondere Zeile 15 und 48
 3. PDF speichern (Dokumentation / Steuerberater)
 4. Werte in **ELSTER → Einkommensteuererklärung → Anlage EÜR** übertragen
@@ -100,7 +100,7 @@ Die Abschreibungsberechnung (AfA) ist für eine spätere Version geplant.
 
 ## UStVA (Umsatzsteuer-Voranmeldung)
 
-Erreichbar über **Exporte → UStVA**.
+Erreichbar über **Auswertung → UStVA**.
 
 RechnungsFee berechnet alle Voranmeldungs-Kennziffern automatisch aus dem Journal und stellt sie als **Anzeigehilfe** bereit – zum manuellen Eintragen ins [ELSTER-Portal](https://www.elster.de).
 
@@ -144,7 +144,7 @@ Bei Rechnungen mit §25a-Positionen (Gebrauchtwarenhandel) wird die USt nur auf 
 
 ## ZM – Zusammenfassende Meldung (§18a UStG)
 
-Erreichbar über **Exporte → ZM** – erscheint nur wenn eine Meldung fällig ist.
+Erreichbar über **Auswertung → ZM** – erscheint nur wenn innergemeinschaftliche Buchungen existieren.
 
 > **Kleinunternehmer §19 UStG:** Von der ZM befreit – der Bereich ist ausgeblendet.
 
@@ -159,7 +159,7 @@ Die Zusammenfassende Meldung ist eine gesetzliche Meldepflicht für Unternehmer,
 | **unter 50.000 €** | quartalsweise | 25. des Folgemonats nach Quartalsende |
 | **50.000 € oder mehr** | monatlich | 25. des Folgemonats |
 
-RechnungsFee zeigt automatisch einen **Hinweis im Dashboard** und in den **Exporten**, sobald eine Meldung für das abgelaufene Quartal noch aussteht.
+RechnungsFee zeigt automatisch einen **Hinweis im Dashboard**, sobald eine Meldung für das abgelaufene Quartal noch aussteht.
 
 ### Was wird gemeldet?
 
@@ -172,7 +172,7 @@ RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land
 
 ### Workflow
 
-1. **Dashboard-Hinweis** anklicken oder **Exporte → ZM** öffnen
+1. **Dashboard-Hinweis** anklicken oder **Auswertung → ZM** öffnen
 2. Zeitraum (Quartal oder Monat) wählen → **„Berechnen"**
 3. Tabelle prüfen: Land, USt-IdNr., Kennzeichen, Betrag
 4. [ELSTER-Portal](https://www.elster.de) öffnen → **„Zusammenfassende Meldung"** → Werte eintragen → absenden
