@@ -70,4 +70,22 @@ Bild hochladen (PNG/JPG, max. empfohlen 300×100 px). Erscheint oben links auf d
 
 ## Digitale Unterschrift
 
-Bild der Unterschrift hochladen und **„Unterschrift auf Rechnung drucken"** aktivieren → erscheint unterhalb der Notizen.
+Einmal hinterlegen – erscheint dann automatisch auf Ausgangsrechnungen.
+
+**„Unterschrift auf Rechnungen anzeigen"** aktivieren, damit sie auf PDF-Rechnungen unterhalb der Notizen erscheint.
+
+### Unterschrift hinterlegen
+
+Zwei Möglichkeiten:
+
+**✏️ Zeichnen** – direkt im Browser mit Maus, Trackpad oder Touchscreen. Die Zeichenfläche ist groß genug für eine echte Unterschrift.
+
+**📁 Datei hochladen** – JPG, PNG oder WebP hochladen, z.B. eine eingescannte Unterschrift. Klick auf die gestrichelte Zone öffnet den Datei-Dialog, eine Vorschau erscheint sofort.
+
+### Unterschrift sichern
+
+Der **⬇ Speichern**-Button lädt die hinterlegte Unterschrift als `unterschrift.png` herunter. Sinnvoll als Backup – bei einer Neuinstallation auf einem anderen Rechner einfach über den Upload-Tab wieder einspielen.
+
+### Entfernen
+
+**„Entfernen"** löscht die Unterschrift aus der Datenbank. Sie erscheint dann nicht mehr auf neuen Rechnungen.
