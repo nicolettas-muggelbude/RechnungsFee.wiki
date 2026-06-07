@@ -42,9 +42,59 @@ Wenn noch keine Buchungen für den Zeitraum vorliegen: Hochrechnung aus dem Vorj
 
 ## EÜR (Einnahmen-Überschuss-Rechnung)
 
-> Noch in Entwicklung – geplant für v0.4
+Erreichbar über **Exporte → EÜR**.
 
-Die EÜR summiert alle Einnahmen und Ausgaben nach den Zeilen der **Anlage EÜR 2025** (Finanzamt-Formular). Kontonummern und EÜR-Zeilennummern sind bereits in allen Standardkategorien hinterlegt.
+RechnungsFee berechnet die EÜR automatisch aus dem Journal und stellt sie als **Anzeigehilfe** bereit – zum Übertragen in ELSTER oder zur Weitergabe an den Steuerberater.
+
+### Grundprinzip
+
+Die EÜR basiert auf dem **Ist-Versteuerungsprinzip (Zuflussprinzip)**: Es zählt das Datum der tatsächlichen Zahlung, nicht das Rechnungsdatum. Das Journal speichert genau dieses Datum – die EÜR ist damit direkt aus den Buchungen ableitbar.
+
+### Jahresauswahl
+
+Wirtschaftsjahr auswählen → die EÜR wird sofort berechnet. Standard: letztes abgeschlossenes Jahr.
+
+### Aufbau
+
+| Abschnitt | Inhalt |
+|-----------|--------|
+| **A – Betriebseinnahmen** | Zeile 12 ff. · Umsätze, vereinnahmte USt (Z.15), USt-Erstattungen (Z.16) |
+| **B – Betriebsausgaben** | Zeile 27 ff. · Wareneinkauf, Löhne, Miete, Telefon, Kfz-Kosten, Vorsteuer (Z.48) u.a. |
+| **Gewinn / Verlust (Z.75)** | Summe A − Summe B |
+
+Nur Zeilen mit Betrag ≠ 0 werden angezeigt.
+
+### Besonderheiten
+
+**Zeile 15 – Vereinnahmte Umsatzsteuer**  
+Wird automatisch aus dem `ust_betrag` aller Einnahmen-Buchungen summiert. Für Kleinunternehmer §19 immer 0.
+
+**Zeile 48 – Abziehbare Vorsteuer**  
+Wird automatisch aus dem `vorsteuer_betrag` aller Ausgaben-Buchungen summiert. Bewirtungskosten sind bereits mit 70 % berücksichtigt.
+
+**km-Pauschale (Zeile 70)**  
+Fahrtkosten Privat-PKW (0,30 €/km) sind direkt in den betreffenden Journal-Buchungen enthalten und fließen automatisch in Zeile 70 ein.
+
+### Anlage AVEUR (Abschreibungen)
+
+Anlagegüter wie KFZ-Kauf, EDV oder Maschinen sind **nicht** in der EÜR enthalten – sie erscheinen stattdessen als Hinweis:
+
+> „Anlagezugänge 2026: 3.400,00 € – bitte Anlage AVEUR separat ausfüllen."
+
+Die Abschreibungsberechnung (AfA) ist für eine spätere Version geplant.
+
+### PDF-Export
+
+**„📄 PDF"** → Anzeigehilfe mit allen Zeilen, Summen und Gewinn/Verlust zum Ausdrucken oder als Beilage für den Steuerberater.
+
+### Workflow
+
+1. **Exporte → EÜR** öffnen, Wirtschaftsjahr wählen
+2. Ergebnis prüfen – insbesondere Zeile 15 und 48
+3. PDF speichern (Dokumentation / Steuerberater)
+4. Werte in **ELSTER → Einkommensteuererklärung → Anlage EÜR** übertragen
+
+> **Hinweis:** Dieses Dokument ist eine Anzeigehilfe. RechnungsFee übernimmt keine Haftung für die steuerliche Richtigkeit – im Zweifel Steuerberater konsultieren.
 
 ---
 

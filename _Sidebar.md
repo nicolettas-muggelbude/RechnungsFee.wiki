@@ -18,6 +18,8 @@
 
 **Auswertungen**
 - [Auswertungen & Export](Auswertungen-und-Export)
+  - [EÜR – Einnahmen-Überschuss-Rechnung](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
+  - [UStVA – Umsatzsteuer-Voranmeldung](Auswertungen-und-Export#ustva-umsatzsteuer-voranmeldung)
   - [ZM – Zusammenfassende Meldung](Auswertungen-und-Export#zm--zusammenfassende-meldung-18a-ustg)
 
 ---
