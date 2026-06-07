@@ -9,6 +9,8 @@
 - [Unternehmen einrichten](Unternehmen-einrichten)
 
 **Fakturierung**
+- [Angebote](Angebote)
+  - [Dokumentenpakete](Angebote#dokumentenpakete)
 - [Rechnungen](Rechnungen)
   - [Gutschriften](Rechnungen#gutschriften)
 - [Lieferscheine](Rechnungen#lieferscheine)

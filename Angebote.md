@@ -1,0 +1,112 @@
+# Angebote
+
+Angebote sind unverbindliche Preisangebote an Kunden. Aus einem bestätigten Angebot lässt sich direkt eine Rechnung oder ein Lieferschein erstellen.
+
+> **Voraussetzung:** Angebote müssen unter **Einstellungen → Unternehmen → „Angebote aktivieren"** eingeschaltet werden. Danach erscheint **„Angebote"** als eigener Menüpunkt in der Sidebar.
+
+---
+
+## Angebot erstellen
+
+1. **Angebote → „+ Neues Angebot"**
+2. Felder ausfüllen:
+
+| Feld | Hinweis |
+|------|---------|
+| Angebotsnummer | Wird automatisch vergeben (`ANG-YY####`) |
+| Datum | Angebotsdatum |
+| Gültig bis | Ablaufdatum – abgelaufene Angebote werden in der Liste rot markiert |
+| Kunde | Aus Kundenliste wählen oder frei eingeben |
+| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, USt-Satz |
+| Dokumentenpaket | Optional – Anhänge wie AGB, DSE, LV beifügen (→ [Dokumentenpakete](#dokumentenpakete)) |
+| Notizen | Erscheinen auf dem PDF |
+
+3. **„Entwurf speichern"** oder **„Angebot erstellen"**
+
+---
+
+## Status
+
+Jedes Angebot hat einen Status der den Verlauf abbildet:
+
+| Status | Bedeutung |
+|--------|-----------|
+| **Offen** | Angebot wurde versendet, Entscheidung ausstehend |
+| **Bestätigt** | Kunde hat das Angebot angenommen |
+| **Abgelehnt** | Kunde hat abgelehnt |
+| **Abgelaufen** | Gültigkeitsdatum überschritten, keine Entscheidung |
+
+Status setzen: Angebot im Detail-Panel öffnen → Status-Buttons in der Aktionsleiste klicken.
+
+> **Wichtig:** Rechnung und Lieferschein können nur bei Status **„Bestätigt"** erstellt werden.
+
+---
+
+## PDF erstellen & versenden
+
+In der Angebots-Detailansicht:
+
+| Aktion | Beschreibung |
+|--------|-------------|
+| **PDF** | PDF öffnen / herunterladen |
+| **Kopie** | PDF mit „KOPIE"-Stempel |
+| **E-Mail** | E-Mail-Client öffnen mit Angebot und ggf. Dokumentenpaket-Anhängen |
+
+Das Angebots-PDF hat das gleiche Layout wie eine Ausgangsrechnung, zeigt jedoch **„Angebot"** als Dokumententyp und das Gültigkeitsdatum.
+
+---
+
+## Rechnung aus Angebot erstellen
+
+Sobald der Kunde das Angebot bestätigt hat:
+
+1. Angebot öffnen → Status auf **„Bestätigt"** setzen
+2. **„→ Rechnung"** klicken
+3. RechnungsFee legt eine Ausgangsrechnung (Entwurf) mit allen Positionen des Angebots an
+4. Die Rechnung öffnet sich direkt zur Bearbeitung
+
+Nach der Erstellung zeigt der Button die **Rechnungsnummer** als Link (z. B. `→ RE-260042`). Ein Klick öffnet die verknüpfte Rechnung.
+
+---
+
+## Lieferschein aus Angebot erstellen
+
+Wenn die Ware erst geliefert werden soll bevor eine Rechnung gestellt wird:
+
+1. Angebot öffnen → Status auf **„Bestätigt"** setzen
+2. **„→ Lieferschein"** klicken
+3. RechnungsFee legt einen Lieferschein mit allen Positionen an (ohne Preise)
+
+Nach der Erstellung zeigt der Button die **Lieferscheinnummer** als Link (z. B. `→ LS-260007`). Ein Klick öffnet den Lieferschein.
+
+> Der **„→ Rechnung"**-Button ist ausgegraut solange ein Lieferschein zu diesem Angebot existiert. Die Rechnung wird dann aus dem Lieferschein heraus erstellt (→ [Lieferscheine](Rechnungen#lieferscheine)).
+
+> **Voraussetzung:** Lieferscheine müssen unter **Einstellungen → Unternehmen** aktiviert sein.
+
+---
+
+## Dokumentenpakete
+
+Dokumentenpakete bündeln wiederkehrende Anhänge (z. B. AGB, Datenschutzerklärung, Leistungsverzeichnis) die Angeboten beigelegt werden.
+
+### Dokumentenpaket anlegen
+
+1. **Stammdaten → Dokumentenpakete → „+ Neues Paket"**
+2. Name vergeben (z. B. „Standard-AGB 2026")
+3. Dateien hochladen (PDF oder Bild):
+   - Drag & Drop oder **„Datei hinzufügen"**
+   - Jede Datei bekommt eine Bezeichnung (z. B. „Allgemeine Geschäftsbedingungen")
+   - Reihenfolge per Drag & Drop ändern
+4. **„Speichern"**
+
+### Dokumentenpaket einem Angebot zuweisen
+
+Im Angebots-Formular: Feld **„Dokumentenpaket"** → Paket aus der Dropdown-Liste wählen.
+
+Beim **E-Mail-Versand** werden alle Dateien des Pakets automatisch als zusätzliche Anhänge angehängt (neben dem Angebots-PDF).
+
+### Pakete verwalten
+
+Dokumentenpakete sind unter **Stammdaten → Dokumentenpakete** einsehbar. Bestehende Pakete können bearbeitet (Dateien hinzufügen/entfernen/umbenennen), deaktiviert oder gelöscht werden.
+
+> Pakete die einem Angebot zugewiesen sind, können nicht gelöscht werden.

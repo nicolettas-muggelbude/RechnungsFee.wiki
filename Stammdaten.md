@@ -197,5 +197,6 @@ Steuert Präfixe und Zähler für automatisch vergebene Nummern:
 | Ausgangsrechnung | `RE-YY####` | RE-260001 |
 | Eingangsrechnung | `ER-YY####` | ER-260001 |
 | Gutschrift | `GS-YY####` | GS-260001 |
+| Angebot | `ANG-YY####` | ANG-260001 |
 | Lieferschein | `LS-YY####` | LS-260001 |
 | Journal | `KB-YYYYMMDD-NNN` | KB-20260527-001 |
