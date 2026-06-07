@@ -18,6 +18,7 @@
 
 **Auswertungen**
 - [Auswertungen & Export](Auswertungen-und-Export)
+  - [ZM – Zusammenfassende Meldung](Auswertungen-und-Export#zm--zusammenfassende-meldung-18a-ustg)
 
 ---
 

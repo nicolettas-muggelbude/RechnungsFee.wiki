@@ -92,6 +92,49 @@ Bei Rechnungen mit §25a-Positionen (Gebrauchtwarenhandel) wird die USt nur auf 
 
 ---
 
+## ZM – Zusammenfassende Meldung (§18a UStG)
+
+Erreichbar über **Exporte → ZM** – erscheint nur wenn eine Meldung fällig ist.
+
+> **Kleinunternehmer §19 UStG:** Von der ZM befreit – der Bereich ist ausgeblendet.
+
+### Was ist die ZM?
+
+Die Zusammenfassende Meldung ist eine gesetzliche Meldepflicht für Unternehmer, die innergemeinschaftliche Lieferungen oder Dienstleistungen in andere EU-Länder erbringen. Sie wird beim **Bundeszentralamt für Steuern (BZSt)** über ELSTER eingereicht.
+
+### Wann ist sie fällig?
+
+| ig. Lieferungen im Quartal | Rhythmus | Frist |
+|----------------------------|----------|-------|
+| **unter 50.000 €** | quartalsweise | 25. des Folgemonats nach Quartalsende |
+| **50.000 € oder mehr** | monatlich | 25. des Folgemonats |
+
+RechnungsFee zeigt automatisch einen **Hinweis im Dashboard** und in den **Exporten**, sobald eine Meldung für das abgelaufene Quartal noch aussteht.
+
+### Was wird gemeldet?
+
+| Kennzeichen | Bedeutung |
+|-------------|-----------|
+| **L** | Innergemeinschaftliche Lieferung (steuerfreie Warenlieferung an EU-Unternehmer mit gültiger USt-IdNr.) |
+| **D** | Innergemeinschaftliche Dienstleistung nach §13b Abs. 1 UStG (z.B. Google Ads, AWS aus EU) |
+
+RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land**.
+
+### Workflow
+
+1. **Dashboard-Hinweis** anklicken oder **Exporte → ZM** öffnen
+2. Zeitraum (Quartal oder Monat) wählen → **„Berechnen"**
+3. Tabelle prüfen: Land, USt-IdNr., Kennzeichen, Betrag
+4. [ELSTER-Portal](https://www.elster.de) öffnen → **„Zusammenfassende Meldung"** → Werte eintragen → absenden
+
+### Hinweise
+
+- Die USt-IdNr. des Empfängers muss im **Kundenstamm** hinterlegt sein, damit sie in der ZM erscheint
+- Lieferungen ohne USt-IdNr. werden mit „—" angezeigt – vor Abgabe der ZM korrigieren
+- Die ZM ersetzt **nicht** die UStVA – beide Meldungen sind separat einzureichen
+
+---
+
 ## DATEV-Export
 
 > Noch in Entwicklung – geplant für v0.4
