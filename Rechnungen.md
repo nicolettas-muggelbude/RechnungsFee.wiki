@@ -259,6 +259,24 @@ Das **PDF** enthält Positionen mit Menge und Einheit, die gewählte Lieferadres
 
 Im Detail des Lieferscheins erscheint danach ein Button mit der Rechnungsnummer (z. B. `→ RE-260042`). Klick öffnet die verknüpfte Rechnung direkt.
 
+### Lieferschein aus einer Rechnung erstellen (Vorkasse-Workflow)
+
+Beim **Vorkasse-Workflow** wird die Rechnung zuerst ausgestellt – der Lieferschein folgt erst nach Zahlungseingang:
+
+1. Ausgangsrechnung erstellen und an den Kunden senden
+2. Zahlung buchen
+3. Ware liefern → Rechnung im Detail-Panel öffnen
+4. **„→ Lieferschein erstellen"** klicken
+
+RechnungsFee legt automatisch einen Lieferschein an:
+- Alle Positionen werden übernommen (Menge, Einheit, Beschreibung)
+- Preise erscheinen **nicht** auf dem Lieferschein-PDF
+- Der Lieferschein ist direkt finalisiert (kein Entwurf)
+
+Im Rechnungs-Detail erscheint danach ein Button mit der Lieferscheinnummer (z. B. `→ LS-260012`). Klick öffnet die Lieferscheinübersicht mit dem zugehörigen Lieferschein.
+
+> **Hinweis:** Zu einer Rechnung kann nur **ein** Lieferschein auf diesem Weg erstellt werden. Der Button ist ausgegraut, sobald bereits ein Lieferschein existiert.
+
 ### Sammelrechnung aus mehreren Lieferscheinen
 
 Mehrere Lieferscheine desselben Kunden lassen sich zu einer einzigen Rechnung zusammenfassen:

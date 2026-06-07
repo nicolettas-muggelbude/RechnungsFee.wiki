@@ -31,6 +31,25 @@ Wenn auf der Rechnung Skonto hinterlegt ist, erscheinen zwei QR-Codes: links der
 
 ---
 
+## Lieferscheine
+
+**Wo aktiviere ich Lieferscheine?**
+Unter **Einstellungen → Unternehmen** → Abschnitt „Lieferscheine" → Checkbox aktivieren. Danach erscheint der Tab „Lieferscheine" im Rechnungsbereich.
+
+**Wie unterscheidet sich ein Lieferschein von einer Rechnung?**
+Ein Lieferschein enthält **keine Preise** – nur Beschreibung, Menge und Einheit. Er dokumentiert die Übergabe von Waren und wird nachträglich mit einer Rechnung verknüpft.
+
+**Kann ich aus mehreren Lieferscheinen eine einzige Rechnung machen?**
+Ja – in der Lieferschein-Übersicht die gewünschten Lieferscheine per Checkbox markieren und **„Sammelrechnung erstellen →"** klicken. Alle Lieferscheine müssen vom selben Kunden stammen und noch nicht abgerechnet sein.
+
+**Ich schreibe erst die Rechnung (Vorkasse) und liefere danach – geht das?**
+Ja – finalisierte Ausgangsrechnung öffnen und **„→ Lieferschein erstellen"** klicken. RechnungsFee legt den Lieferschein mit allen Positionen (ohne Preise) an. Zu einer Rechnung kann nur ein Lieferschein auf diesem Weg erstellt werden.
+
+**Kann ich eine Lieferadresse hinterlegen, die von der Rechnungsadresse abweicht?**
+Ja – im Kundenstamm den Tab **„Lieferadressen"** öffnen und beliebig viele Adressen anlegen. Beim Erstellen eines Lieferscheins kann die Lieferadresse ausgewählt werden und erscheint im PDF.
+
+---
+
 ## Import
 
 **Welche Formate werden beim Import erkannt?**
