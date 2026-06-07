@@ -18,6 +18,23 @@ Erreichbar über **Stammdaten → Kunden**.
 | ZUGFeRD aktiv | Rechnung als strukturierte E-Rechnung (ZUGFeRD) ausgeben |
 | Verein / gemeinnützig | Für Vereins-Rechnungen |
 
+### Lieferadressen
+
+Jedem Kunden können beliebig viele Lieferadressen hinterlegt werden – getrennt von der Rechnungsadresse.
+
+**Lieferadresse anlegen:** Kunden öffnen → Tab **„Lieferadressen"** → **„+ Lieferadresse"**
+
+| Feld | Hinweis |
+|------|---------|
+| Bezeichnung | Interne Beschriftung (z. B. „Lager Berlin", „Filiale Nord") |
+| z. Hd. | Ansprechpartner an dieser Lieferadresse |
+| Straße / Nr., PLZ, Ort, Land | Lieferanschrift |
+| Als Standard | Diese Adresse wird beim Lieferschein automatisch vorgeschlagen |
+
+Lieferadressen stehen beim Erstellen eines Lieferscheins als Dropdown zur Auswahl und erscheinen im PDF-Kopf des Lieferscheins.
+
+---
+
 ### Netto- vs. Bruttorechnung
 - Kunden **mit** USt-ID oder aktivem ZUGFeRD → **Nettorechnung** (Einzelpreise netto, USt separat)
 - Kunden **ohne** USt-ID → **Bruttorechnung** (Einzelpreise brutto, enthaltene USt als Info)
@@ -179,4 +196,6 @@ Steuert Präfixe und Zähler für automatisch vergebene Nummern:
 |-----|----------------|---------|
 | Ausgangsrechnung | `RE-YY####` | RE-260001 |
 | Eingangsrechnung | `ER-YY####` | ER-260001 |
+| Gutschrift | `GS-YY####` | GS-260001 |
+| Lieferschein | `LS-YY####` | LS-260001 |
 | Journal | `KB-YYYYMMDD-NNN` | KB-20260527-001 |

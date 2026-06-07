@@ -89,3 +89,18 @@ Der **⬇ Speichern**-Button lädt die hinterlegte Unterschrift als `unterschrif
 ### Entfernen
 
 **„Entfernen"** löscht die Unterschrift aus der Datenbank. Sie erscheint dann nicht mehr auf neuen Rechnungen.
+
+---
+
+## Lieferscheine aktivieren
+
+Checkbox **„Lieferscheine aktivieren"** einschalten, um den Lieferschein-Workflow freizuschalten.
+
+Effekt nach dem Speichern:
+- Tab **„Lieferscheine"** erscheint im Rechnungsbereich
+- Nummernkreis `LS-YY####` wird automatisch angelegt
+- Beim Erstellen eines Lieferscheins können Lieferadressen aus dem Kundenstamm gewählt werden
+
+> Lieferscheine können jederzeit wieder deaktiviert werden – bestehende Lieferscheine bleiben erhalten.
+
+→ Mehr zur Arbeit mit Lieferscheinen: [Rechnungen → Lieferscheine](Rechnungen#lieferscheine)

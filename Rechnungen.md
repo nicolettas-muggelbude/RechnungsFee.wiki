@@ -218,6 +218,61 @@ Nach dem Storno kann eine neue Gutschrift zur gleichen Rechnung erstellt werden.
 
 ---
 
+## Lieferscheine
+
+Lieferscheine dokumentieren die Übergabe von Waren oder die Erbringung einer Leistung – **ohne Preisausweis**. Sie werden anschließend mit einer Rechnung verknüpft.
+
+> **Voraussetzung:** Lieferscheine müssen unter **Einstellungen → Unternehmen → „Lieferscheine aktivieren"** eingeschaltet werden. Danach erscheint der Tab **„Lieferscheine"** im Rechnungsbereich.
+
+### Lieferschein erstellen
+
+1. **Rechnungen → Lieferscheine → „+ Neuer Lieferschein"**
+2. Felder ausfüllen:
+
+| Feld | Hinweis |
+|------|---------|
+| Lieferscheinnummer | Wird automatisch vergeben (`LS-YY####`) |
+| Datum | Lieferdatum |
+| Kunde | Aus Kundenliste wählen |
+| Lieferadresse | Aus den beim Kunden hinterlegten Lieferadressen wählen |
+| Positionen | Beschreibung, Menge, Einheit – **kein Preis** |
+| Notizen | Optional |
+
+3. **„Entwurf speichern"** oder **„Lieferschein erstellen"**
+
+Das **PDF** enthält Positionen mit Menge und Einheit, die gewählte Lieferadresse sowie Felder für Empfangsbestätigung (Datum/Ort + Unterschrift Warenempfänger). Preise und Summen werden nicht ausgedruckt.
+
+### Status
+
+| Status | Bedeutung |
+|--------|-----------|
+| **Nicht abgerechnet** | Noch keine Rechnung erstellt |
+| **Rechnungsentwurf** | Rechnung angelegt, noch Entwurf |
+| **Abgerechnet** | Verknüpfte Rechnung ist finalisiert |
+
+### Rechnung aus einem Lieferschein erstellen
+
+1. Lieferschein im Detail-Panel öffnen
+2. **„→ Rechnung erstellen"** klicken
+3. RechnungsFee legt eine Ausgangsrechnung (Entwurf) mit allen Positionen des Lieferscheins an – Preise müssen im Entwurf noch ergänzt werden
+4. Der Lieferschein wechselt auf Status **„Rechnungsentwurf"**
+
+Im Detail des Lieferscheins erscheint danach ein Button mit der Rechnungsnummer (z. B. `→ RE-260042`). Klick öffnet die verknüpfte Rechnung direkt.
+
+### Sammelrechnung aus mehreren Lieferscheinen
+
+Mehrere Lieferscheine desselben Kunden lassen sich zu einer einzigen Rechnung zusammenfassen:
+
+1. Tab **„Lieferscheine"** öffnen
+2. Gewünschte Lieferscheine per Checkbox markieren (nur nicht-abgerechnete sind wählbar)
+3. **„Sammelrechnung erstellen →"** klicken
+4. Leistungszeitraum prüfen – wird aus frühestem und spätestem Lieferschein-Datum vorbelegt
+5. Rechnungsdatum bestätigen → **„Sammelrechnung erstellen"**
+
+> Alle markierten Lieferscheine müssen zum gleichen Kunden gehören. Bereits abgerechnete Lieferscheine sind nicht wählbar.
+
+---
+
 ## Beleganhang
 
 An Eingangsrechnungen kann ein Beleg (PDF, JPG, PNG) angehängt werden:

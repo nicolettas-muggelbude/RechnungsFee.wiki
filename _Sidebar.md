@@ -10,10 +10,12 @@
 
 **Arbeiten**
 - [Rechnungen](Rechnungen)
+  - [Lieferscheine](Rechnungen#lieferscheine)
   - [Gutschriften](Rechnungen#gutschriften)
   - [Belege scannen & OCR](Belege-scannen-und-OCR)
 - [Journal & Buchungen](Journal-und-Buchungen)
 - [Stammdaten](Stammdaten)
+  - [Lieferadressen](Stammdaten#lieferadressen)
   - [§25a Differenzbesteuerung](Stammdaten#differenzbesteuerung-25a-ustg)
 
 **Auswertungen**
