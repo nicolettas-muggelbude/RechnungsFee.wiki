@@ -29,7 +29,7 @@ Der Umschalter oberhalb der Positionstabelle wechselt zwischen:
 - **Netto**: Preis exkl. USt eingeben → Brutto wird automatisch berechnet
 
 ### Artikel-Schnellauswahl
-In der Beschreibungsspalte kann über die Suche ein Artikel aus dem Artikelstamm ausgewählt werden – Preis und USt-Satz werden automatisch übernommen.
+In der Beschreibungsspalte kann über die Suche ein Artikel ausgewählt werden – Preis und USt-Satz werden automatisch übernommen.
 
 Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orangenen `§25a`-Badge** gekennzeichnet. Nach der Auswahl wird automatisch `§25a` in der USt-Spalte angezeigt statt eines Prozentsatzes.
 

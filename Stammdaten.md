@@ -54,7 +54,7 @@ Gleiche Felder wie Kunden, zusätzlich:
 
 Erreichbar über **Stammdaten → Artikel**.
 
-Artikelstamm für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen und Fremdleistungen werden gemeinsam verwaltet und über den **Typ** unterschieden.
+Artikel für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen und Fremdleistungen werden gemeinsam verwaltet und über den **Typ** unterschieden.
 
 ### Typen
 
