@@ -50,7 +50,28 @@ RechnungsFee berechnet den aktuell laufenden Zeitraum automatisch aus dem einget
 
 ### Berechnungsgrundlage
 
-Verwendet werden **Brutto-Beträge** (Zuflussprinzip nach §3 Alg II-V): was tatsächlich auf dem Konto eingegangen oder ausgegangen ist. Stornos heben sich korrekt auf. Das Ergebnis stimmt mit dem Journal-Saldo überein.
+Verwendet werden **Brutto-Beträge** (Zuflussprinzip nach §3 Alg II-V): was tatsächlich auf dem Konto eingegangen oder ausgegangen ist. Stornos heben sich korrekt auf. Das Ergebnis stimmt mit dem **Journal-Saldo** (Dashboard) überein.
+
+### Warum weicht der Zufluss-Monitor von der Anlage EKS ab?
+
+Das ist normal und kein Fehler. Beide Werte rechnen nach unterschiedlichen Regeln:
+
+| | Zufluss-Monitor | Anlage EKS |
+|---|---|---|
+| **Einnahmen** | Brutto (alle nicht-privaten Einträge) | Netto, nur Einträge mit EKS-Kategorie (A-Codes) |
+| **Ausgaben** | Brutto (alle nicht-privaten Einträge) | Brutto, nur Einträge mit EKS-Kategorie (B-Codes) |
+| **Anlage-Käufe** (KFZ, EDV…) | enthalten | nicht enthalten (kein B-Code) |
+| **USt auf Einnahmen** | enthalten (Brutto) | herausgerechnet (Netto) |
+
+**Typisches Bild** (Jan–Jul 2026 als Beispiel):
+
+| | Einnahmen | Ausgaben | Ergebnis |
+|---|---|---|---|
+| Dashboard / Zufluss-Monitor | 14.525,63 € | 11.643,56 € | 2.882,07 € |
+| Anlage EKS | 5.925,64 € | 2.553,00 € | 3.392,64 € |
+
+Der **Zufluss-Monitor** ist der schnelle Überblick – stimmt mit dem Journal-Saldo überein und reicht für die laufende Einschätzung.  
+Die **Anlage EKS** ist das offizielle Dokument für das Jobcenter – maßgeblich für die tatsächliche Anrechnung.
 
 ---
 
