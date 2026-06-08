@@ -60,10 +60,54 @@ Nach dem Abschluss können keine Bar-Buchungen für diesen Tag mehr geändert we
 ## Filter & Suche
 
 Das Journal lässt sich filtern nach:
-- Monat
+- Monat, Tag, Zeitraum oder Jahr
 - Art (Einnahme / Ausgabe)
 - Kategorie
-- Zahlungsart
+- Zahlungsart (Bar / Unbar)
+
+Alle aktiven Filter werden beim Export übernommen.
+
+---
+
+## Journal-Export (PDF / CSV)
+
+Die Buttons **📄 PDF** und **CSV** sind immer oben rechts im Journal sichtbar – unabhängig vom gesetzten Filter.
+
+### Was wird exportiert?
+
+Es werden genau die Buchungen exportiert, die der aktuellen Filterauswahl entsprechen: Zeitraum, Art, Kategorie und Zahlungsart werden berücksichtigt.
+
+### Filterangaben im Export
+
+Der Export dokumentiert welche Filter beim Erstellen aktiv waren:
+
+- **PDF:** Graue Zeile direkt unter dem Zeitraum-Titel, z. B.  
+  `Filter: Nur Einnahmen · Kategorie: Betriebseinnahmen · Nur Unbar`
+- **CSV:** Erste Zeile vor dem Spalten-Header:  
+  `Filter:;Nur Einnahmen · Kategorie: Betriebseinnahmen · Nur Unbar`
+
+Sind keine Filter gesetzt, steht **„Alle Buchungen"**.
+
+### PDF-Inhalt
+
+| Spalte | Beschreibung |
+|--------|-------------|
+| Datum | Buchungsdatum |
+| Beleg-Nr. | Interne Belegnummer |
+| Beschreibung | Buchungstext |
+| Kategorie | Steuerliche Kategorie |
+| Zahlung | Zahlungsart |
+| Netto | Nettobetrag |
+| USt % | Steuersatz |
+| USt | Umsatzsteuer-Betrag |
+| Brutto | Bruttobetrag (Vorzeichen: − bei Ausgaben) |
+
+Am Ende des PDFs: **Einnahmen · Ausgaben · Saldo** über die volle Seitenbreite.
+
+### CSV-Inhalt
+
+Semikolon-getrennt, UTF-8 mit BOM (direkt in Excel öffnen).  
+Spalten: Datum, Beleg-Nr., Beschreibung, Kategorie, Zahlungsart, Art, Netto (EUR), USt %, USt (EUR), Brutto (EUR).
 
 ---
 

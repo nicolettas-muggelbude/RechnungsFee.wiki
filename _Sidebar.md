@@ -20,6 +20,8 @@
 
 **Buchhaltung**
 - [Journal & Buchungen](Journal-und-Buchungen)
+  - [Journal-Export PDF/CSV](Journal-und-Buchungen#journal-export-pdf--csv)
+  - [Kassenbuch-Export](Journal-und-Buchungen#kassenbuch-export-bar-kasse)
 
 **Stammdaten & Einstellungen**
 - [Stammdaten](Stammdaten)
