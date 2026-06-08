@@ -61,7 +61,7 @@ Das ist normal und kein Fehler. Beide Werte rechnen nach unterschiedlichen Regel
 | **Einnahmen** | Brutto (alle nicht-privaten Einträge) | Netto, nur Einträge mit EKS-Kategorie (A-Codes) |
 | **Ausgaben** | Brutto (alle nicht-privaten Einträge) | Brutto, nur Einträge mit EKS-Kategorie (B-Codes) |
 | **Anlage-Käufe** (KFZ, EDV…) | enthalten | nicht enthalten (kein B-Code) |
-| **USt auf Einnahmen** | enthalten (Brutto) | herausgerechnet (Netto) |
+| **USt auf Einnahmen** | enthalten – die USt ist bis zur Abführung echter Zufluss auf dem Konto | EKS-Konvention: netto (A-Codes), USt-Zahlung ans Finanzamt wird separat als B-Ausgabe erfasst |
 
 **Typisches Bild** (Jan–Jul 2026 als Beispiel):
 
