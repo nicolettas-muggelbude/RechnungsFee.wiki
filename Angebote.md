@@ -25,6 +25,31 @@ Angebote sind unverbindliche Preisangebote an Kunden. Aus einem bestätigten Ang
 
 ---
 
+## Entwurf
+
+Ein Entwurf ist ein noch nicht finalisiertes Angebot – ohne Angebotsnummer, ohne Außenwirkung.
+
+### Wann Entwurf verwenden?
+
+- Angebot vorbereiten, aber noch nicht versenden
+- Intern abstimmen bevor die Nummer vergeben wird
+- Schnell etwas festhalten, später fertigstellen
+
+### Entwurf in der Liste
+
+Entwürfe erscheinen in der Angebots-Liste mit einem **gelben „Entwurf"-Badge** anstelle des Status-Badges. Alle normalen Filter und die Suche funktionieren auch für Entwürfe.
+
+### Entwurf bearbeiten und finalisieren
+
+1. Entwurf in der Liste anklicken
+2. Im **amber-Banner** oben im Detail-Panel: **„Finalisieren"** klicken
+3. RechnungsFee vergibt jetzt die nächste Angebotsnummer (`ANG-YY####`)
+4. Alle Aktionen (Drucken, PDF, E-Mail, Rechnung erstellen, Lieferschein erstellen) werden freigeschaltet
+
+> Solange ein Angebot im Entwurf-Zustand ist, können keine Aktionen ausgeführt werden – Buttons sind ausgegraut.
+
+---
+
 ## Status
 
 Jedes Angebot hat einen Status der den Verlauf abbildet:

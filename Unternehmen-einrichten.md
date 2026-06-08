@@ -104,3 +104,25 @@ Effekt nach dem Speichern:
 > Lieferscheine können jederzeit wieder deaktiviert werden – bestehende Lieferscheine bleiben erhalten.
 
 → Mehr zur Arbeit mit Lieferscheinen: [Rechnungen → Lieferscheine](Rechnungen#lieferscheine)
+
+---
+
+## Transferleistungen & Zufluss-Monitor
+
+Sichtbar wenn du Bürgergeld oder ALG II beziehst.
+
+**„Bürgergeld / ALG II beziehen"** aktivieren → der **Zufluss-Monitor** erscheint im Dashboard und zeigt die §11b-Berechnung in Echtzeit.
+
+### Abrechnungszeitraum Beginn
+
+| Feld | Hinweis |
+|------|---------|
+| Abrechnungszeitraum Beginn | Startmonat des 6-Monats-Zeitraums aus deinem Leistungsbescheid (z. B. „Januar" für Jan–Jun, „Juli" für Jul–Dez) |
+
+RechnungsFee berechnet daraus automatisch den **aktuell laufenden Zeitraum** – du musst das Feld nur einmal setzen. Der Zeitraum rollt jedes Halbjahr selbsttätig weiter.
+
+Ist ein Zeitraum hinterlegt, erscheint im Zufluss-Monitor ein Toggle **„Monat / Leistungszeitraum"**:
+- **Monat** – §11b-Berechnung für den laufenden Kalendermonat
+- **Leistungszeitraum** – §11b-Berechnung für den gesamten 6-Monats-Abrechnungszeitraum
+
+→ Mehr zur Berechnung: [Auswertungen → Zufluss-Monitor](Auswertungen-und-Export#zufluss-monitor-§-11b-sgb-ii)

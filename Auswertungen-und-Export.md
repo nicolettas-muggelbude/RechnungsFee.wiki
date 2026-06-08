@@ -23,6 +23,37 @@ Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalend
 
 ---
 
+## Zufluss-Monitor (§ 11b SGB II)
+
+Sichtbar im **Dashboard** wenn unter **Einstellungen → Unternehmen → Transferleistungen** die Option **„Bürgergeld / ALG II"** aktiviert ist.
+
+Der Zufluss-Monitor zeigt in Echtzeit wie viel des selbstständigen Einkommens auf das Bürgergeld angerechnet wird – auf Basis des **§ 11b SGB II Stufenfreibetrags**.
+
+### Anzeige
+
+| Wert | Bedeutung |
+|------|-----------|
+| **Zufluss** | Betriebseinnahmen − Betriebsausgaben (Brutto, Zuflussprinzip) |
+| **Freibetrag** | Stufenfreibetrag nach §11b: 100% bis 100 €, 20% von 100–1.000 €, 10% von 1.000–1.200 € |
+| **Anrechenbar** | Zufluss − Freibetrag = Betrag der auf das Bürgergeld angerechnet wird |
+
+Die Farbe des Monitors wechselt je nach Einkommenshöhe: grün (unter 100 €), amber (100–1.200 €), rot (über 1.200 €).
+
+### Toggle: Monat / Leistungszeitraum
+
+Wenn ein **Abrechnungszeitraum-Beginn** in den Stammdaten hinterlegt ist (→ [Unternehmen einrichten](Unternehmen-einrichten#transferleistungen--zufluss-monitor)), erscheint ein Toggle:
+
+- **Monat** – zeigt den aktuellen Kalendermonat
+- **Leistungszeitraum** – zeigt den kompletten laufenden 6-Monats-Zeitraum (z. B. Jan–Jun oder Jul–Dez)
+
+RechnungsFee berechnet den aktuell laufenden Zeitraum automatisch aus dem eingetragenen Startmonat.
+
+### Berechnungsgrundlage
+
+Verwendet werden **Brutto-Beträge** (Zuflussprinzip nach §3 Alg II-V): was tatsächlich auf dem Konto eingegangen oder ausgegangen ist. Stornos heben sich korrekt auf. Das Ergebnis stimmt mit dem Journal-Saldo überein.
+
+---
+
 ## Anlage EKS (Einkommenserklärung für Selbstständige)
 
 Erreichbar über **Auswertungen → Anlage EKS**.

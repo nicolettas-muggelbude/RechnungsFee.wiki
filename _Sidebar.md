@@ -10,6 +10,7 @@
 
 **Fakturierung**
 - [Angebote](Angebote)
+  - [Entwurf](Angebote#entwurf)
   - [Dokumentenpakete](Angebote#dokumentenpakete)
 - [Rechnungen](Rechnungen)
   - [Gutschriften](Rechnungen#gutschriften)
@@ -30,6 +31,7 @@
   - [EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
   - [UStVA](Auswertungen-und-Export#ustva-umsatzsteuer-voranmeldung)
   - [ZM – Zusammenfassende Meldung](Auswertungen-und-Export#zm--zusammenfassende-meldung-18a-ustg)
+  - [Zufluss-Monitor §11b](Auswertungen-und-Export#zufluss-monitor-§-11b-sgb-ii)
   - [EKS – Anlage EKS](Auswertungen-und-Export#anlage-eks-einkommenserklärung-für-selbstständige)
   - [GoBD-Export](Auswertungen-und-Export#goBD-Export)
 
