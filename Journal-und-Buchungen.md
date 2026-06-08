@@ -64,3 +64,39 @@ Das Journal lässt sich filtern nach:
 - Art (Einnahme / Ausgabe)
 - Kategorie
 - Zahlungsart
+
+---
+
+## Kassenbuch-Export (Bar-Kasse)
+
+Für das Steuerbüro kann ein druckfertiges Kassenbuch als **PDF** oder **CSV** exportiert werden.
+
+**Voraussetzung:** Filter **„Nur Bar"** muss aktiv sein – der Button **„Kassenbuch"** erscheint dann in der Aktionsleiste.
+
+### Export starten
+
+1. Zeitraum einstellen (Monat, Datum oder Jahr)
+2. Zahlungsart-Filter auf **„Nur Bar"** setzen
+3. **„Kassenbuch"** → **PDF** oder **CSV** wählen
+
+### Inhalt des Exports
+
+| Spalte | Beschreibung |
+|--------|-------------|
+| Datum | Buchungsdatum |
+| Beleg-Nr. | Interne Belegnummer |
+| Beschreibung | Buchungstext |
+| Kategorie | Steuerliche Kategorie |
+| Einnahme | Betrag bei Einnahme |
+| Ausgabe | Betrag bei Ausgabe |
+| Kassenstand | Laufender Kassenstand |
+
+Das PDF enthält außerdem:
+- **Anfangsbestand** (aus dem letzten Tagesabschluss vor dem Zeitraum)
+- **Endbestand**
+- **Betriebssitz und Exportdatum** vorausgefüllt
+- **Unterschrift:** gezeichnete Unterschrift aus den Unternehmenseinstellungen – oder Unterschriftslinie als Fallback
+
+### Unterschrift hinterlegen
+
+Die Unterschrift wird in den **Unternehmenseinstellungen → Unterschrift** einmalig gezeichnet und danach automatisch in alle PDFs übernommen (Kassenbuch, Tagesabschluss, EKS).
