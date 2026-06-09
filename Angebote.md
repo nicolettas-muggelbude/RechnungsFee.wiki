@@ -57,13 +57,13 @@ Jedes Angebot hat einen Status der den Verlauf abbildet:
 | Status | Bedeutung |
 |--------|-----------|
 | **Offen** | Angebot wurde versendet, Entscheidung ausstehend |
-| **Bestätigt** | Kunde hat das Angebot angenommen |
+| **Akzeptiert** | Kunde hat das Angebot angenommen |
 | **Abgelehnt** | Kunde hat abgelehnt |
 | **Abgelaufen** | Gültigkeitsdatum überschritten, keine Entscheidung |
 
 Status setzen: Angebot im Detail-Panel öffnen → Status-Buttons in der Aktionsleiste klicken.
 
-> **Wichtig:** Rechnung und Lieferschein können nur bei Status **„Bestätigt"** erstellt werden.
+> **Wichtig:** Rechnung und Lieferschein können nur bei Status **„Akzeptiert"** erstellt werden.
 
 ---
 
@@ -85,7 +85,7 @@ Das Angebots-PDF hat das gleiche Layout wie eine Ausgangsrechnung, zeigt jedoch 
 
 Sobald der Kunde das Angebot bestätigt hat:
 
-1. Angebot öffnen → Status auf **„Bestätigt"** setzen
+1. Angebot öffnen → Status auf **„Akzeptiert"** setzen
 2. **„→ Rechnung"** klicken
 3. RechnungsFee legt eine Ausgangsrechnung (Entwurf) mit allen Positionen des Angebots an
 4. Die Rechnung öffnet sich direkt zur Bearbeitung
@@ -98,7 +98,7 @@ Nach der Erstellung zeigt der Button die **Rechnungsnummer** als Link (z. B. `�
 
 Wenn die Ware erst geliefert werden soll bevor eine Rechnung gestellt wird:
 
-1. Angebot öffnen → Status auf **„Bestätigt"** setzen
+1. Angebot öffnen → Status auf **„Akzeptiert"** setzen
 2. **„→ Lieferschein"** klicken
 3. RechnungsFee legt einen Lieferschein mit allen Positionen an (ohne Preise)
 
@@ -107,6 +107,25 @@ Nach der Erstellung zeigt der Button die **Lieferscheinnummer** als Link (z. B. 
 > Der **„→ Rechnung"**-Button ist ausgegraut solange ein Lieferschein zu diesem Angebot existiert. Die Rechnung wird dann aus dem Lieferschein heraus erstellt (→ [Lieferscheine](Rechnungen#lieferscheine)).
 
 > **Voraussetzung:** Lieferscheine müssen unter **Einstellungen → Unternehmen** aktiviert sein.
+
+---
+
+## Proforma aus Angebot erstellen
+
+Wenn der Kunde **vor Lieferung bezahlen soll** (Vorkasse):
+
+1. Angebot öffnen → Status auf **„Akzeptiert"** setzen
+2. **„→ Proforma"** klicken
+3. RechnungsFee legt eine Proforma-Rechnung mit allen Positionen an und setzt das Zahlungsziel automatisch aus den Unternehmenseinstellungen
+4. Die Proforma-Übersicht öffnet sich gefiltert auf dieses Dokument
+
+> Nach der Erstellung sind **„→ Rechnung"** und **„→ Lieferschein"** am Angebot gesperrt – die Abrechnung läuft ausschließlich über die Proforma.
+
+Nach Zahlungseingang: in der Proforma **„✓ Zahlung eingegangen"** klicken → Rechnung wird automatisch als bezahlt erstellt.
+
+→ Vollständige Beschreibung: [Proforma-Rechnungen](Proforma-Rechnungen)
+
+> **Voraussetzung:** Proforma-Rechnungen müssen unter **Einstellungen → Unternehmen** aktiviert sein.
 
 ---
 

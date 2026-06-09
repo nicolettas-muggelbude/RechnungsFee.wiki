@@ -12,6 +12,8 @@
 - [Angebote](Angebote)
   - [Entwurf](Angebote#entwurf)
   - [Dokumentenpakete](Angebote#dokumentenpakete)
+- [Proforma-Rechnungen](Proforma-Rechnungen)
+  - [Zahlung eingegangen](Proforma-Rechnungen#zahlung-eingegangen)
 - [Rechnungen](Rechnungen)
   - [Gutschriften](Rechnungen#gutschriften)
 - [Lieferscheine](Rechnungen#lieferscheine)
