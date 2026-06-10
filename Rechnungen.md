@@ -310,3 +310,15 @@ Wenn die Archivdatei bereit ist, erscheint unter dem Dateinamen der Link **„�
 | Normales PDF, Scan, Foto | kurz nach dem Upload, im Hintergrund |
 
 Die Originalversion bleibt immer erhalten und ist weiterhin über den Dateinamen erreichbar.
+
+
+---
+
+## Tastaturkürzel
+
+| Kürzel | Aktion |
+|--------|--------|
+| **Strg + Super + E** | Direkt zu Eingangsrechnungen springen |
+
+> **Super** = Windows-Taste (Windows/Linux) bzw. Command-Taste (macOS).  
+> Das Kürzel funktioniert innerhalb der App – auch wenn gerade eine andere Seite geöffnet ist.

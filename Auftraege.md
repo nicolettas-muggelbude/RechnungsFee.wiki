@@ -59,7 +59,7 @@ RechnungsFee setzt den Auftrag automatisch auf **„Abgeschlossen"** sobald eine
 
 Im Auftrag-Detailpanel: Status-Buttons in der Aktionsleiste klicken.
 
-> **Hinweis:** Ab Status **„In Bearbeitung"** kann der Auftrag nicht mehr bearbeitet werden. Bei **„Abgeschlossen"** und **„Storniert"** können keine neuen Dokumente mehr erstellt werden.
+> **Hinweis:** Ab Status **„In Bearbeitung"** kann der Auftrag nicht mehr bearbeitet werden. Bei **„Abgeschlossen"** und **„Storniert"** können keine neuen Dokumente mehr erstellt werden. Sobald ein Folgedokument (Rechnung, Lieferschein oder Proforma) existiert, sind zusätzlich **Bearbeiten** und **Löschen** gesperrt.
 
 ---
 
@@ -134,8 +134,23 @@ Ein Klick auf jeden dieser Links öffnet das jeweilige Dokument direkt gefiltert
 
 ---
 
-## Suchfeld in der Aufträge-Liste
+## Liste & Filter
 
-Die Aufträge-Liste hat ein Suchfeld (Nummer oder Kundenname). Nach automatischer Navigation (z. B. nach „→ Auftrag" aus einem Angebot) wird die Suche automatisch auf den neuen Auftrag gefiltert.
+Die Aufträge-Übersicht bietet:
+
+| Filter | Optionen |
+|--------|---------|
+| **Suche** | Nach Auftragsnummer oder Kundenname |
+| **Status** | Alle / Offen / In Bearbeitung / Abgeschlossen / Storniert / Entwurf |
+
+**Kennzahlen** (oben in der Liste): Aufträge gesamt · Offen (blau) · In Bearbeitung (amber)
+
+### Herkunftsbezug
+
+Wurde ein Auftrag aus einem Angebot erstellt, erscheint direkt hinter der Auftragsnummer ein kleines Badge:
+
+> `AU-260001  aus ANG-260001`
+
+Ein direkt erstellter Auftrag zeigt kein Badge.
 
 Suche zurücksetzen: Suchfeld leeren oder **„Suche zurücksetzen"** klicken.

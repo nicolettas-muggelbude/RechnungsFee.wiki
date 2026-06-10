@@ -148,6 +148,32 @@ Nach Zahlungseingang: in der Proforma **„✓ Zahlung eingegangen"** klicken �
 
 ---
 
+## Einschränkungen bei vorhandenem Folgedokument
+
+Sobald aus einem Angebot ein Folgedokument erstellt wurde (Auftrag, Rechnung, Lieferschein oder Proforma), greift eine Sperre:
+
+- **Bearbeiten** ist deaktiviert – das Angebot kann nicht mehr verändert werden
+- Alle **„→ …"-Erstellen-Buttons** sind deaktiviert – nur der Link zum vorhandenen Dokument ist aktiv
+
+| Situation | Gesperrt |
+|-----------|---------|
+| Auftrag existiert | Bearbeiten, → Rechnung, → Lieferschein, → Proforma |
+| Rechnung existiert | Bearbeiten, → Auftrag, → Lieferschein, → Proforma |
+| Lieferschein existiert | Bearbeiten, → Auftrag, → Rechnung, → Proforma |
+| Proforma existiert | Bearbeiten, → Auftrag, → Rechnung, → Lieferschein |
+
+Tooltip bei gesperrten Buttons: **„Bereits ein Folgedokument vorhanden"**
+
+> Um das Angebot noch zu ändern, muss das verknüpfte Folgedokument zuerst gelöscht werden – sofern noch kein weiteres Dokument daran hängt.
+
+---
+
+## Herkunftsbezug in der Liste
+
+Hat ein Folgedokument dieses Angebot als Quelle, wird das in der jeweiligen Listen-Zeile sichtbar – nicht im Angebot selbst. Beispiel in der Rechnungsliste: `RE-260042  aus ANG-260001`.
+
+---
+
 ## Dokumentenpakete
 
 Dokumentenpakete bündeln wiederkehrende Anhänge (z. B. AGB, Datenschutzerklärung, Leistungsverzeichnis) die Angeboten beigelegt werden.

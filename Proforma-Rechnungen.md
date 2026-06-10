@@ -63,6 +63,27 @@ Das Proforma-PDF enthält:
 
 ---
 
+## Liste & Filter
+
+Die Proforma-Übersicht bietet:
+
+| Filter | Optionen |
+|--------|---------|
+| **Suche** | Nach Proforma-Nummer oder Kundenname |
+| **Status** | Alle / Offen / Abgerechnet / Entwurf |
+
+**Kennzahlen** (oben): Proformas gesamt · Offen (blau) · Abgerechnet (grün)
+
+### Herkunftsbezug
+
+Wurde eine Proforma aus einem Angebot oder Auftrag erstellt, erscheint direkt hinter der Proforma-Nummer ein kleines Badge:
+
+> `PRF-260003  aus ANG-260001`
+
+Eine direkt erstellte Proforma zeigt kein Badge.
+
+---
+
 ## Status & Übersicht
 
 | Badge | Bedeutung |
@@ -95,6 +116,15 @@ RechnungsFee erledigt automatisch:
 > Die Rechnung ist zunächst ein **Entwurf** – prüfen, ggf. Leistungsdatum ergänzen, dann **„Finalisieren"**. Danach ist sie GoBD-konform unveränderlich und der Kunde erhält sie als offiziellen Zahlungsbeleg.
 
 ---
+
+## Einschränkungen bei abgerechneter Proforma
+
+Sobald eine Rechnung aus der Proforma erstellt wurde (Status „Abgerechnet"), sind gesperrt:
+
+- **Bearbeiten** – die Proforma kann nicht mehr verändert werden
+- **Löschen** – gesperrt solange eine Rechnung existiert
+
+Tooltip: **„Bereits eine Rechnung vorhanden"**
 
 ## Proforma löschen
 
