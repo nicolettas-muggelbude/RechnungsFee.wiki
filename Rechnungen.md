@@ -318,7 +318,6 @@ Die Originalversion bleibt immer erhalten und ist weiterhin über den Dateinamen
 
 | Kürzel | Aktion |
 |--------|--------|
-| **Strg + Super + E** | Direkt zu Eingangsrechnungen springen |
+| **Strg + Shift + E** | Direkt zu Eingangsrechnungen springen |
 
-> **Super** = Windows-Taste (Windows/Linux) bzw. Command-Taste (macOS).  
 > Das Kürzel funktioniert innerhalb der App – auch wenn gerade eine andere Seite geöffnet ist.
