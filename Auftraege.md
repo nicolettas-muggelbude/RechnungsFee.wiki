@@ -1,0 +1,141 @@
+# Aufträge
+
+Aufträge sind verbindliche Auftragsbestätigungen an Kunden. Sie entstehen entweder direkt oder aus einem akzeptierten Angebot heraus. Aus einem Auftrag lassen sich Rechnung, Lieferschein und Proforma-Rechnung erstellen.
+
+> **Voraussetzung:** Aufträge müssen unter **Einstellungen → Unternehmen → „Aufträge aktivieren"** eingeschaltet werden. Danach erscheint **„Aufträge"** als eigener Menüpunkt in der Sidebar.
+
+---
+
+## Auftrag erstellen
+
+### Direkt (ohne Angebot)
+
+1. **Aufträge → „+ Neuer Auftrag"**
+2. Felder ausfüllen:
+
+| Feld | Hinweis |
+|------|---------|
+| Auftragsnummer | Wird automatisch vergeben (`AU-JJNNNN`) |
+| Datum | Auftragsdatum |
+| Kunde | Aus Kundenliste wählen oder frei eingeben |
+| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, USt-Satz |
+| Notizen | Erscheinen auf der Auftragsbestätigung |
+
+3. **„Speichern"** – der Auftrag erhält sofort seine Nummer und den Status **Offen**.
+
+### Aus einem Angebot heraus
+
+Wenn ein Kunde ein Angebot bestätigt hat und eine formale Auftragsbestätigung gewünscht ist:
+
+1. Angebot öffnen → Status auf **„Akzeptiert"** setzen
+2. **„→ Auftrag"** klicken
+3. RechnungsFee legt einen Auftrag mit allen Positionen des Angebots an
+4. Die Aufträge-Übersicht öffnet sich gefiltert auf das neue Dokument
+
+Nach der Erstellung zeigt das Angebot die **Auftragsnummer** als Link (z. B. `→ AU-260001`).
+
+> **Hinweis:** Ein Angebot kann nur einen Auftrag haben. Wurde bereits ein Auftrag erstellt, ist der Button durch den Link zum vorhandenen Auftrag ersetzt.
+
+---
+
+## Status-Workflow
+
+| Status | Bedeutung | Folgeaktion möglich |
+|--------|-----------|---------------------|
+| **Offen** | Auftrag erstellt, noch nicht begonnen | Bearbeiten, Dokumente erstellen |
+| **In Bearbeitung** | Auftrag wird ausgeführt | Dokumente erstellen (Bearbeiten gesperrt) |
+| **Abgeschlossen** | Auftrag vollständig abgerechnet | Nur Lesen |
+| **Storniert** | Auftrag wurde abgebrochen | Nur Lesen |
+
+### Automatische Status-Übergänge
+
+RechnungsFee setzt den Auftrag automatisch auf **„Abgeschlossen"** sobald eine verknüpfte Rechnung bezahlt wird – unabhängig vom Pfad:
+
+- **Pfad 1 – direkt:** Auftrag → Rechnung bezahlt
+- **Pfad 2 – via Proforma:** Auftrag → Proforma → Rechnung bezahlt
+- **Pfad 3 – via Lieferschein:** Auftrag → Lieferschein → Rechnung bezahlt
+
+### Status manuell setzen
+
+Im Auftrag-Detailpanel: Status-Buttons in der Aktionsleiste klicken.
+
+> **Hinweis:** Ab Status **„In Bearbeitung"** kann der Auftrag nicht mehr bearbeitet werden. Bei **„Abgeschlossen"** und **„Storniert"** können keine neuen Dokumente mehr erstellt werden.
+
+---
+
+## Auftragsbestätigung drucken / senden
+
+In der Auftrags-Detailansicht:
+
+| Aktion | Beschreibung |
+|--------|-------------|
+| **PDF öffnen** | Auftragsbestätigung anzeigen / herunterladen |
+| **Drucken** | Direktdruck (kein Kopie-Banner – Auftragsbestätigungen können beliebig oft gedruckt werden) |
+| **E-Mail** | E-Mail-Client öffnen mit Auftragsbestätigung als Anhang |
+
+Das PDF hat das gleiche Layout wie eine Ausgangsrechnung, zeigt jedoch **„Auftragsbestätigung"** als Dokumententyp und die Auftragsnummer.
+
+Steht das Angebot dahinter, erscheint auf dem PDF zusätzlich **„Bezug: Angebot ANG-…"**.
+
+---
+
+## Dokumente aus Auftrag erstellen
+
+### Rechnung erstellen
+
+Wenn die Leistung erbracht ist und direkt abgerechnet wird:
+
+1. Auftrag öffnen
+2. **„→ Rechnung"** klicken
+3. RechnungsFee legt eine Ausgangsrechnung (Entwurf) mit allen Positionen an
+4. Die Rechnungs-Übersicht öffnet sich gefiltert auf das neue Dokument
+
+Die Rechnung zeigt im PDF **„Bezug: Auftrag AU-…"** (und ggf. das Angebot dahinter).
+
+### Lieferschein erstellen
+
+Wenn erst geliefert und dann abgerechnet wird:
+
+1. Auftrag öffnen
+2. **„→ Lieferschein"** klicken
+3. RechnungsFee legt einen Lieferschein mit allen Positionen an (ohne Preise)
+4. Aus dem Lieferschein heraus wird die Rechnung erstellt (→ [Lieferscheine](Rechnungen#lieferscheine))
+
+### Proforma erstellen
+
+Wenn der Kunde vor Leistungserbringung bezahlen soll (Vorkasse):
+
+1. Auftrag öffnen
+2. **„→ Proforma"** klicken
+3. RechnungsFee legt eine Proforma-Rechnung an
+4. Nach Zahlungseingang: in der Proforma **„✓ Zahlung eingegangen"** → Rechnung wird automatisch angelegt
+
+→ Vollständige Beschreibung: [Proforma-Rechnungen](Proforma-Rechnungen)
+
+> Wurde eine Proforma erstellt, sind **„→ Rechnung"** und **„→ Lieferschein"** am Auftrag gesperrt – die Abrechnung läuft ausschließlich über die Proforma.
+
+---
+
+## Verlinkung und Navigation
+
+Alle Dokumente im Auftrag-Workflow sind bidirektional verknüpft:
+
+```
+Angebot → Auftrag → Rechnung
+                 → Lieferschein → Rechnung
+                 → Proforma    → Rechnung
+```
+
+- Im **Auftrag-Detail** erscheinen Links zu Angebot (Quelle), Rechnung, Lieferschein und Proforma
+- In der **Rechnung** erscheinen Bezugszeilen für Auftragsnummer und ggf. Angebotsnummer
+- Im **Angebot-Detail** erscheint der Link zum erstellten Auftrag
+
+Ein Klick auf jeden dieser Links öffnet das jeweilige Dokument direkt gefiltert in der zugehörigen Liste.
+
+---
+
+## Suchfeld in der Aufträge-Liste
+
+Die Aufträge-Liste hat ein Suchfeld (Nummer oder Kundenname). Nach automatischer Navigation (z. B. nach „→ Auftrag" aus einem Angebot) wird die Suche automatisch auf den neuen Auftrag gefiltert.
+
+Suche zurücksetzen: Suchfeld leeren oder **„Suche zurücksetzen"** klicken.

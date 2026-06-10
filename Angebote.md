@@ -110,6 +110,25 @@ Nach der Erstellung zeigt der Button die **Lieferscheinnummer** als Link (z. B. 
 
 ---
 
+## Auftrag aus Angebot erstellen
+
+Wenn eine formale Auftragsbestätigung gewünscht ist bevor Dokumente erstellt werden:
+
+1. Angebot öffnen → Status auf **„Akzeptiert"** setzen
+2. **„→ Auftrag"** klicken
+3. RechnungsFee legt einen Auftrag mit allen Positionen des Angebots an
+4. Die Aufträge-Übersicht öffnet sich gefiltert auf das neue Dokument
+
+Nach der Erstellung zeigt das Angebot die **Auftragsnummer** als Link (z. B. `→ AU-260001`).
+
+Aus dem Auftrag heraus können dann Rechnung, Lieferschein oder Proforma erstellt werden.
+
+→ Vollständige Beschreibung: [Aufträge](Auftraege)
+
+> **Voraussetzung:** Aufträge müssen unter **Einstellungen → Unternehmen** aktiviert sein.
+
+---
+
 ## Proforma aus Angebot erstellen
 
 Wenn der Kunde **vor Lieferung bezahlen soll** (Vorkasse):
