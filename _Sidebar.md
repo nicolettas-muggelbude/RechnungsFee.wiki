@@ -36,6 +36,10 @@
 - [Stammdaten](Stammdaten)
   - [Kunden & Lieferadressen](Stammdaten#lieferadressen)
   - [§25a Differenzbesteuerung](Stammdaten#differenzbesteuerung-25a-ustg)
+- [Kategorien](Kategorien)
+  - [Aktivieren / Deaktivieren](Kategorien#kategorie-aktivieren--deaktivieren)
+  - [SKR-Konten anpassen](Kategorien#skr-kontonummer-ändern)
+  - [Neue Kategorie](Kategorien#neue-kategorie-anlegen)
 
 **Auswertung**
 - [Auswertungen & Export](Auswertungen-und-Export)
