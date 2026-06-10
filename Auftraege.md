@@ -43,23 +43,34 @@ Nach der Erstellung zeigt das Angebot die **Auftragsnummer** als Link (z. B. `�
 | Status | Bedeutung | Folgeaktion möglich |
 |--------|-----------|---------------------|
 | **Offen** | Auftrag erstellt, noch nicht begonnen | Bearbeiten, Dokumente erstellen |
-| **In Bearbeitung** | Auftrag wird ausgeführt | Dokumente erstellen (Bearbeiten gesperrt) |
-| **Abgeschlossen** | Auftrag vollständig abgerechnet | Nur Lesen |
+| **In Bearbeitung** | Lieferschein oder Proforma erstellt | Dokumente erstellen (Bearbeiten gesperrt) |
+| **Rechnung** | Rechnung gestellt, Zahlung steht aus | Nur Lesen |
+| **Abgeschlossen** | Zahlung eingegangen | Nur Lesen |
 | **Storniert** | Auftrag wurde abgebrochen | Nur Lesen |
 
 ### Automatische Status-Übergänge
 
-RechnungsFee setzt den Auftrag automatisch auf **„Abgeschlossen"** sobald eine verknüpfte Rechnung bezahlt wird – unabhängig vom Pfad:
+RechnungsFee setzt den Status automatisch:
+
+| Auslöser | Neuer Status |
+|----------|-------------|
+| Lieferschein oder Proforma aus Auftrag erstellt | **In Bearbeitung** |
+| Rechnung aus Auftrag **finalisiert** | **Rechnung** |
+| Verknüpfte Rechnung **bezahlt** | **Abgeschlossen** |
+
+Die drei Zahlungspfade die zu „Abgeschlossen" führen:
 
 - **Pfad 1 – direkt:** Auftrag → Rechnung bezahlt
 - **Pfad 2 – via Proforma:** Auftrag → Proforma → Rechnung bezahlt
 - **Pfad 3 – via Lieferschein:** Auftrag → Lieferschein → Rechnung bezahlt
 
+> **Hinweis:** Wird eine Rechnung im Entwurfs-Zustand erstellt, bleibt der Auftrag auf **„In Bearbeitung"** – erst die Finalisierung löst den Wechsel auf **„Rechnung"** aus.
+
 ### Status manuell setzen
 
 Im Auftrag-Detailpanel: Status-Buttons in der Aktionsleiste klicken.
 
-> **Hinweis:** Ab Status **„In Bearbeitung"** kann der Auftrag nicht mehr bearbeitet werden. Bei **„Abgeschlossen"** und **„Storniert"** können keine neuen Dokumente mehr erstellt werden. Sobald ein Folgedokument (Rechnung, Lieferschein oder Proforma) existiert, sind zusätzlich **Bearbeiten** und **Löschen** gesperrt.
+> **Hinweis:** Ab Status **„In Bearbeitung"** kann der Auftrag nicht mehr bearbeitet werden. Ab **„Rechnung"**, **„Abgeschlossen"** und **„Storniert"** können keine neuen Dokumente mehr erstellt werden. Sobald ein Folgedokument existiert, sind zusätzlich **Bearbeiten** und **Löschen** gesperrt.
 
 ---
 
@@ -141,9 +152,9 @@ Die Aufträge-Übersicht bietet:
 | Filter | Optionen |
 |--------|---------|
 | **Suche** | Nach Auftragsnummer oder Kundenname |
-| **Status** | Alle / Offen / In Bearbeitung / Abgeschlossen / Storniert / Entwurf |
+| **Status** | Alle / Offen / In Bearbeitung / Rechnung / Abgeschlossen / Storniert / Entwurf |
 
-**Kennzahlen** (oben in der Liste): Aufträge gesamt · Offen (blau) · In Bearbeitung (amber)
+**Kennzahlen** (oben in der Liste): Aufträge gesamt · Offen (blau) · In Bearbeitung (amber) · Rechnung (violett)
 
 ### Herkunftsbezug
 
