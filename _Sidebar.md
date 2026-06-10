@@ -22,6 +22,9 @@
 - [Lieferscheine](Rechnungen#lieferscheine)
   - [Sammelrechnung](Rechnungen#sammelrechnung)
 - [Belege scannen & OCR](Belege-scannen-und-OCR)
+- [Backup & Wiederherstellung](Backup)
+  - [Manuelles Backup](Backup#manuelles-backup)
+  - [Wiederherstellen](Backup#backup-wiederherstellen-manuell)
 
 **Buchhaltung**
 - [Journal & Buchungen](Journal-und-Buchungen)
