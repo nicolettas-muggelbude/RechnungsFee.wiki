@@ -44,8 +44,9 @@ Nach der Erstellung zeigt das Angebot die **Auftragsnummer** als Link (z. B. `�
 |--------|-----------|---------------------|
 | **Offen** | Auftrag erstellt, noch nicht begonnen | Bearbeiten, Dokumente erstellen |
 | **In Bearbeitung** | Lieferschein oder Proforma erstellt | Dokumente erstellen (Bearbeiten gesperrt) |
+| **Laufend** | Aktive wiederkehrende Vorlage verknüpft | Dokumente erstellen (Bearbeiten gesperrt) |
 | **Rechnung** | Rechnung gestellt, Zahlung steht aus | Nur Lesen |
-| **Abgeschlossen** | Zahlung eingegangen | Nur Lesen |
+| **Abgeschlossen** | Zahlung eingegangen oder Vorlage beendet | Nur Lesen |
 | **Storniert** | Auftrag wurde abgebrochen | Nur Lesen |
 
 ### Automatische Status-Übergänge
@@ -55,6 +56,9 @@ RechnungsFee setzt den Status automatisch:
 | Auslöser | Neuer Status |
 |----------|-------------|
 | Lieferschein oder Proforma aus Auftrag erstellt | **In Bearbeitung** |
+| Wiederkehrende Vorlage mit Auftrag verknüpft und aktiv | **Laufend** |
+| Wiederkehrende Vorlage pausiert (aktiv=false) | **In Bearbeitung** |
+| Wiederkehrende Vorlage beendet | **Abgeschlossen** |
 | Rechnung aus Auftrag **finalisiert** | **Rechnung** |
 | Verknüpfte Rechnung **bezahlt** | **Abgeschlossen** |
 
@@ -83,6 +87,9 @@ In der Auftrags-Detailansicht:
 | **PDF öffnen** | Auftragsbestätigung anzeigen / herunterladen |
 | **Drucken** | Direktdruck (kein Kopie-Banner – Auftragsbestätigungen können beliebig oft gedruckt werden) |
 | **E-Mail** | E-Mail-Client öffnen mit Auftragsbestätigung als Anhang |
+| **🔁 Wiederkehrend** | Wiederkehrende Vorlage für diesen Auftrag anlegen – Formular öffnet sich vorausgefüllt mit Auftragsdaten |
+
+> Der **„🔁 Wiederkehrend"**-Button erscheint nur wenn das Wiederkehrend-Feature aktiviert ist und der Auftrag nicht storniert oder abgeschlossen ist.
 
 Das PDF hat das gleiche Layout wie eine Ausgangsrechnung, zeigt jedoch **„Auftragsbestätigung"** als Dokumententyp und die Auftragsnummer.
 
@@ -154,7 +161,7 @@ Die Aufträge-Übersicht bietet:
 | **Suche** | Nach Auftragsnummer oder Kundenname |
 | **Status** | Alle / Offen / In Bearbeitung / Rechnung / Abgeschlossen / Storniert / Entwurf |
 
-**Kennzahlen** (oben in der Liste): Aufträge gesamt · Offen (blau) · In Bearbeitung (amber) · Rechnung (violett)
+**Kennzahlen** (oben in der Liste): Aufträge gesamt · Offen (blau) · In Bearbeitung + Laufend (amber/teal) · Rechnung (violett)
 
 ### Herkunftsbezug
 
