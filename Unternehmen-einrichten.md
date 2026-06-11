@@ -184,7 +184,19 @@ Vorlage mit **„Zurücksetzen"** auf den eingebauten Standard zurücksetzen.
 
 Die Signatur wird automatisch unter jeden versendeten Text gesetzt.
 
-**Markdown wird unterstützt:** `**Fett**`, `[Link](https://...)`, Leerzeile = Absatz. Der Empfänger erhält eine HTML-Mail mit gerenderter Signatur und einen plain-text-Fallback.
+**Markdown wird unterstützt** – klick auf **„Markdown-Hilfe"** für eine Übersicht der Syntax:
+
+| Syntax | Ergebnis |
+|--------|---------|
+| `**fett**` | **fett** |
+| `*kursiv*` | *kursiv* |
+| `` `code` `` | `code` |
+| `[Text](URL)` | Link |
+| `![alt](bild-url)` | Bild |
+
+HTML-Tags wie `<pre>` werden ebenfalls unterstützt.
+
+Die **Vorschau** rechts neben dem Eingabefeld zeigt die Signatur sofort gerendert – genau so wie sie der Empfänger in der HTML-Mail sieht. Der Empfänger erhält zusätzlich einen plain-text-Fallback.
 
 ---
 
