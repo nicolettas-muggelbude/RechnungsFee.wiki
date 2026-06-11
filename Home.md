@@ -12,6 +12,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 | [Unternehmen einrichten](Unternehmen-einrichten) | Stammdaten, IBAN, Logo, PDF-Vorlage, Skonto-Standard |
 | [Proforma-Rechnungen](Proforma-Rechnungen) | Vorkasse-Aufforderung, Zahlungseingang buchen, Rechnung erzeugen |
 | [Rechnungen](Rechnungen) | Ausgangs- und Eingangsrechnungen, Zahlung, Skonto, Import |
+| [Wiederkehrende Rechnungen](Wiederkehrende-Rechnungen) | Vorlagen mit Intervall, automatischer Entwurf, Preisabgleich |
 | [Lieferscheine](Rechnungen#lieferscheine) | Lieferschein erstellen, Einzel- und Sammelrechnung |
 | [Belege scannen & OCR](Belege-scannen-und-OCR) | Scanner-Einstellungen, DPI, Graustufen, Kassenbons, Handy-Fotos |
 | [Journal & Buchungen](Journal-und-Buchungen) | Manuelle Buchungen, Tagesabschluss |
@@ -32,6 +33,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 - **Journal** für manuelle Einnahmen und Ausgaben (GoBD-konform, unveränderlich nach Tagesabschluss)
 - **§19 UStG** – Kleinunternehmer-Modus wird automatisch berücksichtigt
 - **Skonto** – auf Rechnung ausweisen, zwei Giro-Codes (Skonto-Betrag + Vollbetrag)
+- **Wiederkehrende Rechnungen** – Vorlagen für Abos, Hosting, Wartung; automatischer Entwurf zum Fälligkeitsdatum
 - **Anlage EKS** – Einkommenserklärung für Bürgergeld/Jobcenter direkt als PDF
 
 ---

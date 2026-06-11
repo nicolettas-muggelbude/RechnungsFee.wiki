@@ -107,6 +107,20 @@ Effekt nach dem Speichern:
 
 ---
 
+## Wiederkehrende Rechnungen
+
+Checkbox **„Wiederkehrende Rechnungen aktivieren"** einschalten, um Vorlagen für regelmäßige Leistungen zu verwenden.
+
+Effekt nach dem Speichern:
+- Menüpunkt **„Wiederkehrend"** erscheint in der Seitenleiste
+- Beim App-Start werden fällige Vorlagen automatisch als Entwurf angelegt
+
+> Vorlagen können jederzeit deaktiviert werden – bestehende Rechnungsentwürfe bleiben erhalten.
+
+→ Mehr zur Einrichtung und Nutzung: [Wiederkehrende Rechnungen](Wiederkehrende-Rechnungen)
+
+---
+
 ## Buchungsanzeige
 
 Unter **Rechnungen → Buchungsanzeige** kannst du festlegen ob beim Buchen die SKR-Kontonummer hinter der Kategorie-Bezeichnung angezeigt wird.
