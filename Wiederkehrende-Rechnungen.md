@@ -70,6 +70,18 @@ Der Entwurf enthält bereits den aktuellen Preis. Die **Vorlage selbst** bleibt 
 
 ---
 
+## Übersicht filtern
+
+Oberhalb der Karten-Übersicht stehen drei Filter:
+
+| Filter | Funktion |
+|--------|---------|
+| Suchfeld | Filtert nach Bezeichnung oder Kundenname |
+| Intervall | Zeigt nur Vorlagen mit dem gewählten Intervall (Monatlich · Quartalsweise · Jährlich) |
+| Aktiv/Inaktiv | Zeigt nur aktive, nur inaktive oder alle Vorlagen |
+
+---
+
 ## Vorlage bearbeiten oder deaktivieren
 
 - **Bearbeiten**: Vorlage in der Übersicht → „Bearbeiten"
