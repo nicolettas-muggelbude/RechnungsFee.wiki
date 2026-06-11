@@ -100,6 +100,19 @@ Der Wert beeinflusst den `vorsteuer_betrag`-Eintrag im Journal und damit die USt
 
 ---
 
+## Kontonummer in Buchungsformularen anzeigen
+
+Wer die SKR03- oder SKR04-Kontonummer direkt beim Buchen sehen möchte, kann das unter **Einstellungen → Unternehmen → Rechnungen → Buchungsanzeige** aktivieren.
+
+Die Kategorie erscheint dann mit Kontonummer in Klammern:  
+`Büromaterial [4930]` (SKR03) oder `Büromaterial [6815]` (SKR04)
+
+Diese Einstellung gilt im Journal-Buchungsformular, in Zahlungsdialogen und im Rechnungsformular (Eingangsrechnungs-Positionen). Die Einstellung ist nur lokal gespeichert und beeinflusst keine Buchungsdaten.
+
+→ Einrichten unter [Unternehmen einrichten → Buchungsanzeige](Unternehmen-einrichten#buchungsanzeige)
+
+---
+
 ## Zusammenspiel mit EÜR und EKS
 
 - **EÜR-Zeile:** Buchungen fließen automatisch in die angegebene Zeile der Anlage EÜR 2025

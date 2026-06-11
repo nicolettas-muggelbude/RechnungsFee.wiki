@@ -127,6 +127,14 @@ Wird automatisch aus dem `vorsteuer_betrag` aller Ausgaben-Buchungen summiert. B
 **km-Pauschale (Zeile 70)**  
 Fahrtkosten Privat-PKW (0,30 €/km) sind direkt in den betreffenden Journal-Buchungen enthalten und fließen automatisch in Zeile 70 ein.
 
+### Bekannte Einschränkungen / Hinweise
+
+**7%-Umsätze (v0.3.10+):** In älteren Installationen (Erststart vor v0.3.7) fehlte der Kategorie „Betriebseinnahmen (7%)" die EÜR-Zeile. Beim Update auf v0.3.10 wird das automatisch korrigiert – danach erscheinen auch 7%-Rechnungserlöse korrekt in Zeile 12 der EÜR.
+
+**Stornobuchungen:** Einnahme-Storni werden in der EÜR korrekt als negative Erlöse verrechnet; Vorsteuer-Storni reduzieren den abziehbaren Vorsteuerbetrag in Zeile 48.
+
+---
+
 ### Anlage AVEUR (Abschreibungen)
 
 Anlagegüter wie KFZ-Kauf, EDV oder Maschinen sind **nicht** in der EÜR enthalten – sie erscheinen stattdessen als Hinweis:

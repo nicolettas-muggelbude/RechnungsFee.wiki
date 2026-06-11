@@ -107,6 +107,27 @@ Effekt nach dem Speichern:
 
 ---
 
+## Buchungsanzeige
+
+Unter **Rechnungen → Buchungsanzeige** kannst du festlegen ob beim Buchen die SKR-Kontonummer hinter der Kategorie-Bezeichnung angezeigt wird.
+
+| Option | Beispiel |
+|--------|---------|
+| Nur Bezeichnung (Standard) | Büromaterial |
+| Bezeichnung + SKR03 | Büromaterial [4930] |
+| Bezeichnung + SKR04 | Büromaterial [6815] |
+
+Die Einstellung gilt sofort – ohne Speichern-Button – und wirkt in:
+- Journal → Buchung erstellen
+- Zahlungsdialog (Rechnungen)
+- Rechnungsformular (Eingangsrechnungs-Positionen)
+
+> Die Einstellung ist lokal gespeichert (pro Browser/Gerät) und beeinflusst keine Buchungsdaten.
+
+→ Mehr zu SKR-Kontonummern: [Kategorien → Kontonummer in Buchungsformularen](Kategorien#kontonummer-in-buchungsformularen-anzeigen)
+
+---
+
 ## E-Mail-Versand
 
 Unter dem Tab **E-Mail** in den Unternehmenseinstellungen konfigurierst du den Direktversand aus RechnungsFee.

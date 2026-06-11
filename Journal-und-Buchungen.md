@@ -16,7 +16,7 @@ Das Journal erfasst alle Einnahmen und Ausgaben GoBD-konform. Einträge sind nac
 | USt-Satz | Wird automatisch aus der Kategorie vorgeschlagen |
 | Datum | Buchungsdatum |
 | Zahlungsart | Bar / Karte / PayPal / Überweisung |
-| Kategorie | Pflicht – bestimmt die steuerliche Zuordnung |
+| Kategorie | Pflicht – bestimmt die steuerliche Zuordnung; optional mit SKR03/04-Kontonummer (→ [Buchungsanzeige](Unternehmen-einrichten#buchungsanzeige)) |
 | Beschreibung | Freitext |
 | Belegnummer | Wird automatisch vergeben |
 | Externe Belegnr. | Eigene Referenz (z. B. Lieferanten-Belegnummer) |
