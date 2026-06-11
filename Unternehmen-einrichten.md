@@ -107,6 +107,80 @@ Effekt nach dem Speichern:
 
 ---
 
+## E-Mail-Versand
+
+Unter dem Tab **E-Mail** in den Unternehmenseinstellungen konfigurierst du den Direktversand aus RechnungsFee.
+
+### SMTP einrichten
+
+Aktiviere den Toggle **„SMTP-Versand aktivieren"** und fülle die Felder aus:
+
+| Feld | Hinweis |
+|------|---------|
+| SMTP-Server (Host) | Hostname des Mailservers, z. B. `smtp.gmail.com` |
+| Port | `587` für STARTTLS (Standard), `465` für SSL |
+| SSL | Nur aktivieren wenn dein Anbieter Port 465 erfordert |
+| Benutzername / E-Mail | Deine Mailadresse beim Anbieter |
+| Passwort / App-Passwort | Bei Gmail: App-Passwort erstellen (Google-Konto → Sicherheit → 2-FA → App-Passwörter) |
+| Absender-Adresse | Optional – falls Absender von Benutzername abweicht |
+
+**Testmail:** E-Mail-Adresse eingeben → **„✉️ Testmail"** – eine Testmail mit dem konfigurierten Konto wird sofort gesendet.
+
+> **Gmail:** Host `smtp.gmail.com`, Port `587`, SSL deaktiviert, App-Passwort statt Kontopasswort.  
+> **Outlook / Microsoft 365:** Host `smtp.office365.com`, Port `587`, SSL deaktiviert.  
+> **Strato / IONOS:** Host aus den Maileinstellungen deines Anbieters, Port `587` oder `465`.
+
+---
+
+### Mail-Vorlagen
+
+Für jeden Dokumenttyp kannst du eine eigene Betreff- und Textvorlage hinterlegen. Wähle oben den Typ:
+
+| Tab | Gilt für |
+|-----|---------|
+| **Rechnung** | Ausgangsrechnungen und Gutschriften |
+| **Angebot** | Angebote |
+| **Proforma** | Proforma-Rechnungen |
+| **Auftrag** | Auftragsbestätigungen |
+
+**Verfügbare Platzhalter:**
+
+| Platzhalter | Bedeutung |
+|-------------|-----------|
+| `{rechnungsnummer}` | Dokumentnummer (z. B. `RE-260042`) |
+| `{datum}` | Datum des Dokuments (TT.MM.JJJJ) |
+| `{betrag}` | Bruttobetrag (z. B. `119,00 €`) |
+| `{faellig_am}` | Fälligkeitsdatum (Rechnungen) |
+| `{gueltig_bis}` | Gültig bis (Angebote) |
+| `{kunde}` | Name des Empfängers |
+| `{firmenname}` | Dein Firmenname |
+
+Vorlage mit **„Zurücksetzen"** auf den eingebauten Standard zurücksetzen.
+
+---
+
+### Mail-Signatur
+
+Die Signatur wird automatisch unter jeden versendeten Text gesetzt.
+
+**Markdown wird unterstützt:** `**Fett**`, `[Link](https://...)`, Leerzeile = Absatz. Der Empfänger erhält eine HTML-Mail mit gerenderter Signatur und einen plain-text-Fallback.
+
+---
+
+### Versand aus einem Dokument
+
+Ist SMTP aktiv, öffnet der **„✉️ Mail senden"**-Button in der Dokumentenansicht einen Compose-Dialog:
+
+- **An:** vorausgefüllt mit der E-Mail-Adresse des Kunden
+- **Betreff / Text:** aus der passenden Vorlage, Platzhalter bereits ersetzt
+- **Anhang:** PDF des Dokuments wird automatisch angehängt; bei Angeboten mit Dokumentenpaket werden alle Paket-Dateien mit angehängt
+
+Ist SMTP **nicht** aktiv, öffnet der Button stattdessen das OS-Mailprogramm (mailto:) – dabei erscheint ein Hinweis-Toast mit direktem Link zur Einrichtung.
+
+→ Mehr zum Versand-Workflow: [Dokumente per E-Mail senden](E-Mail-Versand)
+
+---
+
 ## Transferleistungen & Zufluss-Monitor
 
 Sichtbar wenn du Bürgergeld oder ALG II beziehst.

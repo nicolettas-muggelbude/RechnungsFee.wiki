@@ -125,8 +125,10 @@ In der Rechnungsdetailansicht:
 |--------|-------------|
 | **PDF** | PDF öffnen / herunterladen |
 | **Kopie** | PDF mit „KOPIE"-Stempel |
-| **E-Mail** | E-Mail-Client öffnen mit Rechnung im Anhang |
+| **✉️ Mail senden** | Bei aktivem SMTP: Compose-Dialog mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Sonst: OS-Mailprogramm öffnen (mailto:) |
 | **ZUGFeRD** | Strukturierte E-Rechnung (nur bei aktiviertem ZUGFeRD-Kunden) |
+
+→ SMTP einrichten und Vorlagen konfigurieren: [Dokumente per E-Mail senden](E-Mail-Versand)
 
 ---
 
