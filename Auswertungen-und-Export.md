@@ -135,6 +135,24 @@ Fahrtkosten Privat-PKW (0,30 €/km) sind direkt in den betreffenden Journal-Buc
 
 ---
 
+### Aufschlüsselung nach Kategorien
+
+**„🔍 Aufschlüsselung"** (Toggle oben rechts) zeigt unter jeder EÜR-Zeile die enthaltenen Kategorien mit Einzelbeträgen:
+
+```
+[Z. 12]  Betriebseinnahmen als BE         4.200,00 €
+         └ Betriebseinnahmen              3.800,00 €
+         └ Betriebseinnahmen (7%)           400,00 €
+
+[Z. 60]  Sonstige Betriebsausgaben          520,00 €
+         └ Büromaterial                     340,00 €
+         └ Telefon / Internet               180,00 €
+```
+
+Nützlich um zu prüfen welche Kategorien hinter einer EÜR-Zeile stecken – z. B. zur Weitergabe an den Steuerberater oder zur Plausibilitätsprüfung vor ELSTER.
+
+---
+
 ### Anlage AVEUR (Abschreibungen)
 
 Anlagegüter wie KFZ-Kauf, EDV oder Maschinen sind **nicht** in der EÜR enthalten – sie erscheinen stattdessen als Hinweis:
