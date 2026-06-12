@@ -64,7 +64,9 @@ Diese Werte werden als Vorschlag in neue Rechnungen übernommen. Pro Kunde und p
 
 ## Logo
 
-Bild hochladen (PNG/JPG, max. empfohlen 300×100 px). Erscheint oben links auf der Rechnung.
+Bild hochladen (PNG, JPEG, WEBP oder **SVG**, max. 2 MB). Erscheint oben links auf der Rechnung.
+
+> **SVG-Logos** werden beim Hochladen automatisch in ein hochauflösendes PNG (300 DPI) umgewandelt – Gradienten, Transparenz und komplexe Vektorgrafiken werden dabei korrekt dargestellt.
 
 ---
 
