@@ -32,13 +32,20 @@
   - [Vorlagen](Unternehmen-einrichten#mail-vorlagen)
 - [Belege scannen & OCR](Belege-scannen-und-OCR)
 - [Backup & Wiederherstellung](Backup)
-  - [Manuelles Backup](Backup#manuelles-backup)
-  - [Wiederherstellen](Backup#backup-wiederherstellen-manuell)
+  - [Drei Backup-Ebenen](Backup#die-drei-backup-ebenen-im-überblick)
+  - [Lokaler Snapshot](Backup#ebene-1--lokaler-automatischer-snapshot)
+  - [Manuelles ZIP-Backup](Backup#ebene-2--manuelles-zip-backup)
+  - [Externes Backup (NAS/USB)](Backup#ebene-3--externes-automatisches-backup)
+  - [Wiederherstellen](Backup#backup-wiederherstellen)
 
 **Buchhaltung**
 - [Journal & Buchungen](Journal-und-Buchungen)
   - [Journal-Export PDF/CSV](Journal-und-Buchungen#journal-export-pdf--csv)
   - [Kassenbuch-Export](Journal-und-Buchungen#kassenbuch-export-bar-kasse)
+- [Buchungsvorlagen](Buchungsvorlagen)
+  - [Dauerauftrag/SEPA](Buchungsvorlagen#modus-dauerauftrag--sepa)
+  - [Warte auf Beleg](Buchungsvorlagen#modus-warte-auf-beleg)
+  - [Vertragsdokument](Buchungsvorlagen#vertragsdokument-hinterlegen)
 
 **Stammdaten & Einstellungen**
 - [Stammdaten](Stammdaten)

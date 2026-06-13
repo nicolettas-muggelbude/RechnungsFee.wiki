@@ -11,7 +11,13 @@ Lokal auf deinem Rechner – keine Cloud, keine Server. Pfad:
 - macOS: `~/Library/Application Support/RechnungsFee/`
 
 **Gibt es automatische Backups?**
-Ja – vor jeder Datenbank-Migration wird automatisch ein Backup angelegt (max. 5 Versionen im `backups/`-Unterordner). Für regelmäßige manuelle Backups die Datei `rechnungsfee.db` kopieren.
+Ja – beim Beenden der App und vor jeder Datenbank-Migration wird automatisch ein lokaler DB-Snapshot angelegt (max. 5 Kopien). Zusätzlich kann unter **Backup → „Automatisches Backup beim Beenden"** ein externes Ziel (NAS, USB, Netzlaufwerk) konfiguriert werden – das externe Backup enthält Datenbank und alle Belege, ist AES-256-GCM-verschlüsselt und läuft automatisch beim App-Ende mit.
+
+**Was ist der Unterschied zwischen lokalem Snapshot und externem Backup?**
+Lokale Snapshots liegen auf derselben Festplatte wie die Originaldaten – sie schützen vor Programmfehlern, aber nicht vor Hardware-Ausfall, Diebstahl oder Ransomware. Das externe Backup liegt auf einem anderen Gerät (NAS, USB) und ist verschlüsselt – es ist die eigentliche Datensicherung. Siehe [Backup & Wiederherstellung](Backup#die-drei-backup-ebenen-im-überblick) für eine vollständige Erklärung.
+
+**Ich habe das Backup-Passwort vergessen – kann ich das externe Backup noch öffnen?**
+Nein. Das Passwort wird nirgendwo gespeichert. Ohne Passwort ist eine verschlüsselte `.zip.enc`-Datei nicht wiederherstellbar. Lokale Snapshots (`.db`-Dateien im `backups/`-Ordner) sind davon nicht betroffen – sie sind nicht verschlüsselt und können direkt wiederhergestellt werden.
 
 ---
 

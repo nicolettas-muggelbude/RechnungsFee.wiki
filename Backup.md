@@ -1,85 +1,190 @@
 # Backup & Wiederherstellung
 
-RechnungsFee sichert deine Daten auf zwei Wegen: automatisch vor App-Updates und manuell auf Knopfdruck. Die Seite **Backup** ist über die Sidebar erreichbar.
+RechnungsFee schützt deine Daten auf **drei unabhängigen Ebenen**. Jede Ebene hat einen anderen Zweck – erst zusammen bieten sie echten Schutz.
 
 ---
 
-## Manuelles Backup
+## Die drei Backup-Ebenen im Überblick
 
-1. **Sidebar → Backup**
-2. **„Backup erstellen"** klicken
-3. RechnungsFee erstellt eine konsistente Kopie deiner Datenbank und startet den Download
+| Ebene | Was | Wann | Verschlüsselt | Schützt vor |
+|-------|-----|------|---------------|-------------|
+| **1 – Lokaler Snapshot** | Nur Datenbank | Beim App-Ende + vor Migrationen | Nein (OS-Zugangsschutz) | Migrations-Fehler, DB-Korruption |
+| **2 – Manuelles ZIP** | Datenbank + Belege | Auf Knopfdruck | Nein ⚠ | Manuelle Sicherung vor größeren Änderungen |
+| **3 – Externes Backup** | Datenbank + Belege | Beim App-Ende | **Ja – AES-256-GCM** | Hardware-Ausfall, Diebstahl, Brand, Ransomware |
 
-Die Datei heißt `RechnungsFee-Backup-JJJJ-MM-TT.db` und kann an einem beliebigen Ort gespeichert werden (externes Laufwerk, Cloud-Speicher, NAS).
-
-**Was wird gesichert?**
-
-- Alle Journaleinträge und Tagesabschlüsse
-- Rechnungen (Eingang & Ausgang) mit Zahlungen
-- Kunden und Lieferanten
-- Unternehmensdaten, Konten, Kategorien
-- Nummernkreise und alle Einstellungen
-
-> Das Backup ist eine vollständige SQLite-Datenbank und kann direkt mit [DB Browser for SQLite](https://sqlitebrowser.org/) geöffnet und eingesehen werden.
-
-> **Nicht im Backup enthalten:** hochgeladene Belegdateien (PDFs, Bilder). Diese liegen im `uploads/`-Unterordner des Datenordners und müssen separat gesichert werden (→ [Datenpfade](#datenpfade)).
+> **Kurz gesagt:** Lokale Snapshots sind dein Airbag gegen Programm-Fehler. Das externe Backup ist deine Brandschutzversicherung.
 
 ---
 
-## Automatische Backups vor Updates
+## Ebene 1 – Lokaler automatischer Snapshot
 
-RechnungsFee erstellt automatisch ein Backup, bevor bei einem App-Update Datenbankmigrationen ausgeführt werden. Es werden maximal **5 Backups** aufbewahrt – ältere werden automatisch gelöscht.
+Beim jedem normalen Beenden der App und direkt vor Datenbank-Migrationen (App-Updates) erstellt RechnungsFee automatisch einen **WAL-sicheren DB-Snapshot**. Die Snapshots liegen lokal auf derselben Festplatte wie die Hauptdatenbank.
 
-Die Backups liegen im `backups/`-Unterordner des Datenordners:
+**Was wird gespeichert:** Nur die Datenbank – hochgeladene Belege (PDFs, Scans) sind nicht enthalten.
+
+**Aufbewahrung:** Maximal 5 Snapshots. Die älteste Kopie wird automatisch gelöscht, sobald eine sechste entsteht.
+
+**Speicherort:**
 
 | Betriebssystem | Pfad |
-|---------------|------|
-| **Windows** | `%APPDATA%\RechnungsFee\backups\` |
-| **Linux** | `~/.local/share/RechnungsFee/backups/` |
-| **macOS** | `~/Library/Application Support/RechnungsFee/backups/` |
+|----------------|------|
+| Windows | `%APPDATA%\RechnungsFee\backups\` |
+| Linux | `~/.local/share/RechnungsFee/backups/` |
+| macOS | `~/Library/Application Support/RechnungsFee/backups/` |
 
-> **Tipp:** Die automatischen Backups schützen vor Datenverlust durch fehlgeschlagene Migrationen – sie ersetzen jedoch keine regelmäßige manuelle Sicherung auf einem externen Speichermedium.
+**Dateiname:** `rechnungsfee_YYYYMMDD_HHMMSS.db`
+
+### Was lokale Snapshots schützen – und was nicht
+
+✅ **Schützen gegen:**
+- Fehler bei Datenbank-Migrationen nach einem App-Update
+- Unbeabsichtigte Dateneingaben (Buchung zurücksetzen)
+- Korrupte Datenbank durch unsauberes Beenden (Stromausfall, Absturz)
+
+❌ **Schützen nicht gegen:**
+- **Festplatten-Ausfall** – Snapshots liegen auf derselben Platte wie die Originaldaten
+- **Diebstahl des Rechners** – beides weg
+- **Brand oder Wasserschaden** – physischer Totalverlust
+- **Ransomware** – Schadsoftware verschlüsselt lokale Dateien einschließlich der Backups
+
+> Für steuerrelevante Daten gilt eine **10-jährige Aufbewahrungspflicht** (§ 147 AO). Ein lokaler Snapshot allein erfüllt diese Anforderung nicht – er ist kein Ersatz für ein externes Backup.
 
 ---
 
-## Backup wiederherstellen (manuell)
+## Ebene 2 – Manuelles ZIP-Backup
 
-Eine automatische Wiederherstellungsfunktion ist geplant. Bis dahin stellst du ein Backup so wieder her:
+Über **Sidebar → Backup → Tab „Backup"** kannst du jederzeit ein vollständiges ZIP-Archiv herunterladen.
 
-1. **RechnungsFee beenden**
+**Inhalt des ZIP:**
+- `rechnungsfee.db` – vollständige Datenbank (WAL-sicherer Snapshot)
+- `uploads/` – alle hochgeladenen Belegdateien (PDFs, Scans, Bilder)
 
-2. **Aktuellen Datenordner öffnen:**
+**Dateiname:** `RechnungsFee-Backup-JJJJ-MM-TT.zip`
 
-   | Betriebssystem | Pfad |
-   |---------------|------|
-   | **Windows** | `%APPDATA%\RechnungsFee\` |
-   | **Linux** | `~/.local/share/RechnungsFee/` |
-   | **macOS** | `~/Library/Application Support/RechnungsFee/` |
+> ⚠ **Das manuelle Backup ist unverschlüsselt.** Die ZIP-Datei enthält alle Kundendaten, Rechnungen und Belege im Klartext. Speichere sie nur an zugangsbeschränkten Orten und gib sie nicht weiter.
 
-3. **(Optional) Aktuelle Datenbank umbenennen** – z. B. in `rechnungsfee.db.bak` – damit du notfalls zurück kannst
+**Wann sinnvoll:**
+- Vor größeren Stammdaten-Änderungen
+- Als Abschluss-Backup zum Jahresende (für die Steuerakte)
+- Wenn kein externes automatisches Backup konfiguriert ist
 
-4. **Backup-Datei in den Datenordner kopieren** und in `rechnungsfee.db` umbenennen
+---
 
-5. **RechnungsFee neu starten** – die App erkennt die Datenbank automatisch
+## Ebene 3 – Externes automatisches Backup
 
-> Falls die Backup-Datei aus einer älteren App-Version stammt, führt RechnungsFee beim Start automatisch alle fehlenden Migrationen durch.
+Das ist die wichtigste Schutzebene. Konfiguriert einmalig unter **Backup → Tab „Backup" → „Automatisches Backup beim Beenden"**.
+
+### Was passiert beim App-Ende
+
+1. Lokaler Snapshot (Ebene 1) wird erstellt
+2. Vollständiges ZIP wird aus Datenbank + Belegen gepackt
+3. ZIP wird mit **AES-256-GCM** verschlüsselt (PBKDF2, 100.000 Iterationen)
+4. Verschlüsselte Datei wird auf alle konfigurierten Ziele kopiert
+
+**Dateiname auf dem Ziel:** `RechnungsFee-Backup-JJJJ-MM-TT.zip.enc`
+
+### Warum immer verschlüsselt?
+
+Externe Speicherorte – NAS, USB, Netzlaufwerke – sind oft weniger zugangsbeschränkt als der lokale Rechner. Kundendaten (Name, Adresse, Rechnungsbeträge) sind personenbezogene Daten im Sinne der DSGVO. Artikel 32 DSGVO schreibt geeignete technische Maßnahmen vor; AES-256 gilt als Stand der Technik.
+
+> Das Passwort wird **nirgendwo gespeichert** – RechnungsFee kennt es nur, solange die App läuft. **Bewahre das Passwort sicher auf** (Passwort-Manager, Tresor) – ohne es ist das Backup nicht wiederherstellbar.
+
+### Ziele konfigurieren
+
+Unter **Backup → „Automatisches Backup beim Beenden"**:
+
+- **Ziel 1 / Ziel 2:** Pfad eingeben oder per „Ordner wählen" auswählen
+  - NAS: z. B. `/mnt/nas/backup` (Linux), `\\NAS\backup` (Windows)
+  - USB: z. B. `/media/usb/backup` (Linux), `E:\backup` (Windows)
+  - Netzlaufwerk: beliebiger Pfad, der vom OS eingebunden ist
+- **Passwort:** Pflichtfeld wenn mindestens ein Ziel gesetzt ist; mindestens 12 Zeichen empfohlen
+- **Einstellungen speichern** klicken
+
+Beide Ziele werden parallel befüllt. Ein zweites Ziel bietet Redundanz (z. B. NAS + USB).
+
+### Retry-Dialog bei Fehler
+
+Wenn beim App-Ende ein externes Ziel nicht erreichbar ist (NAS ausgeschaltet, USB nicht eingesteckt):
+
+1. RechnungsFee zeigt einen Dialog mit dem Fehler
+2. Laufwerk einstecken oder NAS einschalten
+3. **„Erneut versuchen"** klicken – der lokale Snapshot wurde bereits erstellt
+
+Über **„Trotzdem beenden"** kann die App auch ohne erfolgreiches externes Backup geschlossen werden – der lokale Snapshot bleibt erhalten.
+
+---
+
+## Backup wiederherstellen
+
+Öffne **Sidebar → Backup → Tab „Wiederherstellung"**.
+
+Vor jeder Wiederherstellung wird automatisch ein Sicherheits-Snapshot der aktuellen Datenbank angelegt.
+
+### Aus lokalem Snapshot
+
+Für die schnelle Wiederherstellung nach einem Fehler – kein Passwort, kein Datei-Upload nötig.
+
+1. **Tab „Wiederherstellung"** öffnen
+2. In der Liste **einen Snapshot auswählen** (Datum, Uhrzeit, Dateigröße sichtbar)
+3. **„Ja, wiederherstellen"** klicken
+4. **„Jetzt neu starten"** klicken – beim Neustart spielt RechnungsFee den Snapshot ein
+
+> Lokale Snapshots enthalten **nur die Datenbank** – hochgeladene Belege bleiben beim Wiederherstellen unverändert.
+
+### Aus manuellem ZIP-Backup
+
+Für die vollständige Wiederherstellung inkl. Belege nach einem Hardware-Wechsel oder Totalverlust.
+
+1. **Tab „Wiederherstellung"** → **„Backup-Datei wählen"**
+2. ZIP-Datei auswählen (`.zip`)
+3. **„Backup hochladen und vorbereiten"** klicken
+4. **„Jetzt neu starten"** klicken – Datenbank und Belege werden vollständig wiederhergestellt
+
+### Aus verschlüsseltem externem Backup
+
+1. **Tab „Wiederherstellung"** → **„Backup-Datei wählen"**
+2. Verschlüsselte Backup-Datei auswählen (`.zip.enc`) – das Passwortfeld erscheint automatisch
+3. **Backup-Passwort** eingeben (das Passwort das beim Erstellen gesetzt wurde)
+4. **„Backup hochladen und vorbereiten"** klicken
+5. **„Jetzt neu starten"** klicken
+
+> Falls ein Backup aus einer **älteren App-Version** stammt, führt RechnungsFee beim Start automatisch alle fehlenden Datenbank-Migrationen durch.
+
+### Manuelle Wiederherstellung (Fallback)
+
+Falls die App nicht startet:
+
+1. RechnungsFee beenden
+2. ZIP entpacken
+3. `rechnungsfee.db` in den Datenordner kopieren (vorhandene ersetzen)
+4. `uploads/`-Ordner in den Datenordner kopieren
+5. RechnungsFee neu starten
+
+---
+
+## Empfohlene Backup-Strategie
+
+| Situation | Empfehlung |
+|-----------|------------|
+| Nur ein Rechner, keine externen Geräte | Manuelles ZIP regelmäßig auf Cloud (Nextcloud, iCloud etc.) |
+| NAS oder Netzlaufwerk vorhanden | Externes Backup konfigurieren (Ebene 3) |
+| USB-Laufwerk vorhanden | Ebene 3 auf USB konfigurieren; beim App-Ende einstecken |
+| Höchste Sicherheit | Ebene 3 auf zwei Ziele (NAS + USB) |
+
+> Die **3-2-1-Regel** als Faustregel: **3** Kopien der Daten, auf **2** verschiedenen Medien, davon **1** außer Haus (oder Cloud). RechnungsFee mit Ebene 1 + Ebene 3 auf NAS + manuellem ZIP an externem Ort erfüllt diese Regel.
 
 ---
 
 ## Datenpfade
 
-Alle Daten liegen im Datenordner der jeweiligen Plattform:
-
 | Betriebssystem | Datenordner |
-|---------------|-------------|
-| **Windows** | `%APPDATA%\RechnungsFee\` |
-| **Linux** | `~/.local/share/RechnungsFee/` |
-| **macOS** | `~/Library/Application Support/RechnungsFee/` |
+|----------------|-------------|
+| Windows | `%APPDATA%\RechnungsFee\` |
+| Linux | `~/.local/share/RechnungsFee/` |
+| macOS | `~/Library/Application Support/RechnungsFee/` |
 
 | Datei / Ordner | Inhalt |
 |----------------|--------|
 | `rechnungsfee.db` | Hauptdatenbank (SQLite) |
 | `uploads/` | Hochgeladene Belegdateien (PDF, JPG, PNG) |
-| `backups/` | Automatische Backups vor Migrationen (max. 5) |
-
-Für eine vollständige Sicherung müssen **sowohl `rechnungsfee.db` als auch der `uploads/`-Ordner** gesichert werden.
+| `backups/` | Lokale automatische Snapshots (max. 5, nur DB) |
