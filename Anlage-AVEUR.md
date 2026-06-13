@@ -72,6 +72,17 @@ AfA steuerlich = Jährliche AfA × (1 − Privatanteil / 100)
 
 Der Abschreibungsplan zeigt beide Werte (volle AfA und steuerlicher Anteil) für jedes Jahr.
 
+#### Fahrtenbuch oder 1%-Regelung?
+
+Das Feld „Privatanteil %" gilt für beide Methoden – der Unterschied liegt darin, wann und wie du den Prozentsatz ermittelst:
+
+| Methode | Privatanteil ermitteln |
+|---------|------------------------|
+| **1%-Regelung** | Entfällt – der private Nutzungswert wird pauschal mit 1 % des Bruttolistenpreises/Monat angesetzt (eigene Berechnung, nicht über dieses Feld) |
+| **Fahrtenbuch** | Am Jahresende: private km ÷ Gesamt-km = Privatanteil %; diesen Wert hier eintragen |
+
+> **Fahrtenbuch:** Das Feld bleibt während des Jahres leer (0 %) – erst nach Abschluss des Fahrtenbuchs am Jahresende trägst du den tatsächlich ermittelten Prozentsatz ein und aktualisierst den Eintrag. Der Abschreibungsplan berechnet sich dann mit dem korrekten Betrag für die Steuererklärung.
+
 ---
 
 ## Abschreibungsplan
