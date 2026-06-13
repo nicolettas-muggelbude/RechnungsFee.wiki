@@ -45,6 +45,7 @@
 - [Buchungsvorlagen](Buchungsvorlagen)
   - [Dauerauftrag/SEPA](Buchungsvorlagen#modus-dauerauftrag--sepa)
   - [Warte auf Beleg](Buchungsvorlagen#modus-warte-auf-beleg)
+  - [Einnahmen-Vorlagen](Buchungsvorlagen#einnahmen-vorlagen)
   - [Vertragsdokument](Buchungsvorlagen#vertragsdokument-hinterlegen)
 
 **Stammdaten & Einstellungen**

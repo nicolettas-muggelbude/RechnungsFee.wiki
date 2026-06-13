@@ -19,6 +19,9 @@ Lokale Snapshots liegen auf derselben Festplatte wie die Originaldaten – sie s
 **Ich habe das Backup-Passwort vergessen – kann ich das externe Backup noch öffnen?**
 Nein. Das Passwort wird nirgendwo gespeichert. Ohne Passwort ist eine verschlüsselte `.zip.enc`-Datei nicht wiederherstellbar. Lokale Snapshots (`.db`-Dateien im `backups/`-Ordner) sind davon nicht betroffen – sie sind nicht verschlüsselt und können direkt wiederhergestellt werden.
 
+**Kann ich mit Buchungsvorlagen auch Einnahmen erfassen?**
+Ja – seit v0.3.14. Beim Anlegen einer Vorlage den Umschalter auf **📥 Einnahme** setzen. Die Kategorienliste zeigt dann die passenden Erlös-Kategorien (z. B. Eigenverbrauch, Sonstige Einnahmen). Typische Anwendungsfälle: monatlicher Eigenverbrauch Telefon, Sachentnahmen Waren. Siehe [Buchungsvorlagen → Einnahmen-Vorlagen](Buchungsvorlagen#einnahmen-vorlagen).
+
 ---
 
 ## Rechnungen
