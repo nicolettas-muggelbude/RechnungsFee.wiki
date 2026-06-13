@@ -4,6 +4,10 @@ Das Journal erfasst alle Einnahmen und Ausgaben GoBD-konform. Einträge sind nac
 
 ---
 
+> **Tipp – Fixkosten und Daueraufträge:** Nutze [Buchungsvorlagen](Buchungsvorlagen) um wiederkehrende Ausgaben (Miete, Leasing, Telefonrechnung) mit einem Klick zu buchen oder das Eingangsrechnungsformular automatisch vorzufüllen.
+
+---
+
 ## Buchung erstellen
 
 1. **Journal → „+ Buchung"**

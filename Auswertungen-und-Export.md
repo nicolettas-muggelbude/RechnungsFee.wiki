@@ -155,11 +155,11 @@ Nützlich um zu prüfen welche Kategorien hinter einer EÜR-Zeile stecken – z.
 
 ### Anlage AVEUR (Abschreibungen)
 
-Anlagegüter wie KFZ-Kauf, EDV oder Maschinen sind **nicht** in der EÜR enthalten – sie erscheinen stattdessen als Hinweis:
+Anlagegüter (KFZ, EDV, Maschinen) werden **nicht** direkt in der EÜR erfasst. Sie erscheinen als Hinweis:
 
-> „Anlagezugänge 2026: 3.400,00 € – bitte Anlage AVEUR separat ausfüllen."
+> „Anlagezugänge 2026: 3.400,00 € – Abschreibungen über Anlage AVEUR erfassen."
 
-Die Abschreibungsberechnung (AfA) ist für eine spätere Version geplant.
+Die jährliche AfA (Abschreibungsbetrag) trägst du in **EÜR Zeile 36** ein – den genauen Betrag ermittelt das **[Anlagenverzeichnis](Anlage-AVEUR)**.
 
 ### PDF-Export
 
@@ -260,6 +260,24 @@ RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land
 - Die USt-IdNr. des Empfängers muss im **Kundenstamm** hinterlegt sein, damit sie in der ZM erscheint
 - Lieferungen ohne USt-IdNr. werden mit „—" angezeigt – vor Abgabe der ZM korrigieren
 - Die ZM ersetzt **nicht** die UStVA – beide Meldungen sind separat einzureichen
+
+---
+
+## Anlage AVEUR (Anlagenverzeichnis)
+
+Erreichbar über **Auswertung → Anlage AVEUR**.
+
+→ Vollständige Dokumentation: **[Anlage AVEUR](Anlage-AVEUR)**
+
+Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und berechnet deren **jährliche Abschreibung (AfA)** nach linearer Methode mit Monatsprinzip. Die Gesamt-AfA eines Jahres trägst du in **EÜR Zeile 36** ein.
+
+| Funktion | Beschreibung |
+|----------|-------------|
+| Wirtschaftsgüter anlegen | Typ, Kaufdatum, Kaufpreis netto, Nutzungsdauer |
+| Abschreibungsplan | Tabellarische Übersicht aller Jahre mit Restbuchwert |
+| KFZ-Privatanteil | Mindert den steuerlich abziehbaren Anteil automatisch |
+| Gesamt-AfA je Jahr | Direkt ablesbar → EÜR Zeile 36 |
+| PDF-Export | Druckfertige Anlage AVEUR (A4 Querformat, nach Typ gruppiert) |
 
 ---
 
