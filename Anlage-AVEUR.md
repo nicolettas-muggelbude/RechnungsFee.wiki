@@ -2,13 +2,13 @@
 
 Erreichbar über **Auswertung → Anlage AVEUR**.
 
-Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Maschinen, Einrichtung) und berechnet deren **jährliche Abschreibung (AfA)** automatisch. Die Gesamt-AfA eines Jahres fließt in **EÜR Zeile 36** ein.
+Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Maschinen, Einrichtung) und berechnet deren **jährliche Abschreibung (AfA)** automatisch. Die Gesamt-AfA fließt direkt in die **EÜR Zeile 36** ein – kein manueller Eintrag nötig.
 
 ---
 
 ## Was ist die Anlage AVEUR?
 
-Beim Finanzamt ist die **Anlage AVEUR** (Anlagevermögen und Absetzungen) der Anhang zur EÜR – ein Verzeichnis aller Wirtschaftsgüter mit Kaufpreis, Nutzungsdauer und jährlicher Abschreibung. Du erstellst die Anlage AVEUR in RechnungsFee und überträgst nur den Gesamt-AfA-Betrag in Zeile 36 der EÜR.
+Beim Finanzamt ist die **Anlage AVEUR** (Anlagevermögen und Absetzungen) der Anhang zur EÜR – ein Verzeichnis aller Wirtschaftsgüter mit Kaufpreis, Nutzungsdauer und jährlicher Abschreibung. RechnungsFee berechnet die AfA automatisch und überträgt den Betrag selbstständig in EÜR Zeile 36.
 
 > **Wann ist sie nötig?** Sobald du ein Wirtschaftsgut anschaffst, das länger als ein Jahr genutzt wird und über der Geringwertige-Wirtschaftsgüter-Grenze (800 € netto) liegt. Typische Beispiele: Laptop, KFZ, Büromöbel, Maschinen.
 
@@ -32,7 +32,7 @@ Beim Finanzamt ist die **Anlage AVEUR** (Anlagevermögen und Absetzungen) der An
 
 ### Wirtschaftsgut deaktivieren
 
-Statt Löschen: Gut auf **„inaktiv"** setzen – der Abschreibungsplan bleibt erhalten, das Gut erscheint nicht mehr im PDF-Export und in der Gesamt-AfA.
+Statt Löschen: Gut auf **„inaktiv"** setzen – der Abschreibungsplan bleibt erhalten, das Gut erscheint nicht mehr im PDF-Export und wird nicht mehr in EÜR Zeile 36 berücksichtigt.
 
 ---
 
@@ -81,7 +81,7 @@ Das Feld „Privatanteil %" gilt für beide Methoden – der Unterschied liegt d
 | **1%-Regelung** | Entfällt – der private Nutzungswert wird pauschal mit 1 % des Bruttolistenpreises/Monat angesetzt (eigene Berechnung, nicht über dieses Feld) |
 | **Fahrtenbuch** | Am Jahresende: private km ÷ Gesamt-km = Privatanteil %; diesen Wert hier eintragen |
 
-> **Fahrtenbuch:** Das Feld bleibt während des Jahres leer (0 %) – erst nach Abschluss des Fahrtenbuchs am Jahresende trägst du den tatsächlich ermittelten Prozentsatz ein und aktualisierst den Eintrag. Der Abschreibungsplan berechnet sich dann mit dem korrekten Betrag für die Steuererklärung.
+> **Fahrtenbuch:** Das Feld bleibt während des Jahres leer (0 %) – erst nach Abschluss des Fahrtenbuchs am Jahresende trägst du den tatsächlich ermittelten Prozentsatz ein und aktualisierst den Eintrag. Die EÜR übernimmt den korrekten Betrag dann automatisch.
 
 ---
 
@@ -98,14 +98,15 @@ Klick auf ein Anlagegut → **„Abschreibungsplan"** öffnet eine Tabelle mit a
 
 ---
 
-## Jahresauswahl und Gesamt-AfA
+## Gesamt-AfA und EÜR
 
-Über die **Jahresauswahl** oben rechts wechselst du das Auswertungsjahr. Die App zeigt:
+Über die **Jahresauswahl** oben rechts wechselst du das Auswertungsjahr. Die App zeigt die **Gesamt-AfA** – Summe aller aktiven Güter für dieses Jahr.
 
-- **Gesamt-AfA [Jahr]** – Summe aller aktiven Güter → direkt in **EÜR Zeile 36** eintragen
-- Liste aller Güter mit ihrer AfA für dieses Jahr
+Dieser Betrag fließt **automatisch** in die EÜR Zeile 36 ein – du musst nichts manuell eintragen. In der EÜR erscheint eine blaue Info-Box mit dem übernommenen Betrag.
 
-> **Hinweis:** Nicht mehr aktive Güter (verkauft, deaktiviert) werden bei der Gesamt-AfA nicht berücksichtigt. Güter ohne Abschreibung im gewählten Jahr (vor Anschaffung oder vollständig abgeschrieben) erscheinen mit 0 €.
+> **Hinweis:** Deaktivierte Güter (verkauft oder manuell deaktiviert) und Güter ohne Abschreibung im gewählten Jahr (noch nicht angeschafft oder vollständig abgeschrieben) werden nicht berücksichtigt.
+
+> **Kein Journal-Eintrag nötig:** Wenn du Wirtschaftsgüter im Anlagenverzeichnis erfasst, buche die AfA **nicht** zusätzlich manuell im Journal – das würde zu einer Doppelzählung in Zeile 36 führen.
 
 ---
 
@@ -148,8 +149,7 @@ Die AfA-Tabellen des BMF geben für häufige Wirtschaftsgüter folgende Nutzungs
 
 1. **Auswertung → Anlage AVEUR** öffnen
 2. Wirtschaftsgüter anlegen (Kaufdatum, Preis, Nutzungsdauer)
-3. Jahresauswahl auf das Steuerjahr einstellen → **Gesamt-AfA** ablesen
-4. **PDF erstellen** → ausdrucken / archivieren
-5. Gesamt-AfA in **ELSTER → Anlage EÜR → Zeile 36** eintragen
+3. **Fertig** – die AfA fließt automatisch in EÜR Zeile 36 ein
+4. **PDF erstellen** → ausdrucken / als Beilage für den Steuerberater archivieren
 
 > **Hinweis:** Dieses Dokument ist eine Anzeigehilfe. RechnungsFee übernimmt keine Haftung für die steuerliche Richtigkeit – im Zweifel Steuerberater konsultieren.

@@ -155,11 +155,9 @@ Nützlich um zu prüfen welche Kategorien hinter einer EÜR-Zeile stecken – z.
 
 ### Anlage AVEUR (Abschreibungen)
 
-Anlagegüter (KFZ, EDV, Maschinen) werden **nicht** direkt in der EÜR erfasst. Sie erscheinen als Hinweis:
+Anlagegüter (KFZ, EDV, Maschinen) werden **nicht** direkt in der EÜR als Ausgabe erfasst – stattdessen fließt die jährliche AfA automatisch in **Zeile 36** ein, sobald die Güter im **[Anlagenverzeichnis](Anlage-AVEUR)** erfasst sind. Eine blaue Info-Box in der EÜR zeigt den übernommenen Betrag.
 
-> „Anlagezugänge 2026: 3.400,00 € – Abschreibungen über Anlage AVEUR erfassen."
-
-Die jährliche AfA (Abschreibungsbetrag) trägst du in **EÜR Zeile 36** ein – den genauen Betrag ermittelt das **[Anlagenverzeichnis](Anlage-AVEUR)**.
+Wenn Anlagezugänge im Journal vorhanden sind, aber noch kein Gut im Anlagenverzeichnis erfasst ist, erscheint ein amber-Hinweis mit dem Link zur Anlage AVEUR.
 
 ### PDF-Export
 
@@ -276,7 +274,7 @@ Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und 
 | Wirtschaftsgüter anlegen | Typ, Kaufdatum, Kaufpreis netto, Nutzungsdauer |
 | Abschreibungsplan | Tabellarische Übersicht aller Jahre mit Restbuchwert |
 | KFZ-Privatanteil | Mindert den steuerlich abziehbaren Anteil automatisch |
-| Gesamt-AfA je Jahr | Direkt ablesbar → EÜR Zeile 36 |
+| Gesamt-AfA je Jahr | Fließt **automatisch** in EÜR Zeile 36 ein |
 | PDF-Export | Druckfertige Anlage AVEUR (A4 Querformat, nach Typ gruppiert) |
 
 ---
