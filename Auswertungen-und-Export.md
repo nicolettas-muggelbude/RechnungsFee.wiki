@@ -267,7 +267,7 @@ Erreichbar über **Auswertung → Anlage AVEUR**.
 
 → Vollständige Dokumentation: **[Anlage AVEUR](Anlage-AVEUR)**
 
-Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und berechnet deren **jährliche Abschreibung (AfA)** nach linearer Methode mit Monatsprinzip. Die Gesamt-AfA eines Jahres trägst du in **EÜR Zeile 36** ein.
+Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und berechnet deren **jährliche Abschreibung (AfA)** nach linearer Methode mit Monatsprinzip. Die Gesamt-AfA fließt **automatisch** in **EÜR Zeile 36** ein – kein manueller Eintrag nötig.
 
 | Funktion | Beschreibung |
 |----------|-------------|
