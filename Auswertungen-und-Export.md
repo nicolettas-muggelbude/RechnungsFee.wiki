@@ -4,7 +4,7 @@
 
 ## GoBD-Export
 
-Erreichbar über **Exporte → GoBD-Export**.
+Erreichbar über **Exporte** (Tab **GoBD-Export**).
 
 Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalenderjahr:
 
@@ -281,7 +281,7 @@ Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und 
 
 ## DATEV-Export
 
-Erreichbar über **Exporte → DATEV-Export**.
+Erreichbar über **Exporte** (Tab **DATEV-Export**).
 
 Exportiert alle Journalbuchungen eines Zeitraums als **DATEV EXTF Buchungsstapel** (Format-Version 700/9) zur Übergabe an den Steuerberater.
 
@@ -338,7 +338,7 @@ Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen
 
 ### Workflow
 
-1. **Exporte → DATEV-Export** öffnen
+1. **Exporte** öffnen, Tab **DATEV-Export** wählen
 2. Beim ersten Mal: **⚙ DATEV-Konfiguration** aufklappen → Berater- und Gegenkontonummern eintragen → **Speichern**
 3. Jahr und Zeitraum wählen → **DATEV exportieren**
 4. CSV-Datei an Steuerberater übergeben (E-Mail oder Steuerberater-Portal)
@@ -347,7 +347,7 @@ Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen
 
 ## Buchhalter-CSV
 
-Erreichbar über **Exporte → Buchhalter-CSV**.
+Erreichbar über **Exporte** (Tab **Buchhalter-CSV**).
 
 Einfacher Journal-Export als Semikolon-CSV für **Excel, LibreOffice** oder andere Buchhaltungsprogramme, die kein DATEV-Format unterstützen.
 
@@ -381,6 +381,6 @@ Gleiche Optionen wie DATEV-Export: Q1–Q4, Halbjahr 1/2, Ganzes Jahr, Benutzerd
 
 ### Workflow
 
-1. **Exporte → Buchhalter-CSV** öffnen
+1. **Exporte** öffnen, Tab **Buchhalter-CSV** wählen
 2. Jahr und Zeitraum wählen → **CSV exportieren**
 3. Datei in Excel / LibreOffice öffnen oder an Steuerberater / Buchhalter weiterleiten
