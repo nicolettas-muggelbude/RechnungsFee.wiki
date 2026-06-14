@@ -26,7 +26,7 @@ Beim Finanzamt ist die **Anlage AVEÜR** (Anlagevermögen und Absetzungen) der A
 | **Kaufpreis netto** | Nettobetrag lt. Eingangsrechnung (ohne Vorsteuer) |
 | **Nutzungsdauer** | In Jahren – RechnungsFee schlägt Standardwerte vor (EDV: 3 J., KFZ: 6 J., Sonstiges: 10 J.) |
 | **Kennzeichen** | Nur bei KFZ – für die Identifikation im PDF |
-| **Privatanteil %** | Nur bei KFZ – Prozentsatz der privaten Nutzung; mindert die steuerlich abziehbare AfA |
+| **Privatanteil %** | Nur bei KFZ, nur bei **Fahrtenbuch** (Nettomethode) – kürzt die abziehbare AfA. Bei 1%-Regelung oder Bruttomethode: 0 % lassen, private Nutzung separat im Journal buchen |
 | **Verkauft am** | Wenn das Gut unterjährig verkauft wurde – AfA wird bis Verkaufsmonat berechnet |
 | **Notizen** | Freitext (Seriennummer, Leasing-Nr., …) |
 
@@ -59,9 +59,9 @@ Im Anschaffungsjahr gilt das **Monatsprinzip**: Die AfA wird nur für die verble
 
 > Die Summe aller Jahre ergibt exakt den Kaufpreis (1.200 €).
 
-### KFZ-Privatanteil
+### KFZ-Privatanteil (Nettomethode)
 
-Bei KFZ mit gemischter Nutzung mindert der **Privatanteil** die steuerlich abziehbare AfA:
+Das Feld „Privatanteil %" verwendet die **Nettomethode**: Die absetzbare AfA wird um den privaten Anteil gekürzt, der Rest fließt in EÜR Zeile 36.
 
 ```
 AfA steuerlich = Jährliche AfA × (1 − Privatanteil / 100)
@@ -72,16 +72,17 @@ AfA steuerlich = Jährliche AfA × (1 − Privatanteil / 100)
 
 Der Abschreibungsplan zeigt beide Werte (volle AfA und steuerlicher Anteil) für jedes Jahr.
 
-#### Fahrtenbuch oder 1%-Regelung?
+#### Welche Methode – Fahrtenbuch oder 1%-Regelung?
 
-Das Feld „Privatanteil %" gilt für beide Methoden – der Unterschied liegt darin, wann und wie du den Prozentsatz ermittelst:
+| Methode | Privatanteil-Feld | Buchung im Journal |
+|---------|-------------------|--------------------|
+| **Fahrtenbuch** | Am Jahresende: private km ÷ Gesamt-km = % eintragen | Entfällt (AfA-Kürzung reicht) |
+| **1%-Regelung** | **0 % lassen** – die Nettomethode passt hier nicht | Monatlich 1 % des Bruttolistenpreises als Einnahme buchen (Konto 8921 SKR03 / 4645 SKR04) |
+| **Bruttomethode** | **0 % lassen** | Volle AfA als Ausgabe + privaten Anteil separat als Einnahme im Journal |
 
-| Methode | Privatanteil ermitteln |
-|---------|------------------------|
-| **1%-Regelung** | Entfällt – der private Nutzungswert wird pauschal mit 1 % des Bruttolistenpreises/Monat angesetzt (eigene Berechnung, nicht über dieses Feld) |
-| **Fahrtenbuch** | Am Jahresende: private km ÷ Gesamt-km = Privatanteil %; diesen Wert hier eintragen |
+> **Wichtig – 1%-Regelung:** Grundlage ist immer der **Bruttolistenpreis zum Zeitpunkt der Erstzulassung** (§ 6 Abs. 1 Nr. 4 EStG) – nicht der tatsächliche Kaufpreis. Ein Gebrauchtwagen für 8.000 € mit originalem Listenpreis von 25.000 € ergibt 1 % = 250 €/Monat. Bei günstigen Gebrauchtwagen ist das Fahrtenbuch deshalb oft deutlich vorteilhafter.
 
-> **Fahrtenbuch:** Das Feld bleibt während des Jahres leer (0 %) – erst nach Abschluss des Fahrtenbuchs am Jahresende trägst du den tatsächlich ermittelten Prozentsatz ein und aktualisierst den Eintrag. Die EÜR übernimmt den korrekten Betrag dann automatisch.
+> **Fahrtenbuch:** Das Feld bleibt während des Jahres bei 0 % – erst nach Abschluss des Fahrtenbuchs am Jahresende trägst du den tatsächlich ermittelten Prozentsatz ein. Die EÜR übernimmt den korrekten Betrag automatisch.
 
 ---
 
