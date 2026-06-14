@@ -263,7 +263,7 @@ RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land
 
 ## Anlage AVEÜR (Anlagenverzeichnis)
 
-Erreichbar über **Auswertung → Anlage AVEÜR**.
+Erreichbar über **Auswertung → AVEÜR**.
 
 → Vollständige Dokumentation: **[Anlage AVEÜR](Anlage-AVEÜR)**
 

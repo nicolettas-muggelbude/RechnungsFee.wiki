@@ -65,7 +65,7 @@
   - [Zufluss-Monitor §11b](Auswertungen-und-Export#zufluss-monitor-§-11b-sgb-ii)
   - [EKS – Anlage EKS](Auswertungen-und-Export#anlage-eks-einkommenserklärung-für-selbstständige)
   - [GoBD-Export](Auswertungen-und-Export#goBD-Export)
-- [Anlage AVEÜR](Anlage-AVEÜR)
+- [AVEÜR](Anlage-AVEÜR)
   - [AfA-Berechnung](Anlage-AVEÜR#afa-berechnung-linear-monatsprinzip)
   - [KFZ-Privatanteil](Anlage-AVEÜR#kfz-privatanteil)
   - [PDF-Export](Anlage-AVEÜR#pdf-export)

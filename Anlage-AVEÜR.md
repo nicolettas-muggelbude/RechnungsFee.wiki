@@ -1,6 +1,6 @@
 # Anlage AVEÜR – Anlagenverzeichnis
 
-Erreichbar über **Auswertung → Anlage AVEÜR**.
+Erreichbar über **Auswertung → AVEÜR**.
 
 Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Maschinen, Einrichtung) und berechnet deren **jährliche Abschreibung (AfA)** automatisch. Die Gesamt-AfA fließt direkt in die **EÜR Zeile 36** ein – kein manueller Eintrag nötig.
 
@@ -148,7 +148,7 @@ Die AfA-Tabellen des BMF geben für häufige Wirtschaftsgüter folgende Nutzungs
 
 ## Workflow
 
-1. **Auswertung → Anlage AVEÜR** öffnen
+1. **Auswertung → AVEÜR** öffnen
 2. Wirtschaftsgüter anlegen (Kaufdatum, Preis, Nutzungsdauer)
 3. **Fertig** – die AfA fließt automatisch in EÜR Zeile 36 ein
 4. **PDF erstellen** → ausdrucken / als Beilage für den Steuerberater archivieren
