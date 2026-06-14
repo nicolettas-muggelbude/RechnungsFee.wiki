@@ -218,6 +218,69 @@ Bei Rechnungen mit §25a-Positionen (Gebrauchtwarenhandel) wird die USt nur auf 
 
 ---
 
+## Jahresumsatzsteuererklärung (USt 2A)
+
+Erreichbar über **Auswertung → Jahres-USt**.
+
+RechnungsFee berechnet alle Kennziffern der Jahresumsatzsteuererklärung direkt aus den **Journalbuchungen des Wirtschaftsjahres** und stellt sie als **Anzeigehilfe** bereit – zum manuellen Eintragen in [ELSTER](https://www.elster.de) oder zur Weitergabe an den Steuerberater.
+
+### Jahresauswahl
+
+Wirtschaftsjahr wählen → alle KZ-Werte werden sofort berechnet. Standard: letztes abgeschlossenes Jahr.
+
+### Kleinunternehmer §19 UStG
+
+| KZ | Beschreibung |
+|----|--------------|
+| **48** | Gesamtumsatz des Jahres – Betriebseinnahmen ohne Privateinlagen (§19 Abs. 1 UStG) |
+
+Das Finanzamt prüft anhand von KZ 48, ob du die §19-Freigrenze eingehalten hast. Du schuldest keine USt, trägst aber den Gesamtumsatz in der Erklärung ein (USt 2A, Zeile 23).
+
+### Reguläre Steuerpflichtige
+
+Nur Kennziffern mit Betrag ≠ 0 werden angezeigt, gruppiert nach Abschnitt:
+
+| KZ | Beschreibung |
+|----|--------------|
+| **81** | Umsätze 19 % – Bemessungsgrundlage |
+| **83** | Umsatzsteuer 19 % |
+| **86** | Umsätze 7 % – Bemessungsgrundlage |
+| **88** | Umsatzsteuer 7 % |
+| **41** | Innergemeinschaftliche Lieferungen (§4 Nr. 1b UStG) |
+| **89** | Steuerpflichtiger ig. Erwerb 19 % |
+| **93** | Umsatzsteuer ig. Erwerb 19 % |
+| **46/47** | §13b Abs. 1 – sonstige Leistungen EU-Unternehmer |
+| **84/85** | §13b Abs. 2 – andere Leistungen (Bau, Telekommunikation …) |
+| **66** | Vorsteuer aus Rechnungen (§15 Abs. 1 Satz 1 Nr. 1 UStG) |
+| **61** | Vorsteuer aus ig. Erwerb (§15 Abs. 1 Satz 1 Nr. 3 UStG) |
+| **67** | Vorsteuer aus §13b-Leistungen (§15 Abs. 1 Satz 1 Nr. 4 UStG) |
+
+### Jahressteuer & Vorauszahlungsanrechnung
+
+- **Jahressteuer** = Summe aller Ausgangs-USt − Vorsteuer
+- **KZ 76** – Summe der geleisteten Vorauszahlungen: wird automatisch aus den gespeicherten Voranmeldungen ermittelt. Wenn keine Voranmeldungen gespeichert wurden, erscheint ein Hinweis – in ELSTER dann manuell unter KZ 76 eintragen.
+- **Verbleibende Zahllast / Erstattung** = Jahressteuer − Vorauszahlungen
+
+### Anlage UR
+
+Wenn innergemeinschaftliche Umsätze oder §13b-Leistungen vorhanden sind (KZ 41/89/93/46/84 ≠ 0), zeigt RechnungsFee einen roten Hinweis: Die **Anlage UR** muss separat in ELSTER ausgefüllt werden (Aufschlüsselung nach EU-Ländern). RechnungsFee selbst erstellt keine Anlage UR.
+
+### PDF-Export
+
+**„📄 PDF"** → Anzeigehilfe mit allen KZ-Werten zum Ausdrucken oder als Beilage für den Steuerberater.
+
+### Workflow
+
+1. **Auswertung → Jahres-USt** öffnen, Wirtschaftsjahr wählen
+2. KZ-Werte prüfen und mit den Voranmeldungen des Jahres abgleichen
+3. PDF speichern (Dokumentation / Steuerberater)
+4. [ELSTER](https://www.elster.de) öffnen → **Umsatzsteuererklärung (USt 2A)** ausfüllen → absenden
+5. Falls Anlage UR angezeigt: diese ebenfalls in ELSTER ausfüllen
+
+> **Hinweis:** Die Jahreserklärung basiert direkt auf den Journalbuchungen (Ist-Versteuerung / Zuflussprinzip). KZ 62 (Einfuhrumsatzsteuer), KZ 50 (unterjähriger §19-Wechsel) und Reiseleistungen §25 sind nicht abgedeckt.
+
+---
+
 ## ZM – Zusammenfassende Meldung (§18a UStG)
 
 Erreichbar über **Auswertung → ZM** – erscheint nur wenn innergemeinschaftliche Buchungen existieren.
