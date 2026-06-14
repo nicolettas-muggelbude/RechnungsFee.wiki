@@ -69,6 +69,12 @@ Das Journal lässt sich filtern nach:
 - Kategorie
 - Zahlungsart (Bar / Unbar)
 
+### Nur bebuchte Kategorien
+
+Direkt neben dem Kategorie-Dropdown sitzt der Toggle **„Nur bebuchte"**. Wenn aktiv, zeigt die Auswahlliste nur Kategorien die mindestens eine Buchung haben – leere Kategorien werden ausgeblendet. Das erleichtert Prüf- und Abstimmarbeiten (z. B. vor der UStVA oder EÜR), weil du dich nur durch tatsächlich verwendete Konten klickst.
+
+> Stornierte Buchungen zählen mit – eine Kategorie bleibt sichtbar auch wenn der Saldo null ist.
+
 Alle aktiven Filter werden beim Export übernommen.
 
 ---
