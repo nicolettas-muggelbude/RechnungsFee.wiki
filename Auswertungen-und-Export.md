@@ -4,7 +4,7 @@
 
 ## GoBD-Export
 
-Erreichbar über **Auswertung → GoBD-Export**.
+Erreichbar über **Exporte → GoBD-Export**.
 
 Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalenderjahr:
 
@@ -281,6 +281,64 @@ Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und 
 
 ## DATEV-Export
 
-> Noch in Entwicklung – geplant für v0.4
+Erreichbar über **Exporte → DATEV-Export**.
 
-Export der Buchungen als DATEV-Buchungsstapel CSV (EXTF-Format) zur Übergabe an den Steuerberater.
+Exportiert alle Journalbuchungen eines Zeitraums als **DATEV EXTF Buchungsstapel** (Format-Version 700/9) zur Übergabe an den Steuerberater.
+
+> ⚠ **Beta:** Das Format wurde nach DATEV-Spezifikation implementiert, konnte mangels DATEV-Lizenz aber nicht gegen die echte Software getestet werden. Wir bitten um Rückmeldung – Fehler gerne als [GitHub-Issue](https://github.com/nicolettas-muggelbude/RechnungsFee/issues) melden.
+
+### Zeitraumauswahl
+
+| Option | Zeitraum |
+|--------|----------|
+| Q1–Q4 | Einzelnes Quartal |
+| Halbjahr 1 / 2 | Jan–Jun bzw. Jul–Dez |
+| Ganzes Jahr | 01.01.–31.12. |
+| Benutzerdefiniert | Freies Von/Bis-Datum |
+
+### BU-Schlüssel
+
+RechnungsFee setzt den Buchungsschlüssel automatisch je Eintrag:
+
+| BU-Schlüssel | Bedeutung |
+|---|---|
+| (leer) | Steuerfrei / §19 Kleinunternehmer / kein Steuerausweis |
+| **2** | 7 % USt / Vorsteuer |
+| **9** | 19 % USt / Vorsteuer |
+| **89** | Innergemeinschaftlicher Erwerb 19 % (§1a UStG) |
+| **93** | Innergemeinschaftlicher Erwerb 7 % (§1a UStG) |
+| **94** | Reverse Charge §13b (Bauleistungen / EU-Dienstleistungen) |
+| **57** | §25a Differenzbesteuerung – Umsatz = Brutto-Handelsmarge |
+
+### Gegenkonto-Konfiguration
+
+Das **Gegenkonto** (Bank/Kasse-Konto) muss einmalig hinterlegt werden – der Steuerberater nennt dir die passenden Nummern. Ohne Konfiguration werden SKR-Standardwerte verwendet:
+
+| Zahlungsart | SKR03 Standard | SKR04 Standard |
+|-------------|---------------|---------------|
+| Bar (Kasse) | 1000 | 1000 |
+| Bank / Überweisung | 1200 | 1800 |
+| Karte (EC / Kredit) | 1200 | 1800 |
+| PayPal | 1360 | 1460 |
+
+Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen und speichern.
+
+### Was enthält die Datei?
+
+- Eine Zeile pro Journaleintrag (Modus A – Zuflussprinzip / EÜR)
+- Sachkonto aus dem Journal-Snapshot der Kategorie zum Buchungszeitpunkt
+- Dateiname: `DATEV_Buchungsstapel_YYYYMMDD_YYYYMMDD.csv`
+- Encoding: UTF-8 mit BOM, Semikolon-getrennt, Dezimalkomma
+
+### Einschränkungen (v0.3.16)
+
+- **Eine Kasse / ein Bankkonto:** Mehrere Kassen (z. B. Kaffeekasse, POS) oder mehrere Bankkonten teilen sich je ein Gegenkonto – getrennte Kontonummern pro Kasse sind erst nach dem geplanten `konto_id`-Umbau möglich (→ Issue #162)
+- **PayPal / Klarna / Mollie:** Alle Zahlungsdienste außer PayPal werden aktuell als Bank gebucht; eigene Konten pro Dienst ebenfalls ab Issue #162
+- **Buchungen ohne Sachkonto** (kein SKR-Konto in der Kategorie hinterlegt) werden übersprungen – die Exportmeldung zeigt die Anzahl
+
+### Workflow
+
+1. **Exporte → DATEV-Export** öffnen
+2. Beim ersten Mal: **⚙ DATEV-Konfiguration** aufklappen → Berater- und Gegenkontonummern eintragen → **Speichern**
+3. Jahr und Zeitraum wählen → **DATEV exportieren**
+4. CSV-Datei an Steuerberater übergeben (E-Mail oder Steuerberater-Portal)
