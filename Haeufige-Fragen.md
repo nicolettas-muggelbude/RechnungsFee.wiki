@@ -23,7 +23,7 @@ Nein. Das Passwort wird nirgendwo gespeichert. Ohne Passwort ist eine verschlüs
 Ja – seit v0.3.13. Beim Anlegen einer Vorlage den Umschalter auf **📥 Einnahme** setzen. Die Kategorienliste zeigt dann die passenden Erlös-Kategorien (z. B. Eigenverbrauch, Sonstige Einnahmen). Typische Anwendungsfälle: monatlicher Eigenverbrauch Telefon, Sachentnahmen Waren. Siehe [Buchungsvorlagen → Einnahmen-Vorlagen](Buchungsvorlagen#einnahmen-vorlagen).
 
 **Muss ich jeden Laptop / PC einzeln ins Anlagenverzeichnis eintragen?**
-Nein – wenn der Nettokaufpreis **unter 800 € netto** liegt, gilt das Gerät als Geringwertiges Wirtschaftsgut (GWG) und kann sofort als Betriebsausgabe abgezogen werden. Buche es direkt im Journal mit der Kategorie **„EDV / Software (Sofortabschreibung)"**. Das [Anlagenverzeichnis (Anlage AVEUR)](Anlage-AVEUR) ist nur für Güter über 800 € netto nötig.
+Nein – wenn der Nettokaufpreis **unter 800 € netto** liegt, gilt das Gerät als Geringwertiges Wirtschaftsgut (GWG) und kann sofort als Betriebsausgabe abgezogen werden. Buche es direkt im Journal mit der Kategorie **„EDV / Software (Sofortabschreibung)"**. Das [Anlagenverzeichnis (Anlage AVEÜR)](Anlage-AVEUR) ist nur für Güter über 800 € netto nötig.
 
 ---
 

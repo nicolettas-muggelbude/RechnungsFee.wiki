@@ -1,14 +1,14 @@
-# Anlage AVEUR – Anlagenverzeichnis
+# Anlage AVEÜR – Anlagenverzeichnis
 
-Erreichbar über **Auswertung → Anlage AVEUR**.
+Erreichbar über **Auswertung → Anlage AVEÜR**.
 
 Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Maschinen, Einrichtung) und berechnet deren **jährliche Abschreibung (AfA)** automatisch. Die Gesamt-AfA fließt direkt in die **EÜR Zeile 36** ein – kein manueller Eintrag nötig.
 
 ---
 
-## Was ist die Anlage AVEUR?
+## Was ist die Anlage AVEÜR?
 
-Beim Finanzamt ist die **Anlage AVEUR** (Anlagevermögen und Absetzungen) der Anhang zur EÜR – ein Verzeichnis aller Wirtschaftsgüter mit Kaufpreis, Nutzungsdauer und jährlicher Abschreibung. RechnungsFee berechnet die AfA automatisch und überträgt den Betrag selbstständig in EÜR Zeile 36.
+Beim Finanzamt ist die **Anlage AVEÜR** (Anlagevermögen und Absetzungen) der Anhang zur EÜR – ein Verzeichnis aller Wirtschaftsgüter mit Kaufpreis, Nutzungsdauer und jährlicher Abschreibung. RechnungsFee berechnet die AfA automatisch und überträgt den Betrag selbstständig in EÜR Zeile 36.
 
 > **Wann ist sie nötig?** Sobald du ein Wirtschaftsgut anschaffst, das länger als ein Jahr genutzt wird und über der Geringwertige-Wirtschaftsgüter-Grenze (800 € netto) liegt. Typische Beispiele: Laptop, KFZ, Büromöbel, Maschinen.
 
@@ -112,7 +112,7 @@ Dieser Betrag fließt **automatisch** in die EÜR Zeile 36 ein – du musst nich
 
 ## PDF-Export
 
-**„📄 Anlage AVEUR [Jahr]"** erzeugt ein druckfertiges A4-Querformat-Dokument:
+**„📄 Anlage AVEÜR [Jahr]"** erzeugt ein druckfertiges A4-Querformat-Dokument:
 
 | Abschnitt | Inhalt |
 |-----------|--------|
@@ -147,7 +147,7 @@ Die AfA-Tabellen des BMF geben für häufige Wirtschaftsgüter folgende Nutzungs
 
 ## Workflow
 
-1. **Auswertung → Anlage AVEUR** öffnen
+1. **Auswertung → Anlage AVEÜR** öffnen
 2. Wirtschaftsgüter anlegen (Kaufdatum, Preis, Nutzungsdauer)
 3. **Fertig** – die AfA fließt automatisch in EÜR Zeile 36 ein
 4. **PDF erstellen** → ausdrucken / als Beilage für den Steuerberater archivieren

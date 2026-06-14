@@ -153,11 +153,11 @@ Nützlich um zu prüfen welche Kategorien hinter einer EÜR-Zeile stecken – z.
 
 ---
 
-### Anlage AVEUR (Abschreibungen)
+### Anlage AVEÜR (Abschreibungen)
 
 Anlagegüter (KFZ, EDV, Maschinen) werden **nicht** direkt in der EÜR als Ausgabe erfasst – stattdessen fließt die jährliche AfA automatisch in **Zeile 36** ein, sobald die Güter im **[Anlagenverzeichnis](Anlage-AVEUR)** erfasst sind. Eine blaue Info-Box in der EÜR zeigt den übernommenen Betrag.
 
-Wenn Anlagezugänge im Journal vorhanden sind, aber noch kein Gut im Anlagenverzeichnis erfasst ist, erscheint ein amber-Hinweis mit dem Link zur Anlage AVEUR.
+Wenn Anlagezugänge im Journal vorhanden sind, aber noch kein Gut im Anlagenverzeichnis erfasst ist, erscheint ein amber-Hinweis mit dem Link zur Anlage AVEÜR.
 
 ### PDF-Export
 
@@ -261,11 +261,11 @@ RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land
 
 ---
 
-## Anlage AVEUR (Anlagenverzeichnis)
+## Anlage AVEÜR (Anlagenverzeichnis)
 
-Erreichbar über **Auswertung → Anlage AVEUR**.
+Erreichbar über **Auswertung → Anlage AVEÜR**.
 
-→ Vollständige Dokumentation: **[Anlage AVEUR](Anlage-AVEUR)**
+→ Vollständige Dokumentation: **[Anlage AVEÜR](Anlage-AVEUR)**
 
 Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und berechnet deren **jährliche Abschreibung (AfA)** nach linearer Methode mit Monatsprinzip. Die Gesamt-AfA fließt **automatisch** in **EÜR Zeile 36** ein – kein manueller Eintrag nötig.
 
@@ -275,7 +275,7 @@ Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Sonstiges) und 
 | Abschreibungsplan | Tabellarische Übersicht aller Jahre mit Restbuchwert |
 | KFZ-Privatanteil | Mindert den steuerlich abziehbaren Anteil automatisch |
 | Gesamt-AfA je Jahr | Fließt **automatisch** in EÜR Zeile 36 ein |
-| PDF-Export | Druckfertige Anlage AVEUR (A4 Querformat, nach Typ gruppiert) |
+| PDF-Export | Druckfertige Anlage AVEÜR (A4 Querformat, nach Typ gruppiert) |
 
 ---
 
