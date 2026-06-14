@@ -342,3 +342,45 @@ Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen
 2. Beim ersten Mal: **⚙ DATEV-Konfiguration** aufklappen → Berater- und Gegenkontonummern eintragen → **Speichern**
 3. Jahr und Zeitraum wählen → **DATEV exportieren**
 4. CSV-Datei an Steuerberater übergeben (E-Mail oder Steuerberater-Portal)
+
+---
+
+## Buchhalter-CSV
+
+Erreichbar über **Exporte → Buchhalter-CSV**.
+
+Einfacher Journal-Export als Semikolon-CSV für **Excel, LibreOffice** oder andere Buchhaltungsprogramme, die kein DATEV-Format unterstützen.
+
+### Spalten
+
+| Spalte | Inhalt |
+|--------|--------|
+| **Datum** | TT.MM.JJJJ |
+| **Belegnr** | Interne Belegnummer (z. B. `260001`) |
+| **Externe Belegnr** | Eingangsrechnung- oder Fremdbelegnummer |
+| **Beschreibung** | Buchungstext |
+| **Kategorie** | Kategoriename (z. B. „Büromaterial") |
+| **Zahlungsart** | Bar / Bank / Karte / PayPal |
+| **Art** | Einnahme / Ausgabe |
+| **Netto** | Nettobetrag (Dezimalkomma) |
+| **USt-Satz %** | z. B. `19,00` |
+| **USt-Betrag** | Umsatz- oder Vorsteuer-Betrag |
+| **Brutto** | Bruttobetrag |
+
+### Format
+
+- **Encoding:** UTF-8 mit BOM → direkt in Excel / LibreOffice öffenbar ohne Zeichensatzprobleme
+- **Trennzeichen:** Semikolon
+- **Zahlen:** Dezimalkomma, kein Tausender-Trennzeichen
+- **Datum:** TT.MM.JJJJ
+- **Dateiname:** `Buchhalter_CSV_YYYYMMDD_YYYYMMDD.csv`
+
+### Zeitraumauswahl
+
+Gleiche Optionen wie DATEV-Export: Q1–Q4, Halbjahr 1/2, Ganzes Jahr, Benutzerdefiniert.
+
+### Workflow
+
+1. **Exporte → Buchhalter-CSV** öffnen
+2. Jahr und Zeitraum wählen → **CSV exportieren**
+3. Datei in Excel / LibreOffice öffnen oder an Steuerberater / Buchhalter weiterleiten
