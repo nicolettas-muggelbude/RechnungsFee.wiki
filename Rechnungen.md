@@ -227,14 +227,24 @@ In der grünen Vorlage (Vorlage 1) ersetzt der Einleitungstext den Standardsatz 
 
 ## PDF erstellen & versenden
 
-In der Rechnungsdetailansicht:
+In der Rechnungsdetailansicht unterscheidet RechnungsFee zwischen Entwurf und finalisierten Rechnungen:
+
+### Entwurf
 
 | Aktion | Beschreibung |
 |--------|-------------|
-| **PDF** | PDF öffnen / herunterladen |
-| **Kopie** | PDF mit „KOPIE"-Stempel |
-| **✉️ Mail senden** | Bei aktivem SMTP: Compose-Dialog mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Sonst: OS-Mailprogramm öffnen (mailto:) |
+| **Vorschau** | Generiert ein PDF zur Ansicht – kein Original wird gespeichert, kein `ausgegeben`-Flag gesetzt |
+
+### Finalisierte Rechnung
+
+| Aktion | Beschreibung |
+|--------|-------------|
+| **Drucken** | Öffnet das PDF zum Drucken. Beim **ersten Klick** wird das Original-PDF gespeichert und der Button wechselt auf „Kopie drucken" |
+| **Kopie drucken** | Lädt das gespeicherte Original und legt ein rotes KOPIE-Wasserzeichen diagonal darüber – Inhalt identisch zum Original |
+| **✉️ Mail senden** | Öffnet den Compose-Dialog (SMTP) mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Beim **ersten Versand** wird das Original gespeichert; danach wird die Kopie gesendet (Buttontext: „Kopie senden") |
 | **ZUGFeRD** | Strukturierte E-Rechnung (nur bei aktiviertem ZUGFeRD-Kunden) |
+
+> **Warum Original speichern?** Der Inhalt einer Rechnung kann sich nach der Finalisierung nicht mehr ändern – aber Stammdaten wie Firmenname oder Bankverbindung können es. Das gespeicherte Original friert den Zustand beim ersten Ausdruck ein, sodass alle Kopien immer identisch zum tatsächlich versendeten Dokument sind.
 
 → SMTP einrichten und Vorlagen konfigurieren: [Dokumente per E-Mail senden](E-Mail-Versand)
 
@@ -298,7 +308,7 @@ Das PDF-Deckblatt zeigt **„Gutschrift"** statt „Rechnung" und enthält einen
 
 > *„Gutschrift zu Rechnung RE-260042"*
 
-Vor der Rückerstattung kann nur eine **Vorschau** geöffnet werden (kein `ausgegeben`-Flag). Das endgültige PDF steht erst nach der Buchung der Rückerstattung zur Verfügung.
+Vor der Rückerstattung lässt sich die Gutschrift bereits drucken oder per Mail versenden – das Original wird dabei noch **nicht** archiviert und kein `ausgegeben`-Flag gesetzt. Erst beim ersten Druck oder Mailversand **nach** der Buchung der Rückerstattung wird das Original gespeichert (danach erscheinen Kopien mit KOPIE-Wasserzeichen).
 
 ### Teilgutschrift
 
