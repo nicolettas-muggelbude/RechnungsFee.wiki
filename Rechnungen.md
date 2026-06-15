@@ -246,6 +246,12 @@ In der Rechnungsdetailansicht unterscheidet RechnungsFee zwischen Entwurf und fi
 
 > **Warum Original speichern?** Der Inhalt einer Rechnung kann sich nach der Finalisierung nicht mehr ändern – aber Stammdaten wie Firmenname oder Bankverbindung können es. Das gespeicherte Original friert den Zustand beim ersten Ausdruck ein, sodass alle Kopien immer identisch zum tatsächlich versendeten Dokument sind.
 
+### Versand-Nachweis
+
+Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original versandt"** Datum und Uhrzeit des Versands – z. B. `16.06.2026 10:30`. Das ist praktisch als schneller Nachweis wenn ein Kunde behauptet, das Dokument nicht erhalten zu haben, ohne dafür im Mailprogramm suchen zu müssen.
+
+> **Hinweis:** Ob die Mail tatsächlich im „Gesendet"-Ordner des Mailprogramms landet, hängt vom Anbieter ab. Gmail und Outlook speichern gesendete Mails automatisch; bei anderen Anbietern oder eigenen Servern ist das nicht garantiert. Der Zeitstempel in RechnungsFee ist der zuverlässige Nachweis.
+
 → SMTP einrichten und Vorlagen konfigurieren: [Dokumente per E-Mail senden](E-Mail-Versand)
 
 ---
