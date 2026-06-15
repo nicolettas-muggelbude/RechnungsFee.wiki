@@ -20,6 +20,7 @@
 - [Lieferscheine](Lieferscheine)
   - [Sammelrechnung](Lieferscheine#sammelrechnung)
 - [Rechnungen](Rechnungen)
+  - [Rabatt](Rechnungen#rabatt)
   - [Gutschriften](Rechnungen#gutschriften)
   - [Tastaturkürzel](Rechnungen#tastaturkürzel)
 - [Wiederkehrende Rechnungen](Wiederkehrende-Rechnungen)

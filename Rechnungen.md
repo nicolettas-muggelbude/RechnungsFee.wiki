@@ -19,7 +19,8 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Fällig am | Wird aus Datum + Zahlungsziel berechnet |
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
 | Kunde | Aus Kundenliste wählen oder frei eingeben |
-| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, USt-Satz |
+| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
+| Rechnungsrabatt % | Optional – pauschaler Abschlag auf die Gesamtsumme |
 
 3. **„Entwurf speichern"** oder **„Rechnung erstellen"**
 
@@ -114,6 +115,72 @@ Buttons:
 **Auf der Rechnung** erscheint eine Skonto-Zeile: `2% Skonto bei Zahlung bis 03.06.2026: 98,00 €`
 
 **Giro-Code mit Skonto:** zwei QR-Codes nebeneinander – links Skonto-Betrag, rechts Vollbetrag.
+
+---
+
+## Rabatt
+
+RechnungsFee unterstützt Rabatte auf zwei Ebenen: pro Position und auf die gesamte Rechnung. Beide werden als Prozentsatz eingegeben.
+
+### Positionsrabatt
+
+In der Positionstabelle gibt es für jede Zeile ein **Rabatt %-Feld** (rechts neben dem Einzelpreis):
+
+| Spalte | Bedeutung |
+|--------|-----------|
+| Einzelpreis | Normalpreis pro Stück (wie eingegeben) |
+| Rabatt % | Prozentualer Abschlag auf den Einzelpreis dieser Position |
+| USt % | Steuersatz – wird auf den rabattierten Preis angewendet |
+
+Der Rabatt wird erst auf die berechnete Summe sichtbar – so bleibt der ursprüngliche Preis nachvollziehbar:
+
+```
+Webdesign-Paket   1 Stück   800,00 €   →  800,00 €  (Gesamtpreis)
+  10 % Rabatt                           −  80,00 €
+                                        ─────────
+                                           720,00 €  (in Summe)
+```
+
+**Tipp:** Das Feld leer lassen entspricht 0 % (kein Rabatt). Es reicht, nur die Positionen mit einem Rabatt auszufüllen.
+
+### Rechnungsrabatt
+
+Mit dem Feld **„Rechnungsrabatt %"** (über dem Skonto-Feld) lässt sich ein pauschaler Abschlag auf die gesamte Rechnungssumme vergeben, z. B. für Mengen- oder Treuerabatte:
+
+```
+Position 1   500,00 €
+Position 2   300,00 €
+─────────────────────
+Zwischensumme   800,00 €
+5 % Rabatt     − 40,00 €
+─────────────────────
+Brutto          760,00 €
+```
+
+Der Rechnungsrabatt wird **nach** dem Positionsrabatt angewendet – beide können kombiniert werden.
+
+### Darstellung auf dem PDF
+
+Auf der Rechnung erscheint für jede rabattierte Position eine kleine Unterzeile:
+
+```
+Pos  Beschreibung       Menge  Einzelpreis  USt    Netto
+ 1   Webdesign-Paket      1    800,00 €    19 %   800,00 €
+     10 % Rabatt                                  −80,00 €
+```
+
+Im Summenblock wird bei einem Rechnungsrabatt zusätzlich eine Zwischensumme ausgewiesen:
+
+```
+Zwischensumme    800,00 €
+5 % Rabatt      − 40,00 €
+Gesamtbetrag    760,00 €
+```
+
+### Buchhaltung
+
+- Rabatte reduzieren den **Nettobetrag** und damit die USt-Bemessungsgrundlage – die USt wird immer auf den Preis **nach** Rabatt berechnet.
+- In der EÜR fließt der tatsächlich vereinnahmte Betrag ein (nach Skonto und Rabatt).
 
 ---
 
