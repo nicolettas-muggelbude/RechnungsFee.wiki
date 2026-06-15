@@ -184,6 +184,47 @@ Gesamtbetrag    760,00 €
 
 ---
 
+## Einleitungstext
+
+Ausgangsrechnungen, Angebote, Aufträge und Proforma-Rechnungen können einen **Einleitungstext** enthalten – einen freien Text, der **vor der Positionstabelle** erscheint. Typische Verwendung: Anrede, Bezug auf ein Angebot oder eine Leistungsbeschreibung.
+
+### Globaler Standard (für alle Rechnungen)
+
+**Einstellungen → Unternehmen → Tab „Rechnungen" → „Einleitungstext auf Rechnungen"**
+
+Dieser Text wird auf jeder Ausgangsrechnung ausgegeben, sofern er nicht pro Rechnung überschrieben wird. Leer lassen, wenn kein Standardtext gewünscht ist.
+
+### Pro Rechnung überschreiben
+
+Im Rechnungsformular gibt es das Feld **„Einleitungstext"** (unter den Positionen, über den Notizen). Ein dort eingetragener Text ersetzt den globalen Standard für genau diese Rechnung.
+
+> **Leer lassen = globaler Standard gilt.** Ein leeres Feld überschreibt den Standard *nicht* – der globale Text bleibt aktiv.
+
+### Markdown-Formatierung
+
+Der Einleitungstext unterstützt einfache Textformatierung:
+
+| Syntax | Ergebnis |
+|--------|----------|
+| `**Lieber Kunde**` | **Fettschrift** |
+| `*vielen Dank*` | *Kursivschrift* |
+| Zeilenumbruch mit Enter | Neuer Absatz im PDF |
+
+**Beispiel:**
+
+```
+**Liebe Frau Muster,**
+
+vielen Dank für Ihr Vertrauen. Bezug nehmend auf unser Angebot vom 01.06.2026
+stellen wir Ihnen folgende Leistungen in Rechnung:
+```
+
+### Vorlage 1 (Grün)
+
+In der grünen Vorlage (Vorlage 1) ersetzt der Einleitungstext den Standardsatz „Vielen Dank für Dein Vertrauen…". Die persönliche Anrede (z. B. „Hallo Max,") bleibt immer erhalten.
+
+---
+
 ## PDF erstellen & versenden
 
 In der Rechnungsdetailansicht:

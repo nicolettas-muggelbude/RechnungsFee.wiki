@@ -21,6 +21,7 @@
   - [Sammelrechnung](Lieferscheine#sammelrechnung)
 - [Rechnungen](Rechnungen)
   - [Rabatt](Rechnungen#rabatt)
+  - [Einleitungstext](Rechnungen#einleitungstext)
   - [Gutschriften](Rechnungen#gutschriften)
   - [Tastaturkürzel](Rechnungen#tastaturkürzel)
 - [Wiederkehrende Rechnungen](Wiederkehrende-Rechnungen)
