@@ -32,6 +32,10 @@ Der Umschalter oberhalb der Positionstabelle wechselt zwischen:
 ### Artikel-Schnellauswahl
 In der Beschreibungsspalte kann über die Suche ein Artikel ausgewählt werden – Preis und USt-Satz werden automatisch übernommen.
 
+Wenn der ausgewählte Artikel einen **Artikelcode** (SKU / EAN) hinterlegt hat, erscheint dieser im Detail-Panel unter der Positionsbeschreibung. Auf dem **PDF** blendet RechnungsFee automatisch eine eigene **„Art.-Nr."**-Spalte ganz links in der Positionstabelle ein – aber nur, wenn mindestens eine Position einen Artikelcode trägt. Positionen ohne Artikelcode zeigen in dieser Spalte eine leere Zelle.
+
+> **Tipp:** Den Artikelcode pflegst du unter **Stammdaten → Artikel → Hersteller / Artikelcode** (Feld nur beim Typ „Artikel" sichtbar).
+
 Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orangenen `§25a`-Badge** gekennzeichnet. Nach der Auswahl wird automatisch `§25a` in der USt-Spalte angezeigt statt eines Prozentsatzes.
 
 → Mehr zur §25a-Einrichtung: [Stammdaten → Differenzbesteuerung §25a UStG](Stammdaten#differenzbesteuerung-25a-ustg)
@@ -182,12 +186,20 @@ Der Rechnungsrabatt wird **nach** dem Positionsrabatt angewendet – beide könn
 
 ### Darstellung auf dem PDF
 
-Auf der Rechnung erscheint für jede rabattierte Position eine kleine Unterzeile:
+**Art.-Nr.-Spalte:** Wenn mindestens eine Position einen Artikelcode hat, erscheint ganz links in der Positionstabelle eine eigene Spalte „Art.-Nr.". Positionen ohne Artikelcode zeigen dort eine leere Zelle. Die Beschreibungsspalte verkleinert sich entsprechend.
 
 ```
-Pos  Beschreibung       Menge  Einzelpreis  USt    Netto
- 1   Webdesign-Paket      1    800,00 €    19 %   800,00 €
-     10 % Rabatt                                  −80,00 €
+Art.-Nr.   Beschreibung          Menge  Einzelpreis  USt   Netto
+ART-0042   Webdesign-Paket         1     800,00 €   19 %  800,00 €
+           Logo-Design             1     200,00 €   19 %  200,00 €
+```
+
+**Positionsrabatt:** Für jede rabattierte Position erscheint eine kleine Unterzeile:
+
+```
+Art.-Nr.   Beschreibung          Menge  Einzelpreis  USt   Netto
+ART-0042   Webdesign-Paket         1    800,00 €    19 %  800,00 €
+           10 % Rabatt                                    −80,00 €
 ```
 
 Im Summenblock wird bei einem Rechnungsrabatt zusätzlich eine Zwischensumme ausgewiesen. Bei Prozentrabatt erscheint „Rabatt X %", bei Festbetrag „Abzug":

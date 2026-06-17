@@ -75,7 +75,7 @@ Artikel für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen un
 | VK-Netto / VK-Brutto | Verkaufspreis – Netto und Brutto werden gegenseitig berechnet |
 | EK-Netto / EK-Brutto | Einkaufspreis (nur Artikel + Fremdleistung) |
 | Lieferant | Verknüpfung mit Lieferantenstamm (bei Fremdleistung Pflicht) |
-| Hersteller / Artikelcode | Herstellerangaben (nur Artikel) |
+| Hersteller / Artikelcode | Herstellername und eigene SKU/EAN (nur Artikel-Typ). Wenn ein Artikelcode gesetzt ist, erscheint auf der Rechnung eine eigene **„Art.-Nr."**-Spalte im PDF – automatisch, ohne weiteren Aufwand |
 | Beschreibung | Langer Freitext – erscheint nicht automatisch auf der Rechnung |
 | Warengruppe / Servicegruppe / Fremdleistungsgruppe | Zuordnung zu einer Gruppe – siehe unten |
 
