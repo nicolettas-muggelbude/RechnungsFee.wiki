@@ -363,15 +363,19 @@ Exportiert alle Journalbuchungen eines Zeitraums als **DATEV EXTF Buchungsstapel
 
 RechnungsFee setzt den Buchungsschlüssel automatisch je Eintrag:
 
-| BU-Schlüssel | Bedeutung |
-|---|---|
-| (leer) | Steuerfrei / §19 Kleinunternehmer / kein Steuerausweis |
-| **2** | 7 % USt / Vorsteuer |
-| **9** | 19 % USt / Vorsteuer |
-| **89** | Innergemeinschaftlicher Erwerb 19 % (§1a UStG) |
-| **93** | Innergemeinschaftlicher Erwerb 7 % (§1a UStG) |
-| **94** | Reverse Charge §13b (Bauleistungen / EU-Dienstleistungen) |
-| **57** | §25a Differenzbesteuerung – Umsatz = Brutto-Handelsmarge |
+| BU-Schlüssel | Gilt für | Bedeutung |
+|---|---|---|
+| (leer) | Einnahmen + Ausgaben | Steuerfrei / §19 Kleinunternehmer / DATEV-Automatikkonto (AM) |
+| **2** | Einnahmen | 7 % USt auf nicht-automatischen Erlöskonten (z. B. 8910, 8911) |
+| **3** | Einnahmen | 19 % USt auf nicht-automatischen Erlöskonten |
+| **8** | Ausgaben | 7 % Vorsteuer |
+| **9** | Ausgaben | 19 % Vorsteuer |
+| **89** | Einnahmen | Innergemeinschaftlicher Erwerb 19 % (§1a UStG) |
+| **93** | Einnahmen | Innergemeinschaftlicher Erwerb 7 % (§1a UStG) |
+| **94** | Einnahmen/Ausgaben | Reverse Charge §13b (Bauleistungen / EU-Dienstleistungen) |
+| **57** | Einnahmen | §25a Differenzbesteuerung – Umsatz = Brutto-Handelsmarge |
+
+> **DATEV-Automatikkonten (AM):** Erlöskonten mit AM-Markierung kennen ihren Steuersatz bereits eingebaut (z. B. 8300/8301, 8400/8401, 8736, 8920–8925 in SKR03). Für diese Konten wird **kein** BU-Schlüssel gesetzt – ein zusätzlicher Schlüssel würde DATEV-Importfehler REW00306 auslösen.
 
 ### Gegenkonto-Konfiguration
 
@@ -382,22 +386,23 @@ Das **Gegenkonto** (Bank/Kasse-Konto) muss einmalig hinterlegt werden – der St
 | Bar (Kasse) | 1000 | 1000 |
 | Bank / Überweisung | 1200 | 1800 |
 | Karte (EC / Kredit) | 1200 | 1800 |
-| PayPal | 1360 | 1460 |
+| PayPal | 1361 | 1460 |
+| Skonto | wie Bank | wie Bank |
 
 Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen und speichern.
 
 ### Was enthält die Datei?
 
 - Eine Zeile pro Journaleintrag (Modus A – Zuflussprinzip / EÜR)
-- Sachkonto aus dem Journal-Snapshot der Kategorie zum Buchungszeitpunkt
+- Sachkonto aus dem Journal-Snapshot; Fallback auf Kategorie-Konto; bei Ausgangsrechnungs-Zahlungen weiterer Fallback über die Rechnungspositionen
 - Dateiname: `DATEV_Buchungsstapel_YYYYMMDD_YYYYMMDD.csv`
 - Encoding: UTF-8 mit BOM, Semikolon-getrennt, Dezimalkomma
 
-### Einschränkungen (v0.3.16)
+### Einschränkungen
 
 - **Eine Kasse / ein Bankkonto:** Mehrere Kassen (z. B. Kaffeekasse, POS) oder mehrere Bankkonten teilen sich je ein Gegenkonto – getrennte Kontonummern pro Kasse sind erst nach dem geplanten `konto_id`-Umbau möglich (→ Issue #162)
 - **PayPal / Klarna / Mollie:** Alle Zahlungsdienste außer PayPal werden aktuell als Bank gebucht; eigene Konten pro Dienst ebenfalls ab Issue #162
-- **Buchungen ohne Sachkonto** (kein SKR-Konto in der Kategorie hinterlegt) werden übersprungen – die Exportmeldung zeigt die Anzahl
+- **Buchungen ohne Sachkonto** (kein SKR-Konto ermittelbar) werden übersprungen – die Exportmeldung zeigt die Anzahl; betrifft z. B. den Kassenanfangsbestand
 
 ### Workflow
 
