@@ -36,6 +36,26 @@ Wenn der ausgewählte Artikel einen **Artikelcode** (SKU / EAN) hinterlegt hat, 
 
 > **Tipp:** Den Artikelcode pflegst du unter **Stammdaten → Artikel → Hersteller / Artikelcode** (Feld nur beim Typ „Artikel" sichtbar).
 
+### Mehrzeilige Positionsbeschreibung
+
+Das Beschreibungsfeld wächst automatisch mit – du kannst mit **Enter** Zeilenumbrüche einfügen. Die Zeilenumbrüche erscheinen auch im PDF (beide Vorlagen, Lieferschein, Proforma, Angebot, Auftrag).
+
+**Typische Anwendungsfälle:**
+
+```
+Webdesign-Paket
+– Konzept und Wireframes
+– Umsetzung (5 Seiten)
+– 1 Revisionsrunde
+```
+
+```
+Beratungsstunde, 17.06.2026
+Thema: Steuerliche Einordnung Homeoffice-Pauschale
+```
+
+> **Tipp:** Die erste Zeile eignet sich als kurzer Titel (z. B. Artikelname), die folgenden Zeilen für Details. Auf dem PDF erscheinen alle Zeilen in der Beschreibungsspalte untereinander.
+
 Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orangenen `§25a`-Badge** gekennzeichnet. Nach der Auswahl wird automatisch `§25a` in der USt-Spalte angezeigt statt eines Prozentsatzes.
 
 → Mehr zur §25a-Einrichtung: [Stammdaten → Differenzbesteuerung §25a UStG](Stammdaten#differenzbesteuerung-25a-ustg)
