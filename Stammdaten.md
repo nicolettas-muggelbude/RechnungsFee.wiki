@@ -154,6 +154,69 @@ Beim Eintippen in der Positionsbeschreibung erscheinen §25a-Artikel mit einem *
 
 ---
 
+### Lagerführung-Light (Bestandsführung)
+
+RechnungsFee kann den Lagerbestand für physische Artikel automatisch nachführen. Die Funktion ist für einfache Bestandsführung ausgelegt – kein Lagerverwaltungssystem, aber ausreichend für Kleinmengen und Warenwirtschaft im kleinen Rahmen.
+
+#### Aktivieren
+
+**Schritt 1 – Global einschalten:**  
+Einstellungen → Unternehmen → Tab **„Artikel"** → Schalter **„Lagerführung"** aktivieren.
+
+**Schritt 2 – Pro Artikel einschalten:**  
+Artikel öffnen → **„Bearbeiten"** → Abschnitt **„Lagerführung"** → Checkbox **„Lagerführung aktivieren"** setzen.
+
+Solange die globale Einstellung deaktiviert ist, erscheinen die Lagerfelder bei keinem Artikel.
+
+#### Felder pro Artikel
+
+| Feld | Hinweis |
+|------|---------|
+| **Anfangsbestand** (neu) / **Lagerbestand** (bestehend) | Aktueller Lagerbestand in der Einheit des Artikels |
+| **Mindestbestand** | Schwellwert – bei Unterschreitung erscheint eine Warnung |
+| **Minusbestand erlaubt** | Wenn deaktiviert, kann die Rechnung nicht finalisiert werden wenn der Bestand nicht ausreicht |
+
+#### Detail-Panel: Lagerübersicht
+
+Wenn Lagerführung für einen Artikel aktiv ist, zeigt das Detail-Panel drei Informationskarten nebeneinander:
+
+| Karte | Inhalt |
+|-------|--------|
+| **Bestand** | Aktueller Lagerstand inkl. Einheit; roter Text wenn Schwellwert erreicht/unterschritten |
+| **Schwellwert** | Mindestbestand; Warnung wird darunter eingeblendet |
+| **Minusbestand** | „Erlaubt" oder „Nicht erlaubt" |
+
+Über das **✎-Symbol** in jeder Karte lassen sich Bestand und Schwellwert direkt inline korrigieren (z. B. nach Inventur) – ohne das Bearbeitungsformular zu öffnen. Bestätigen mit **✓** oder Enter, abbrechen mit **×** oder Escape.
+
+#### Automatische Buchung beim Rechnungsworkflow
+
+| Aktion | Effekt |
+|--------|--------|
+| Rechnung **finalisieren** | Bestand jeder Position wird um die verkaufte Menge reduziert |
+| Rechnung **stornieren** | Bestand wird vollständig zurückgebucht |
+| **Gutschrift** (negative Menge) | Bestand erhöht sich automatisch (Rücksendung) |
+
+> Die Buchung erfolgt erst beim Finalisieren, nicht beim Speichern als Entwurf. Entwürfe haben keinen Einfluss auf den Bestand.
+
+#### Fehlermeldung bei zu geringem Bestand
+
+Wenn eine Rechnung finalisiert wird und der Bestand eines Artikels nicht ausreicht **und** Minusbestand nicht erlaubt ist, erscheint ein Fehler-Popup mit Artikelname, verfügbarem Bestand und benötigter Menge.
+
+Die Rechnung bleibt als Entwurf erhalten. Optionen:
+- Menge in der Rechnung reduzieren
+- Bestand im Detailpanel manuell korrigieren
+- Minusbestand für diesen Artikel erlauben (Bearbeiten-Formular)
+
+#### Warnung im Rechnungsformular
+
+Beim Erfassen einer Ausgangsrechnung wird geprüft, ob die eingetragene Menge den Bestand übersteigt. Wenn ja und Minusbestand ist nicht erlaubt, erscheint ein roter Hinweisbalken unter der Positionstabelle – als Frühwarnung vor dem Finalisieren.
+
+#### Dashboard-Widget: Lagerwarnung
+
+Wenn Lagerführung global aktiv ist, erscheint auf dem Dashboard ein **Lagerwarnung-Widget**. Es listet alle Artikel auf, deren Bestand den Mindestbestand erreicht oder unterschritten hat. Ein Klick auf einen Artikel führt direkt zur Artikelseite.
+
+---
+
 ## Kategorien
 
 Erreichbar über **Einstellungen → Kategorien**.

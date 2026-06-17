@@ -54,6 +54,7 @@
 - [Stammdaten](Stammdaten)
   - [Kunden & Lieferadressen](Stammdaten#lieferadressen)
   - [§25a Differenzbesteuerung](Stammdaten#differenzbesteuerung-25a-ustg)
+  - [Lagerführung-Light](Stammdaten#lagerführung-light-bestandsführung)
 - [Kategorien](Kategorien)
   - [Aktivieren / Deaktivieren](Kategorien#kategorie-aktivieren--deaktivieren)
   - [SKR-Konten anpassen](Kategorien#skr-kontonummer-ändern)
