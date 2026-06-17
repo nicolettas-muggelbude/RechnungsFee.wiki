@@ -20,7 +20,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
 | Kunde | Aus Kundenliste wählen oder frei eingeben |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
-| Rechnungsrabatt % | Optional – pauschaler Abschlag auf die Gesamtsumme |
+| Rechnungsrabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag) |
 
 3. **„Entwurf speichern"** oder **„Rechnung erstellen"**
 
@@ -120,7 +120,7 @@ Buttons:
 
 ## Rabatt
 
-RechnungsFee unterstützt Rabatte auf zwei Ebenen: pro Position und auf die gesamte Rechnung. Beide werden als Prozentsatz eingegeben.
+RechnungsFee unterstützt Rabatte auf zwei Ebenen: pro Position und auf die gesamte Rechnung.
 
 ### Positionsrabatt
 
@@ -145,8 +145,18 @@ Webdesign-Paket   1 Stück   800,00 €   →  800,00 €  (Gesamtpreis)
 
 ### Rechnungsrabatt
 
-Mit dem Feld **„Rechnungsrabatt %"** (über dem Skonto-Feld) lässt sich ein pauschaler Abschlag auf die gesamte Rechnungssumme vergeben, z. B. für Mengen- oder Treuerabatte:
+Mit dem Feld **„Rechnungsrabatt"** (über dem Skonto-Feld) lässt sich ein pauschaler Abschlag auf die gesamte Rechnungssumme vergeben, z. B. für Mengen- oder Treuerabatte.
 
+Über den Toggle rechts neben dem Label wählst du den Eingabemodus:
+
+| Modus | Eingabe | Beispiel |
+|-------|---------|---------|
+| **%** | Prozentualer Abschlag | `5` → 5 % vom Gesamtbetrag |
+| **€** | Fixer Bruttobetrag | `50` → 50,00 € Abzug vom Gesamtbetrag |
+
+> **Hinweis:** Der Festbetrag (€) ist immer ein **Bruttobetrag** – unabhängig davon, ob die Rechnung als Netto- (B2B/ZUGFeRD) oder Bruttorechnung (Privatkunden) ausgestellt wird. Der Gesamtbetrag sinkt um exakt den eingegebenen Wert.
+
+**Beispiel mit Prozent:**
 ```
 Position 1   500,00 €
 Position 2   300,00 €
@@ -154,7 +164,18 @@ Position 2   300,00 €
 Zwischensumme   800,00 €
 5 % Rabatt     − 40,00 €
 ─────────────────────
-Brutto          760,00 €
+Gesamtbetrag    760,00 €
+```
+
+**Beispiel mit Festbetrag:**
+```
+Position 1   500,00 €
+Position 2   300,00 €
+─────────────────────
+Zwischensumme   800,00 €
+Abzug          − 50,00 €
+─────────────────────
+Gesamtbetrag    750,00 €
 ```
 
 Der Rechnungsrabatt wird **nach** dem Positionsrabatt angewendet – beide können kombiniert werden.
@@ -169,12 +190,12 @@ Pos  Beschreibung       Menge  Einzelpreis  USt    Netto
      10 % Rabatt                                  −80,00 €
 ```
 
-Im Summenblock wird bei einem Rechnungsrabatt zusätzlich eine Zwischensumme ausgewiesen:
+Im Summenblock wird bei einem Rechnungsrabatt zusätzlich eine Zwischensumme ausgewiesen. Bei Prozentrabatt erscheint „Rabatt X %", bei Festbetrag „Abzug":
 
 ```
 Zwischensumme    800,00 €
-5 % Rabatt      − 40,00 €
-Gesamtbetrag    760,00 €
+Abzug           − 50,00 €
+Gesamtbetrag    750,00 €
 ```
 
 ### Buchhaltung
