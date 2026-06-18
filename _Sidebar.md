@@ -63,6 +63,7 @@
 **Auswertung**
 - [Auswertungen & Export](Auswertungen-und-Export)
   - [EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
+  - [Anlage S](Auswertungen-und-Export#anlage-s--einkünfte-aus-selbstständiger-arbeit)
   - [UStVA](Auswertungen-und-Export#ustva-umsatzsteuer-voranmeldung)
   - [Jahresumsatzsteuererklärung](Auswertungen-und-Export#jahresumsatzsteuererklärung-ust-2a)
   - [ZM – Zusammenfassende Meldung](Auswertungen-und-Export#zm--zusammenfassende-meldung-18a-ustg)

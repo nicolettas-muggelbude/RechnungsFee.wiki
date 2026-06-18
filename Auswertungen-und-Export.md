@@ -174,6 +174,52 @@ Wenn Anlagezugänge im Journal vorhanden sind, aber noch kein Gut im Anlagenverz
 
 ---
 
+## Anlage S – Einkünfte aus selbstständiger Arbeit
+
+Erreichbar über **Auswertung → Anlage S**.
+
+Anzeigehilfe für die **Einkommensteuererklärung (§18 EStG)** – zeigt welche Werte in welche Zeile von ELSTER übertragen werden müssen. Die Daten kommen direkt aus der EÜR und dem Unternehmensprofil.
+
+### Angezeigt werden
+
+| Zeile | Inhalt | Quelle |
+|-------|--------|--------|
+| **Z. 1** | Name, Vorname | Einstellungen → Unternehmen |
+| Finanzamt | Zuständiges Finanzamt | Einstellungen → Unternehmen |
+| **Z. 2** | Steuernummer | Einstellungen → Unternehmen |
+| **Z. 3** | Art der Tätigkeit (Berufsbezeichnung) | Einstellungen → Unternehmen |
+| **Z. 4** | Gewinn (wenn EÜR positiv) | EÜR Zeile 75 |
+| **Z. 5** | Verlust (wenn EÜR negativ) | EÜR Zeile 75 |
+| **Z. 18** | KFZ-Privatnutzung (Hinweis) | Anlagenverzeichnis (aktive KFZ mit Privatanteil > 0 %) |
+
+### Jahresauswahl
+
+Wirtschaftsjahr wählen → Werte werden sofort aus der EÜR berechnet. Standard: letztes abgeschlossenes Jahr.
+
+### KFZ Zeile 18
+
+Wenn im Anlagenverzeichnis aktive KFZ mit Privatanteil erfasst sind, zeigt RechnungsFee einen **Hinweis zu Zeile 18**. Der einzutragende Betrag muss manuell ermittelt werden:
+
+- **1 %-Methode:** geldwerter Vorteil = 1 % des Bruttolistenpreises × 12 Monate − private Fahrten Arbeitsstätte
+- **Fahrtenbuchmethode / km-Pauschale (Privatfahrzeug):** Zeile 18 entfällt
+
+### PDF-Export
+
+**„📄 PDF"** → Anzeigehilfe mit allen Zeilen zum Ausdrucken oder als Beilage für den Steuerberater.
+
+### Workflow
+
+1. **Auswertung → Anlage S** öffnen, Wirtschaftsjahr wählen
+2. Werte prüfen – Gewinn/Verlust muss mit der EÜR übereinstimmen
+3. PDF speichern (Dokumentation / Steuerberater)
+4. [ELSTER](https://www.elster.de) öffnen → **Einkommensteuererklärung → Anlage S** → Werte eintragen
+
+> **Fehlende Stammdaten:** Wenn Steuernummer, Finanzamt oder Berufsbezeichnung leer sind, erscheint ein blauer Hinweis mit Link zu **Einstellungen → Unternehmen**.
+
+> **Hinweis:** Diese Anzeigehilfe ersetzt keine Steuerberatung. Die Zeilennummern gelten für die Anlage S des jeweiligen Wirtschaftsjahres – vor der Übertragung in ELSTER prüfen.
+
+---
+
 ## UStVA (Umsatzsteuer-Voranmeldung)
 
 Erreichbar über **Auswertung → UStVA**.
