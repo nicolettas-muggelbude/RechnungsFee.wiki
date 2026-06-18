@@ -94,13 +94,38 @@ Externe Speicherorte – NAS, USB, Netzlaufwerke – sind oft weniger zugangsbes
 Unter **Backup → „Automatisches Backup beim Beenden"**:
 
 - **Ziel 1 / Ziel 2:** Pfad eingeben oder per „Ordner wählen" auswählen
-  - NAS: z. B. `/mnt/nas/backup` (Linux), `\\NAS\backup` (Windows)
+  - NAS (eingebunden): z. B. `/mnt/nas/backup` (Linux), `\\NAS\backup` (Windows)
+  - NAS (direkt per SMB): z. B. `smb://server/freigabe/backup` → kein System-Mount nötig
   - USB: z. B. `/media/usb/backup` (Linux), `E:\backup` (Windows)
   - Netzlaufwerk: beliebiger Pfad, der vom OS eingebunden ist
 - **Passwort:** Pflichtfeld wenn mindestens ein Ziel gesetzt ist; mindestens 12 Zeichen empfohlen
 - **Einstellungen speichern** klicken
 
 Beide Ziele werden parallel befüllt. Ein zweites Ziel bietet Redundanz (z. B. NAS + USB).
+
+### SMB-Netzlaufwerke (direkt ohne Mount)
+
+Wenn du einen `smb://`-Pfad einträgst, erscheinen automatisch Felder für **Benutzername** und **SMB-Passwort**. RechnungsFee verbindet sich beim Backup direkt mit der Freigabe – ohne dass das Laufwerk im Betriebssystem eingebunden sein muss.
+
+| Feld | Beispiel | Hinweis |
+|------|----------|---------|
+| Pfad | `smb://nas.local/backup/rechnungsfee` | server/freigabe/unterordner |
+| Benutzername | `backup-user` | Leer lassen bei anonymem Zugriff |
+| SMB-Passwort | `geheim` | Separates Feld, unabhängig vom Verschlüsselungs-Passwort |
+
+> Das SMB-Passwort gewährt Zugriff auf die Freigabe. Das **Verschlüsselungs-Passwort** schützt den Inhalt der Backup-Datei. Beides sind getrennte Geheimnisse.
+
+### Systemlaufwerke werden übersprungen
+
+Ein Backup auf demselben Laufwerk wie die Originaldaten schützt nicht vor Festplattenausfall oder Diebstahl. Deshalb überspringt RechnungsFee beim automatischen Backup Pfade auf Systemlaufwerken:
+
+| Betriebssystem | Blockiert | Erlaubt |
+|----------------|-----------|---------|
+| Windows | `C:\…` | `D:\`, `E:\`, `\\NAS\…`, `smb://…` |
+| Linux | alles unter `/` außer externe Einhängepunkte | `/mnt/…`, `/media/…`, `/run/media/…` |
+| macOS | alles unter `/` außer externe Volumes | `/Volumes/…` |
+
+Das Formular zeigt einen Hinweis sobald du einen solchen Pfad einträgst.
 
 ### Retry-Dialog bei Fehler
 
