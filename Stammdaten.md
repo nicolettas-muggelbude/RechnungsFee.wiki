@@ -269,4 +269,7 @@ Steuert Präfixe und Zähler für automatisch vergebene Nummern:
 | Gutschrift | `GS-YY####` | GS-260001 |
 | Angebot | `ANG-YY####` | ANG-260001 |
 | Lieferschein | `LS-YY####` | LS-260001 |
+| Proforma | `PRF-JJNNNN` | PRF-260001 |
+| Auftrag | `AU-JJNNNN` | AU-260001 |
+| Stornorechnung | `STORNO-JJNNNN` | STORNO-260001 |
 | Journal | `KB-YYYYMMDD-NNN` | KB-20260527-001 |
