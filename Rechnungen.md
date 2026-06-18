@@ -327,9 +327,34 @@ Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original v
 **Was passiert im Hintergrund:**
 - Die Rechnung wird als `Storniert` markiert und ist nicht mehr bearbeitbar
 - Hat die Rechnung bereits gebuchte Zahlungen, werden automatisch **GoBD-konforme Gegenbuchungen** im Journal erstellt
+- Eine eigene **Stornorechnung-Nummer** wird aus dem Nummernkreis `STORNO-JJNNNN` vergeben (z. B. `STORNO-260001`)
 - Die Begründung erscheint in der Journal-Buchung und im Rechnungs-Detail
 
 > **Hinweis:** Ein Storno ist **irreversibel**. Die ursprüngliche Rechnung bleibt im System erhalten (GoBD-Anforderung).
+
+### Stornorechnung-PDF
+
+Nach dem Storno stehen im Detail-Panel drei Aktionen zur Verfügung:
+
+| Aktion | Beschreibung |
+|--------|-------------|
+| **👁 Ansehen** | Zeigt die **Original-Rechnung** (vor dem Storno) – zur Dokumentation und als Vergleich |
+| **🖨️ Stornorechnung drucken** | Generiert die Stornorechnung als druckfertiges PDF |
+| **✉️ Stornorechnung senden** | Sendet die Stornorechnung per E-Mail an den Kunden |
+
+Das **Stornorechnung-PDF** enthält:
+- Titel **„Stornorechnung STORNO-260001"** – eigene Stornorechnung-Nummer
+- Kopfzeile mit Stornodatum und (gedimmt) Originaldatum
+- Bezugszeile: *„Stornierung zu Rechnung RE-260042 vom …"* mit Originalrechnung-Nr.
+- Stornobegründung
+- Alle Positionen mit **negativen Mengen** und **negativen Beträgen**
+- Kein Zahlungsblock, keine Unterschrift (da die Stornorechnung keine Zahlungsaufforderung ist)
+
+### Nummernkreis anpassen
+
+Das Format der Stornorechnung-Nummern lässt sich unter **Einstellungen → Nummernkreise → Stornorechnungen** anpassen. Standardformat: `STORNO-JJNNNN` → `STORNO-260001`.
+
+→ Formatoptionen für alle Nummernkreise: [Stammdaten → Nummernkreise](Stammdaten#nummernkreise)
 
 ---
 
@@ -386,15 +411,6 @@ Wenn eine Gutschrift fehlerhaft ist, kann sie (solange finalisiert und noch nich
 
 Nach dem Storno kann eine neue Gutschrift zur gleichen Rechnung erstellt werden.
 
-### Übersicht: Gutschrift vs. Storno
-
-| | Gutschrift | Storno |
-|---|---|---|
-| **Zweck** | Geld an den Kunden zurück | Rechnung ungültig machen |
-| **Neue Nummer** | Ja (`GS-...`) | Nein (Original wird markiert) |
-| **Rückerstattung** | Wird separat gebucht | Automatische Gegenbuchung |
-| **Teilweise möglich** | Ja | Nein (immer vollständig) |
-| **Typischer Anlass** | Reklamation, Rabatt im Nachhinein | Doppelt ausgestellt, falsche Adresse |
 
 ---
 
