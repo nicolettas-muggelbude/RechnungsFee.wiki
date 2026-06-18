@@ -292,6 +292,7 @@ In der Rechnungsdetailansicht unterscheidet RechnungsFee zwischen Entwurf und fi
 
 | Aktion | Beschreibung |
 |--------|-------------|
+| **👁 Ansehen** | Öffnet das aktuelle PDF in einem separaten Fenster – ohne Druckdialog, ohne Statusänderung. Setzt weder `ausgegeben` noch speichert es ein Original. Nützlich um schnell nachzuschauen wie das Dokument aussieht. |
 | **Drucken** | Öffnet das PDF zum Drucken. Beim **ersten Klick** wird das Original-PDF gespeichert und der Button wechselt auf „Kopie drucken" |
 | **Kopie drucken** | Lädt das gespeicherte Original und legt ein rotes KOPIE-Wasserzeichen diagonal darüber – Inhalt identisch zum Original |
 | **✉️ Mail senden** | Öffnet den Compose-Dialog (SMTP) mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Beim **ersten Versand** wird das Original gespeichert; danach wird die Kopie gesendet (Buttontext: „Kopie senden") |
