@@ -207,9 +207,16 @@ Die Rechnung bleibt als Entwurf erhalten. Optionen:
 - Bestand im Detailpanel manuell korrigieren
 - Minusbestand für diesen Artikel erlauben (Bearbeiten-Formular)
 
-#### Warnung im Rechnungsformular
+#### Warnung im Rechnungs- und Auftragsformular
 
-Beim Erfassen einer Ausgangsrechnung wird geprüft, ob die eingetragene Menge den Bestand übersteigt. Wenn ja und Minusbestand ist nicht erlaubt, erscheint ein roter Hinweisbalken unter der Positionstabelle – als Frühwarnung vor dem Finalisieren.
+Beim Erfassen von Ausgangsrechnungen und Aufträgen wird geprüft, ob die eingetragene Menge den Bestand übersteigt (nur wenn Minusbestand nicht erlaubt ist):
+
+| Formular | Farbe | Bedeutung |
+|----------|-------|-----------|
+| **Ausgangsrechnung** | Rot | Finalisierung wird blockiert – Bestand muss vorher korrigiert werden |
+| **Auftrag** | Gelb | Hinweis – kein Block; Bestand wird erst beim Finalisieren der Rechnung gebucht |
+
+> **Angebote** haben keine Bestandswarnung – zwischen Angebot und Lieferung liegt oft zu viel Zeit für eine sinnvolle Bestandsaussage.
 
 #### Dashboard-Widget: Lagerwarnung
 
