@@ -328,7 +328,7 @@ Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original v
 - Die Rechnung wird als `Storniert` markiert und ist nicht mehr bearbeitbar
 - Hat die Rechnung bereits gebuchte Zahlungen, werden automatisch **GoBD-konforme Gegenbuchungen** im Journal erstellt
 - Eine eigene **Stornorechnung-Nummer** wird aus dem Nummernkreis `STORNO-JJNNNN` vergeben (z. B. `STORNO-260001`)
-- Die Begründung erscheint in der Journal-Buchung und im Rechnungs-Detail
+- Im Detail-Panel erscheinen **Storniert am**, **Stornorechnung-Nr.** und die **Stornobegründung**; „Fällig am" wird ausgeblendet
 
 > **Hinweis:** Ein Storno ist **irreversibel**. Die ursprüngliche Rechnung bleibt im System erhalten (GoBD-Anforderung).
 
