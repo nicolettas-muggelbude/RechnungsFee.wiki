@@ -184,14 +184,13 @@ Anzeigehilfe für die **Einkommensteuererklärung (§18 EStG)** – zeigt welche
 
 ### Angezeigt werden
 
-| Zeile | Inhalt | Quelle |
-|-------|--------|--------|
+| Zeile / KZ | Inhalt | Quelle |
+|------------|--------|--------|
 | **Z. 1** | Name, Vorname | Einstellungen → Unternehmen |
 | Finanzamt | Zuständiges Finanzamt | Einstellungen → Unternehmen |
-| **Z. 2** | Steuernummer | Einstellungen → Unternehmen |
-| **Z. 3** | Art der Tätigkeit (Berufsbezeichnung) | Einstellungen → Unternehmen |
-| **Z. 4** | Gewinn (wenn EÜR positiv) | EÜR Zeile 75 |
-| **Z. 5** | Verlust (wenn EÜR negativ) | EÜR Zeile 75 |
+| **Z. 3** | Steuernummer | Einstellungen → Unternehmen |
+| **Z. 4** | Art der Tätigkeit (Berufsbezeichnung) | Einstellungen → Unternehmen |
+| **KZ 100** | Gewinn / Verlust aus freiberuflicher Tätigkeit (positiv = Gewinn, negativ = Verlust) | EÜR Gewinn/Verlust |
 | **Z. 18** | KFZ-Privatnutzung (Hinweis) | Anlagenverzeichnis (aktive KFZ mit Privatanteil > 0 %) |
 
 ### Jahresauswahl
@@ -232,14 +231,14 @@ Anzeigehilfe für die **Einkommensteuererklärung (§15 EStG)** – analog zur A
 
 ### Angezeigt werden
 
-| Zeile | Inhalt | Quelle |
-|-------|--------|--------|
+| Zeile / KZ | Inhalt | Quelle |
+|------------|--------|--------|
 | **Z. 1** | Name, Vorname | Einstellungen → Unternehmen |
 | Finanzamt | Zuständiges Finanzamt | Einstellungen → Unternehmen |
-| **Z. 2** | Steuernummer | Einstellungen → Unternehmen |
+| **Z. 3** | Steuernummer | Einstellungen → Unternehmen |
 | **Z. 4** | Art des Gewerbebetriebs | Einstellungen → Unternehmen (Berufsbezeichnung) |
-| **Z. 11** | Gewinn (wenn EÜR positiv) | EÜR Zeile 75 |
-| **Z. 12** | Verlust (wenn EÜR negativ) | EÜR Zeile 75 |
+| **KZ 10** | Gewinn 1. Betrieb | EÜR Gewinn/Verlust |
+| **KZ 11** | Verlust 1. Betrieb | EÜR Gewinn/Verlust |
 
 ### Gewerbesteuer-Anrechnung (§35 EStG)
 
@@ -248,10 +247,10 @@ Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommenst
 | Feld | Inhalt | Quelle |
 |------|--------|--------|
 | **Freibetrag** | 24.500 € für Einzelunternehmer | fest |
-| **Gezahlte Gewerbesteuer** | Summe aller Buchungen der Kategorie „Gewerbesteuer" im gewählten Jahr | Journal |
+| **Z. 52 – Gezahlte Gewerbesteuer** | Summe aller Buchungen der Kategorie „Gewerbesteuer" im gewählten Jahr | Journal |
 | **Hebesatz** | Eingabefeld in Prozent (z. B. 400) | manuell aus GewSt-Bescheid |
 | **Richtwert Messbetrag** | Schätzung: `(Gewinn − 24.500 €) × 3,5 ‰` – ohne Hinzurechnungen/Kürzungen §§ 8/9 GewStG | berechnet |
-| **Z. 57 – Messbetrag** | Wird automatisch berechnet: `gezahlte GewSt ÷ (Hebesatz / 100)` – oder manuell aus dem Bescheid eintragen | berechnet / manuell |
+| **Z. 51 – Messbetrag** | Wird automatisch berechnet: `gezahlte GewSt ÷ (Hebesatz / 100)` – oder manuell aus dem Bescheid eintragen | berechnet / manuell |
 | **Anrechenbarer Betrag** | `Messbetrag × 3,8` (§35 EStG) | berechnet |
 
 **Hebesatz-Automatik:** Wenn im Journal Gewerbesteuer gebucht wurde und du den Hebesatz einträgst, berechnet RechnungsFee den Messbetrag automatisch. Du kannst ihn im Eingabefeld trotzdem manuell überschreiben, falls der Bescheid abweicht. Der Messbetrag wird im PDF mit ausgegeben, aber nicht gespeichert.
