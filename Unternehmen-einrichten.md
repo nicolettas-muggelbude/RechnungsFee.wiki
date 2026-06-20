@@ -13,7 +13,8 @@ Erreichbar über **Einstellungen → Unternehmen** in der Seitenleiste.
 | Steuernummer | Format je Finanzamt (z. B. `12/345/67890`) |
 | USt-ID | Nur wenn vorhanden (z. B. `DE123456789`) |
 | E-Mail, Telefon | Optional, erscheint im Rechnungs-Footer |
-| Berufsbezeichnung | Optional (z. B. „Grafikdesignerin") |
+| Berufsbezeichnung | Optional (z. B. „Grafikdesignerin") – erscheint auf Rechnungen; für Anlage S Z. 4 relevant |
+| Bezeichnung des Gewerbes | Nur bei Tätigkeitsart **Gewerblich** oder **Gemischt** – z. B. „Tischlerei", „Buchhandlung"; wird in **Anlage G Z. 4** übernommen |
 
 ---
 
