@@ -236,13 +236,13 @@ Anzeigehilfe für die **Einkommensteuererklärung (§15 EStG)** – analog zur A
 | **Z. 1** | Name, Vorname | Einstellungen → Unternehmen |
 | Finanzamt | Zuständiges Finanzamt | Einstellungen → Unternehmen |
 | **Z. 3** | Steuernummer | Einstellungen → Unternehmen |
-| **Z. 4** | Art des Gewerbebetriebs | Einstellungen → Unternehmen (Berufsbezeichnung) |
+| **Z. 4** | genaue Bezeichnung des Gewerbes | Einstellungen → Unternehmen → Tab Firma (Bezeichnung des Gewerbes) |
 | **KZ 10** | Gewinn 1. Betrieb | EÜR Gewinn/Verlust |
 | **KZ 11** | Verlust 1. Betrieb | EÜR Gewinn/Verlust |
 
 ### Gewerbesteuer-Anrechnung (§35 EStG)
 
-Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommensteuer anrechnen. RechnungsFee zeigt dazu (nur wenn Gewinn > 24.500 €):
+Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommensteuer anrechnen. RechnungsFee zeigt den folgenden Block **nur wenn der Gewinn > 24.500 €** (Freibetrag für Einzelunternehmer):
 
 | Feld | Inhalt | Quelle |
 |------|--------|--------|
@@ -268,7 +268,7 @@ Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommenst
 5. PDF speichern (Dokumentation / Steuerberater)
 6. [ELSTER](https://www.elster.de) öffnen → **Einkommensteuererklärung → Anlage G** → Werte eintragen
 
-> **Fehlende Stammdaten:** Wenn Steuernummer, Finanzamt oder Berufsbezeichnung leer sind, erscheint ein blauer Hinweis mit Link zu **Einstellungen → Unternehmen**.
+> **Fehlende Stammdaten:** Wenn Steuernummer, Finanzamt oder Bezeichnung des Gewerbes leer sind, erscheint ein blauer Hinweis mit Link zu **Einstellungen → Unternehmen**.
 
 > **Hinweis:** Diese Anzeigehilfe ersetzt keine Steuerberatung. Die Zeilennummern gelten für die Anlage G des jeweiligen Wirtschaftsjahres – vor der Übertragung in ELSTER prüfen.
 
