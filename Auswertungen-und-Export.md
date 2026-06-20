@@ -243,25 +243,31 @@ Anzeigehilfe für die **Einkommensteuererklärung (§15 EStG)** – analog zur A
 
 ### Gewerbesteuer-Anrechnung (§35 EStG)
 
-Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommensteuer anrechnen. RechnungsFee zeigt dazu:
+Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommensteuer anrechnen. RechnungsFee zeigt dazu (nur wenn Gewinn > 24.500 €):
 
-- **Freibetrag:** 24.500 € für Einzelunternehmer – darunter fällt in der Regel keine Gewerbesteuer an
-- **Richtwert Messbetrag:** Schätzung aus `(Gewinn − 24.500 €) × 3,5 ‰` – ohne Hinzurechnungen und Kürzungen nach §§ 8/9 GewStG
-- **Eingabefeld Z. 57:** Den genauen Messbetrag aus dem **Gewerbesteuer-Festsetzungsbescheid** eintragen → RechnungsFee berechnet automatisch den **anrechenbaren Betrag (Messbetrag × 3,8)**
+| Feld | Inhalt | Quelle |
+|------|--------|--------|
+| **Freibetrag** | 24.500 € für Einzelunternehmer | fest |
+| **Gezahlte Gewerbesteuer** | Summe aller Buchungen der Kategorie „Gewerbesteuer" im gewählten Jahr | Journal |
+| **Hebesatz** | Eingabefeld in Prozent (z. B. 400) | manuell aus GewSt-Bescheid |
+| **Richtwert Messbetrag** | Schätzung: `(Gewinn − 24.500 €) × 3,5 ‰` – ohne Hinzurechnungen/Kürzungen §§ 8/9 GewStG | berechnet |
+| **Z. 57 – Messbetrag** | Wird automatisch berechnet: `gezahlte GewSt ÷ (Hebesatz / 100)` – oder manuell aus dem Bescheid eintragen | berechnet / manuell |
+| **Anrechenbarer Betrag** | `Messbetrag × 3,8` (§35 EStG) | berechnet |
 
-Der eingegebene Messbetrag wird im PDF mit ausgegeben, aber nicht gespeichert.
+**Hebesatz-Automatik:** Wenn im Journal Gewerbesteuer gebucht wurde und du den Hebesatz einträgst, berechnet RechnungsFee den Messbetrag automatisch. Du kannst ihn im Eingabefeld trotzdem manuell überschreiben, falls der Bescheid abweicht. Der Messbetrag wird im PDF mit ausgegeben, aber nicht gespeichert.
 
 ### PDF-Export
 
-**„📄 PDF"** → Anzeigehilfe mit allen Zeilen, eingegebenem Messbetrag und §35-Anrechnungsbetrag zum Ausdrucken.
+**„📄 PDF"** → Anzeigehilfe mit allen Zeilen, gezahlter GewSt, Messbetrag und §35-Anrechnungsbetrag zum Ausdrucken.
 
 ### Workflow
 
 1. **Auswertung → Anlage G** öffnen, Wirtschaftsjahr wählen
 2. Gewinn/Verlust prüfen – muss mit der EÜR übereinstimmen
-3. Falls Gewinn > 24.500 €: Messbetrag aus dem Gewerbesteuer-Bescheid eintragen
-4. PDF speichern (Dokumentation / Steuerberater)
-5. [ELSTER](https://www.elster.de) öffnen → **Einkommensteuererklärung → Anlage G** → Werte eintragen
+3. Falls Gewinn > 24.500 €: Hebesatz aus dem Gewerbesteuer-Bescheid eintragen → Messbetrag wird automatisch berechnet
+4. Messbetrag ggf. manuell korrigieren (Hinzurechnungen/Kürzungen)
+5. PDF speichern (Dokumentation / Steuerberater)
+6. [ELSTER](https://www.elster.de) öffnen → **Einkommensteuererklärung → Anlage G** → Werte eintragen
 
 > **Fehlende Stammdaten:** Wenn Steuernummer, Finanzamt oder Berufsbezeichnung leer sind, erscheint ein blauer Hinweis mit Link zu **Einstellungen → Unternehmen**.
 
