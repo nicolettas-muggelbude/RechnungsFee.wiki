@@ -58,6 +58,8 @@ Beim ersten Start öffnet sich der Setup-Wizard (4 Schritte):
 ### Schritt 1 – Unternehmensdaten
 Name, Adresse, Steuernummer/USt-ID. Pflichtfelder für die Rechnung.
 
+**Berufsauswahl:** Wähle deine Tätigkeitsart aus den Kacheln – die Berufsbezeichnung wird automatisch vorausgefüllt. Bei **Handwerk / Gewerbe** erscheint zusätzlich das Feld **„Bezeichnung des Gewerbes"** (z. B. „Tischlerei") – wird in der Anlage G Z. 4 übernommen.
+
 **Kleinunternehmer §19 UStG:** Checkbox aktivieren → USt wird auf Rechnungen nicht ausgewiesen, Steuersatz gesperrt auf 0%.
 
 ### Schritt 2 – Konten
