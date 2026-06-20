@@ -176,7 +176,9 @@ Wenn Anlagezugänge im Journal vorhanden sind, aber noch kein Gut im Anlagenverz
 
 ## Anlage S – Einkünfte aus selbstständiger Arbeit
 
-Erreichbar über **Auswertung → Anlage S**.
+Erreichbar über **Auswertung → Anlage S** – wird nur angezeigt wenn die Tätigkeitsart **Freiberuflich** oder **Gemischt** ist (→ Einstellungen → Unternehmen → Steuer & Recht).
+
+Bei **Gemischt** erscheint ein Hinweis, dass Anlage S nur für den freiberuflichen Anteil gilt und zusätzlich die **Anlage G** auszufüllen ist.
 
 Anzeigehilfe für die **Einkommensteuererklärung (§18 EStG)** – zeigt welche Werte in welche Zeile von ELSTER übertragen werden müssen. Die Daten kommen direkt aus der EÜR und dem Unternehmensprofil.
 
@@ -217,6 +219,53 @@ Wenn im Anlagenverzeichnis aktive KFZ mit Privatanteil erfasst sind, zeigt Rechn
 > **Fehlende Stammdaten:** Wenn Steuernummer, Finanzamt oder Berufsbezeichnung leer sind, erscheint ein blauer Hinweis mit Link zu **Einstellungen → Unternehmen**.
 
 > **Hinweis:** Diese Anzeigehilfe ersetzt keine Steuerberatung. Die Zeilennummern gelten für die Anlage S des jeweiligen Wirtschaftsjahres – vor der Übertragung in ELSTER prüfen.
+
+---
+
+## Anlage G – Einkünfte aus Gewerbebetrieb
+
+Erreichbar über **Auswertung → Anlage G** – wird nur angezeigt wenn die Tätigkeitsart **Gewerblich** oder **Gemischt** ist (→ Einstellungen → Unternehmen → Steuer & Recht).
+
+Bei **Gemischt** erscheint ein Hinweis, dass Anlage G nur für den gewerblichen Anteil gilt und zusätzlich die **Anlage S** auszufüllen ist.
+
+Anzeigehilfe für die **Einkommensteuererklärung (§15 EStG)** – analog zur Anlage S, aber für Gewerbetreibende.
+
+### Angezeigt werden
+
+| Zeile | Inhalt | Quelle |
+|-------|--------|--------|
+| **Z. 1** | Name, Vorname | Einstellungen → Unternehmen |
+| Finanzamt | Zuständiges Finanzamt | Einstellungen → Unternehmen |
+| **Z. 2** | Steuernummer | Einstellungen → Unternehmen |
+| **Z. 4** | Art des Gewerbebetriebs | Einstellungen → Unternehmen (Berufsbezeichnung) |
+| **Z. 11** | Gewinn (wenn EÜR positiv) | EÜR Zeile 75 |
+| **Z. 12** | Verlust (wenn EÜR negativ) | EÜR Zeile 75 |
+
+### Gewerbesteuer-Anrechnung (§35 EStG)
+
+Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommensteuer anrechnen. RechnungsFee zeigt dazu:
+
+- **Freibetrag:** 24.500 € für Einzelunternehmer – darunter fällt in der Regel keine Gewerbesteuer an
+- **Richtwert Messbetrag:** Schätzung aus `(Gewinn − 24.500 €) × 3,5 ‰` – ohne Hinzurechnungen und Kürzungen nach §§ 8/9 GewStG
+- **Eingabefeld Z. 57:** Den genauen Messbetrag aus dem **Gewerbesteuer-Festsetzungsbescheid** eintragen → RechnungsFee berechnet automatisch den **anrechenbaren Betrag (Messbetrag × 3,8)**
+
+Der eingegebene Messbetrag wird im PDF mit ausgegeben, aber nicht gespeichert.
+
+### PDF-Export
+
+**„📄 PDF"** → Anzeigehilfe mit allen Zeilen, eingegebenem Messbetrag und §35-Anrechnungsbetrag zum Ausdrucken.
+
+### Workflow
+
+1. **Auswertung → Anlage G** öffnen, Wirtschaftsjahr wählen
+2. Gewinn/Verlust prüfen – muss mit der EÜR übereinstimmen
+3. Falls Gewinn > 24.500 €: Messbetrag aus dem Gewerbesteuer-Bescheid eintragen
+4. PDF speichern (Dokumentation / Steuerberater)
+5. [ELSTER](https://www.elster.de) öffnen → **Einkommensteuererklärung → Anlage G** → Werte eintragen
+
+> **Fehlende Stammdaten:** Wenn Steuernummer, Finanzamt oder Berufsbezeichnung leer sind, erscheint ein blauer Hinweis mit Link zu **Einstellungen → Unternehmen**.
+
+> **Hinweis:** Diese Anzeigehilfe ersetzt keine Steuerberatung. Die Zeilennummern gelten für die Anlage G des jeweiligen Wirtschaftsjahres – vor der Übertragung in ELSTER prüfen.
 
 ---
 
