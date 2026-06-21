@@ -35,6 +35,20 @@ Für Einkäufe mit mehreren Kategorien (z. B. Büromaterial + Hardware):
 
 ---
 
+## Buchung bearbeiten (5-Minuten-Fenster)
+
+Innerhalb von **5 Minuten** nach dem Speichern kannst du eine Buchung direkt korrigieren:
+
+1. Buchung in der Liste anklicken
+2. **„✏️ Bearbeiten"** erscheint in der Aktionsleiste (nur innerhalb des Zeitfensters)
+3. Felder anpassen → **„Speichern"**
+
+**Nach Ablauf der 5 Minuten** erzeugt RechnungsFee automatisch einen Storno-Gegeneintrag und eine neue korrigierte Buchung – so bleibt die Buchungshistorie lückenlos nachvollziehbar (GoBD).
+
+> Rechnungsbuchungen und bereits stornierte Einträge haben keinen Bearbeiten-Button.
+
+---
+
 ## Buchung stornieren
 
 Buchung öffnen → **„Stornieren"** → Gegenbuchung wird automatisch angelegt. Die Original-Buchung bleibt sichtbar (GoBD: Unveränderlichkeit).
