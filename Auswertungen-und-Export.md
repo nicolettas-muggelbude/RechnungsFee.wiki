@@ -110,18 +110,21 @@ Wirtschaftsjahr auswählen → die EÜR wird sofort berechnet. Standard: letztes
 
 | Abschnitt | Inhalt |
 |-----------|--------|
-| **A – Betriebseinnahmen** | Zeile 12 ff. · Umsätze, vereinnahmte USt (Z.15), USt-Erstattungen (Z.16) |
-| **B – Betriebsausgaben** | Zeile 27 ff. · Wareneinkauf, Löhne, Miete, Telefon, Kfz-Kosten, Vorsteuer (Z.48) u.a. |
+| **A – Betriebseinnahmen** | Z.12 Kleinunternehmer §19 · Z.15 umsatzsteuerpflichtige BE (7 % + 19 %) · Z.16 steuerfreie BE §4 · Z.17 vereinnahmte USt · Z.18 FA-erstattete USt |
+| **B – Betriebsausgaben** | Zeile 27 ff. · Wareneinkauf, Löhne, Miete, Telefon, Kfz-Kosten, Vorsteuer (Z.57) u.a. |
 | **Gewinn / Verlust (Z.75)** | Summe A − Summe B |
 
 Nur Zeilen mit Betrag ≠ 0 werden angezeigt.
 
 ### Besonderheiten
 
-**Zeile 15 – Vereinnahmte Umsatzsteuer**  
+**Zeile 15 – Umsatzsteuerpflichtige Betriebseinnahmen (7 % und 19 %)**  
+Alle Erlöse aus Buchungen mit USt-Satz 7 % oder 19 % fließen hier ein. Für Kleinunternehmer §19 immer 0 (deren Einnahmen gehen in Zeile 12).
+
+**Zeile 17 – Vereinnahmte Umsatzsteuer**  
 Wird automatisch aus dem `ust_betrag` aller Einnahmen-Buchungen summiert. Für Kleinunternehmer §19 immer 0.
 
-**Zeile 48 – Abziehbare Vorsteuer**  
+**Zeile 57 – Abziehbare Vorsteuer**  
 Wird automatisch aus dem `vorsteuer_betrag` aller Ausgaben-Buchungen summiert. Bewirtungskosten sind bereits mit 70 % berücksichtigt.
 
 **km-Pauschale (Zeile 70)**  
@@ -129,7 +132,7 @@ Fahrtkosten Privat-PKW (0,30 €/km) sind direkt in den betreffenden Journal-Buc
 
 ### Bekannte Einschränkungen / Hinweise
 
-**7%-Umsätze (v0.3.10+):** In älteren Installationen (Erststart vor v0.3.7) fehlte der Kategorie „Betriebseinnahmen (7%)" die EÜR-Zeile. Beim Update auf v0.3.10 wird das automatisch korrigiert – danach erscheinen auch 7%-Rechnungserlöse korrekt in Zeile 12 der EÜR.
+**7%-Umsätze (v0.3.10+):** In älteren Installationen (Erststart vor v0.3.7) fehlte der Kategorie „Betriebseinnahmen (7%)" die EÜR-Zeile. Beim Update auf v0.3.10 wird das automatisch korrigiert – danach erscheinen auch 7%-Rechnungserlöse korrekt in Zeile 15 der EÜR.
 
 **Stornobuchungen:** Einnahme-Storni werden in der EÜR korrekt als negative Erlöse verrechnet; Vorsteuer-Storni reduzieren den abziehbaren Vorsteuerbetrag in Zeile 48.
 
@@ -251,7 +254,7 @@ Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommenst
 | **Hebesatz** | Eingabefeld in Prozent (z. B. 400) | manuell aus GewSt-Bescheid |
 | **Richtwert Messbetrag** | Schätzung: `(Gewinn − 24.500 €) × 3,5 ‰` – ohne Hinzurechnungen/Kürzungen §§ 8/9 GewStG | berechnet |
 | **Z. 51 – Messbetrag** | Wird automatisch berechnet: `gezahlte GewSt ÷ (Hebesatz / 100)` – oder manuell aus dem Bescheid eintragen | berechnet / manuell |
-| **Anrechenbarer Betrag** | `Messbetrag × 3,8` (§35 EStG) | berechnet |
+| **Anrechenbarer Betrag** | `Messbetrag × 4,0` (§35 EStG, gilt seit VZ 2020 – JStG 2019) | berechnet |
 
 **Hebesatz-Automatik:** Wenn im Journal Gewerbesteuer gebucht wurde und du den Hebesatz einträgst, berechnet RechnungsFee den Messbetrag automatisch. Du kannst ihn im Eingabefeld trotzdem manuell überschreiben, falls der Bescheid abweicht. Der Messbetrag wird im PDF mit ausgegeben, aber nicht gespeichert.
 

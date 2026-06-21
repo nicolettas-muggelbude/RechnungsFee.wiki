@@ -31,25 +31,19 @@ Nicht benötigte Kategorien lassen sich ausblenden, damit das Buchungsformular �
 
 ---
 
-## Verwendungsbeispiele bearbeiten
+## Bearbeitungsmodus
 
-Jede Kategorie kann einen kurzen Hinweistext erhalten, der im Buchungsformular als Hilfe angezeigt wird.
+Über **„Bearbeiten"** (oben rechts) wird der Bearbeitungsmodus aktiviert. Im Bearbeitungsmodus lassen sich direkt in der Tabelle bearbeiten – auch bei Systemkategorien:
 
-- **Stift-Symbol** in der Zeile klicken
-- Text eingeben (z. B. „Büromaterial – Stifte, Papier, Druckerpatronen, Ordner …")
-- **Speichern** – der Hinweis erscheint ab sofort im Journal-Buchungsformular unter dieser Kategorie
+| Feld | Wie |
+|------|-----|
+| **SKR03/04-Konto** | Kleines Eingabefeld direkt in der Spalte; geänderte Werte erscheinen orange; ↩ setzt auf Standardwert zurück |
+| **EÜR-Zeile** | Zahlenfeld in der Spalte; leer lassen = kein EÜR-Eintrag |
+| **Verwendungsbeispiele** | 💬-Button am Anfang der Zeile öffnet einen Texteditor darunter |
 
----
+Was gesperrt bleibt: Name, Kontenart, USt-Satz, Vorsteuer % – diese Felder sind strukturell und nur bei eigenen Kategorien über den „Bearbeiten"-Button änderbar.
 
-## SKR-Kontonummer ändern
-
-RechnungsFee liefert Standardkonten nach **SKR03** und **SKR04** mit. Wer abweichende Kontonummern benötigt, kann diese überschreiben.
-
-- **Stift-Symbol** in der Kontonummer-Zelle klicken → Eingabefeld erscheint
-- Neue Kontonummer eingeben und bestätigen
-- Ein **Zurücksetzen-Symbol** stellt jederzeit die Original-Kontonummer wieder her
-
-> Die Kontonummer wird bei jeder neuen Buchung als Snapshot im Journal gespeichert – bestehende Buchungen bleiben unverändert.
+> SKR-Kontonummern werden bei jeder neuen Buchung als Snapshot im Journal gespeichert – bestehende Buchungen bleiben unverändert.
 
 ---
 
