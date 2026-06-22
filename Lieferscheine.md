@@ -17,7 +17,7 @@ Ein Lieferschein dokumentiert die Übergabe von Waren oder die Erbringung einer 
 |------|---------|
 | Lieferscheinnummer | Wird automatisch vergeben (`LS-YY####`) |
 | Datum | Lieferdatum |
-| Kunde | Aus Kundenliste wählen oder frei eingeben |
+| Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
 | Lieferadresse | Optionale separate Lieferadresse aus dem Kundenstamm |
 | Positionen | Beschreibung, Menge, Einheit – **keine Preise auf dem PDF** |
 | Notizen | Erscheinen auf dem PDF |

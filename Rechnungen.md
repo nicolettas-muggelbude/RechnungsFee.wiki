@@ -105,7 +105,7 @@ Wenn du den Gelegenheitskunden in Zukunft häufiger benötigst, klicke neben dem
 
 ### Für alle Dokumenttypen
 
-Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen und Proforma-Rechnungen** gleich. Wird aus einem Dokument ein Folgedokument erstellt (z. B. Angebot → Rechnung), werden Name und Adresse automatisch übernommen.
+Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen, Proforma-Rechnungen und Lieferscheinen** gleich. Wird aus einem Dokument ein Folgedokument erstellt (z. B. Angebot → Rechnung), werden Name und Adresse automatisch übernommen.
 
 ---
 
