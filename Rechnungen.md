@@ -18,7 +18,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Leistungszeitraum | Optional: Von–Bis statt Einzeldatum (z. B. „Mai 2026") |
 | Fällig am | Wird aus Datum + Zahlungsziel berechnet |
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
-| Kunde | Aus Kundenliste wählen oder frei eingeben |
+| Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (→ [Einmalkunden](#einmalkunden-ohne-stammdaten)) |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
 | Rechnungsrabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag) |
 
@@ -59,6 +59,53 @@ Thema: Steuerliche Einordnung Homeoffice-Pauschale
 Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orangenen `§25a`-Badge** gekennzeichnet. Nach der Auswahl wird automatisch `§25a` in der USt-Spalte angezeigt statt eines Prozentsatzes.
 
 → Mehr zur §25a-Einrichtung: [Stammdaten → Differenzbesteuerung §25a UStG](Stammdaten#differenzbesteuerung-25a-ustg)
+
+---
+
+## Einmalkunden (ohne Stammdaten)
+
+Nicht jeder Kunde braucht einen eigenen Stammdatensatz. Für Gelegenheitsaufträge reicht ein Name – optional mit vollständiger Adresse für den PDF-Adressblock.
+
+### Wie der Einmalkunde-Modus funktioniert
+
+Das Kundenfeld ist eine **Autocomplete-Combobox**: Beim Eintippen werden passende Kundenstammdaten vorgeschlagen. Wird kein Vorschlag ausgewählt, wechselt das Feld automatisch in den **Freitext-Modus**.
+
+| Zustand | Erkennungsmerkmal | Verhalten |
+|---------|-------------------|-----------|
+| Stammdatensatz gewählt | Badge **„✓ Stammdaten"** neben dem Namen | Adresse und Skonto aus Kundenprofil |
+| Einmalkunde (Freitext) | Kein Badge, Adressfelder erscheinen | Kein Kundenstamm – Adresse direkt eingeben |
+
+> **Wechsel:** Einen ausgewählten Stammdatensatz kannst du durch erneutes Tippen im Feld wieder in den Freitext-Modus zurücksetzen – die Adressfelder erscheinen sofort darunter.
+
+### Adresse eingeben
+
+Sobald du im Freitext-Modus einen Namen eingegeben hast, erscheinen darunter die Adressfelder:
+
+| Feld | Hinweis |
+|------|---------|
+| Straße | Straßenname ohne Hausnummer |
+| Hausnummer | Hausnummer (Pflichtfeld wenn Straße befüllt) |
+| PLZ | Postleitzahl |
+| Ort | Ortsname |
+| Land | 2-stelliger ISO-Code, z. B. `DE`, `AT`, `CH` (Standard: `DE`) |
+
+Alle Adressfelder sind optional. Ohne Adresse erscheint auf dem PDF nur der Name – wie bisher.
+
+**Im PDF-Adressblock** erscheinen dann:
+```
+Max Mustermann
+Musterstraße 42
+12345 Berlin
+```
+(Auslandszeile nur wenn Land ≠ DE)
+
+### Neuen Kunden anlegen
+
+Wenn du den Gelegenheitskunden in Zukunft häufiger benötigst, klicke neben dem Kundenfeld auf **„+"** → der Name wird ins Neuanlage-Formular übernommen. Nach dem Speichern ist der neue Stammdatensatz direkt im Kundenfeld ausgewählt.
+
+### Für alle Dokumenttypen
+
+Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen und Proforma-Rechnungen** gleich. Wird aus einem Dokument ein Folgedokument erstellt (z. B. Angebot → Rechnung), werden Name und Adresse automatisch übernommen.
 
 ---
 

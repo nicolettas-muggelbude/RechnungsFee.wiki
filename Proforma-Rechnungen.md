@@ -25,7 +25,7 @@ Eine Proforma kann auch **ohne Angebot** direkt neu erstellt werden.
 
 | Feld | Hinweis |
 |------|---------|
-| Kunde | Aus Kundenliste wählen |
+| Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
 | Datum | Ausstellungsdatum |
 | Zahlungsziel | Aus Unternehmenseinstellung vorausgefüllt, überschreibbar |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, USt-Satz |

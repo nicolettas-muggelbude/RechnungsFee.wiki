@@ -16,7 +16,7 @@ Angebote sind unverbindliche Preisangebote an Kunden. Aus einem bestätigten Ang
 | Angebotsnummer | Wird automatisch vergeben (`ANG-YY####`) |
 | Datum | Angebotsdatum |
 | Gültig bis | Ablaufdatum – abgelaufene Angebote werden in der Liste rot markiert |
-| Kunde | Aus Kundenliste wählen oder frei eingeben |
+| Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, USt-Satz |
 | Dokumentenpaket | Optional – Anhänge wie AGB, DSE, LV beifügen (→ [Dokumentenpakete](#dokumentenpakete)) |
 | Notizen | Erscheinen auf dem PDF |
