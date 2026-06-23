@@ -35,6 +35,26 @@ Lieferadressen stehen beim Erstellen eines Lieferscheins als Dropdown zur Auswah
 
 ---
 
+### Dokumente
+
+Jedem Kunden können beliebig viele Dateien hinterlegt werden – z. B.:
+
+- Personalausweiskopie / Reisepasskopie (Identitätsnachweis)
+- Handelsregisterauszug
+- Gewerbeschein / Gewerbeanmeldung
+- Vereinsbescheinigung nach § 4 Nr. 21 UStG (Steuerbefreiung)
+- Freistellungsbescheid (gemeinnützige Vereine)
+- Verträge, Rahmenvereinbarungen, AGBs
+- Vollmachten, Auftragsbestätigungen
+
+**Dokument hochladen:** Kunden in der Liste anklicken → Tab **„Dokumente"** → Bezeichnung eingeben (optional) → **„+ Dokument hochladen"**
+
+Unterstützte Formate: PDF, JPEG, PNG, TIFF, WebP, Word (.doc/.docx)
+
+Ein Klick auf den Dateinamen öffnet das Dokument direkt im Viewer. Bezeichnung und Dateiname lassen sich nachträglich über **„Bearb."** anpassen.
+
+---
+
 ### Netto- vs. Bruttorechnung
 - Kunden **mit** USt-ID oder aktivem ZUGFeRD → **Nettorechnung** (Einzelpreise netto, USt separat)
 - Kunden **ohne** USt-ID → **Bruttorechnung** (Einzelpreise brutto, enthaltene USt als Info)
