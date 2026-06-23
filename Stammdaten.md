@@ -35,6 +35,22 @@ Lieferadressen stehen beim Erstellen eines Lieferscheins als Dropdown zur Auswah
 
 ---
 
+### Dokumente aus dem Kundensatz erstellen
+
+Im Detail-Panel eines Kunden stehen Schnell-Buttons bereit, um direkt ein neues Dokument für diesen Kunden zu erstellen – ohne die Seite wechseln und den Kunden manuell suchen zu müssen:
+
+| Button | Erscheint wenn … |
+|--------|-----------------|
+| **+ Neue Rechnung** | immer sichtbar |
+| **+ Neues Angebot** | Angebote in den Einstellungen aktiviert |
+| **+ Neuer Auftrag** | Aufträge in den Einstellungen aktiviert |
+| **+ Neue Proforma** | Proforma-Rechnungen in den Einstellungen aktiviert |
+| **+ Neuer Lieferschein** | Lieferscheine in den Einstellungen aktiviert |
+
+Ein Klick öffnet die jeweilige Seite mit dem Kunden bereits vorbelegt im Formular.
+
+---
+
 ### Dokumente
 
 Jedem Kunden können beliebig viele Dateien hinterlegt werden – z. B.:
