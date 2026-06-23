@@ -39,7 +39,6 @@ Lieferadressen stehen beim Erstellen eines Lieferscheins als Dropdown zur Auswah
 
 Jedem Kunden können beliebig viele Dateien hinterlegt werden – z. B.:
 
-- Personalausweiskopie / Reisepasskopie (Identitätsnachweis)
 - Handelsregisterauszug
 - Gewerbeschein / Gewerbeanmeldung
 - Vereinsbescheinigung nach § 4 Nr. 21 UStG (Steuerbefreiung)
@@ -47,11 +46,29 @@ Jedem Kunden können beliebig viele Dateien hinterlegt werden – z. B.:
 - Verträge, Rahmenvereinbarungen, AGBs
 - Vollmachten, Auftragsbestätigungen
 
-**Dokument hochladen:** Kunden in der Liste anklicken → Tab **„Dokumente"** → Bezeichnung eingeben (optional) → **„+ Dokument hochladen"**
+**Dokument hochladen:** Kunden in der Liste anklicken → Tab **„Dokumente"** → Bezeichnung eingeben (optional) → Löschdatum setzen (optional) → **„+ Dokument hochladen"**
 
 Unterstützte Formate: PDF, JPEG, PNG, TIFF, WebP, Word (.doc/.docx)
 
-Ein Klick auf den Dateinamen öffnet das Dokument direkt im Viewer. Bezeichnung und Dateiname lassen sich nachträglich über **„Bearb."** anpassen.
+Ein Klick auf den Dateinamen öffnet das Dokument direkt im Viewer. Bezeichnung und Löschdatum lassen sich nachträglich über **„Bearb."** anpassen.
+
+#### Löschdatum (DSGVO Art. 5 Abs. 1 lit. e)
+
+Jedem Dokument kann ein individuelles Löschdatum zugewiesen werden – als Erinnerung, dass die Datei nach Ablauf der Aufbewahrungsfrist zu löschen ist.
+
+| Anzeige | Bedeutung |
+|---------|-----------|
+| Grauer Badge | Löschdatum in der Zukunft (> 30 Tage) |
+| Gelber Badge | Löschdatum in ≤ 30 Tagen – bald fällig |
+| Roter Badge + roter Rahmen | Löschdatum überschritten – Dokument sollte gelöscht werden |
+
+> **Hinweis:** Das Löschdatum ist eine Erinnerungshilfe – RechnungsFee löscht Dokumente **nicht automatisch**. Die tatsächliche Löschung muss manuell erfolgen, damit versehentliches Löschen ausgeschlossen ist.
+
+**Typische Aufbewahrungsfristen:**
+- Verträge / Rahmenvereinbarungen: Laufzeit + 3 Jahre (Verjährungsfrist § 195 BGB)
+- Steuerrelevante Unterlagen: 10 Jahre (§ 147 AO)
+- Sonstige Geschäftsunterlagen: 6 Jahre (§ 257 HGB)
+- Zugangsdaten / temporäre Dokumente: nach Übergabe sofort löschen
 
 ---
 
