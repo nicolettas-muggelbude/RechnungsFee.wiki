@@ -36,6 +36,15 @@ Wenn der ausgewählte Artikel einen **Artikelcode** (SKU / EAN) hinterlegt hat, 
 
 > **Tipp:** Den Artikelcode pflegst du unter **Stammdaten → Artikel → Hersteller / Artikelcode** (Feld nur beim Typ „Artikel" sichtbar).
 
+### Menge anpassen
+
+Neben dem Mengenfeld stehen zwei Schaltflächen **−** und **+** bereit:
+
+- **Ganze Einheiten** (Stück, Pack, Stunden, Pauschal …): Schritt 1
+- **Gewicht, Volumen, Länge** (kg, g, l, ml, m, cm …): Schritt 0,001
+
+Die Direkteingabe bleibt selbstverständlich möglich. Diese Buttons stehen in allen Dokumenttypen zur Verfügung: Rechnungen, Lieferscheine, Angebote, Aufträge, Proforma-Rechnungen und Wiederkehrende Vorlagen.
+
 ### Mehrzeilige Positionsbeschreibung
 
 Das Beschreibungsfeld wächst automatisch mit – du kannst mit **Enter** Zeilenumbrüche einfügen. Die Zeilenumbrüche erscheinen auch im PDF (beide Vorlagen, Lieferschein, Proforma, Angebot, Auftrag).
