@@ -151,6 +151,8 @@ Artikel können Gruppen zugeordnet werden. Gruppen sind je Typ getrennt:
 
 > **Hinweis:** Gruppen haben keine direkte buchhalterische Funktion. Sie dienen der Übersicht und ermöglichen spätere Auswertungen nach Artikel-Kategorien.
 
+**Nach Gruppe filtern:** Sobald mindestens eine Gruppe vorhanden ist, erscheint in der Artikelliste ein Dropdown **„Alle Gruppen"** unterhalb der Typ-Chips. Damit lässt sich die Liste auf eine bestimmte Warengruppe, Servicegruppe oder Fremdleistungsgruppe einschränken. Ist ein Typ-Filter aktiv, zeigt das Dropdown nur die Gruppen dieses Typs.
+
 ### Differenzbesteuerung §25a UStG
 
 Die Differenzbesteuerung gilt für den gewerblichen Handel mit **Gebrauchtgegenständen**, die ohne Umsatzsteuer eingekauft wurden (z. B. von Privatpersonen, anderen §25a-Händlern oder aus dem Ausland ohne USt-Ausweis). Typische Branchen: Gebrauchtwarenhandel, Antiquitäten, Gebrauchtelektronik, KfZ-Handel.
