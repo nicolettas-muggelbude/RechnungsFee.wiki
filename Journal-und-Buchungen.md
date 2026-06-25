@@ -73,6 +73,10 @@ Pflicht für GoBD-konforme Kassenbücher (gilt nur für Bar-Buchungen).
 
 Nach dem Abschluss können keine Bar-Buchungen für diesen Tag mehr geändert werden.
 
+### Erinnerungs-Banner
+
+RechnungsFee zeigt oben einen gelben Hinweis wenn Bar-Buchungen ohne Tagesabschluss vorhanden sind. **Wer nie bar bucht, bekommt die Meldung nie.** Bei mehreren offenen Tagen wird das älteste Datum angezeigt – nach dem Abschluss erscheint ggf. das nächste.
+
 ---
 
 ## Filter & Suche
