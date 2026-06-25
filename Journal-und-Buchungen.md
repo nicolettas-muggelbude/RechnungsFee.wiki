@@ -18,7 +18,7 @@ Das Journal erfasst alle Einnahmen und Ausgaben GoBD-konform. Einträge sind nac
 | Art | Einnahme oder Ausgabe |
 | Betrag (brutto) | Gesamtbetrag inkl. USt |
 | USt-Satz | Wird automatisch aus der Kategorie vorgeschlagen |
-| Datum | Buchungsdatum |
+| Datum | Buchungsdatum – wird automatisch mit dem heutigen Datum vorbelegt, **außer** wenn der aktuelle Filter einen Zeitraum zeigt, der heute nicht enthält (z. B. Vorjahr, vergangener Monat) – dann bleibt das Feld leer und muss bewusst eingetragen werden |
 | Zahlungsart | Bar / Karte / PayPal / Überweisung |
 | Kategorie | Pflicht – bestimmt die steuerliche Zuordnung; optional mit SKR03/04-Kontonummer (→ [Buchungsanzeige](Unternehmen-einrichten#buchungsanzeige)) |
 | Beschreibung | Freitext |
@@ -82,6 +82,10 @@ Das Journal lässt sich filtern nach:
 - Art (Einnahme / Ausgabe)
 - Kategorie
 - Zahlungsart (Bar / Unbar)
+
+### Nachbuchungen zum Jahreswechsel
+
+Wenn du im neuen Jahr noch Buchungen für das Vorjahr erfassen musst (z. B. AfA, Eigenverbrauch, 10-Tages-Regel), stelle den Filter zuerst auf den entsprechenden Vorjahreszeitraum ein. Das Datumsfeld bleibt dann beim Erstellen einer neuen Buchung **leer** – so kannst du das korrekte Vorjahres-Datum nicht versehentlich vergessen.
 
 ### Nur bebuchte Kategorien
 
