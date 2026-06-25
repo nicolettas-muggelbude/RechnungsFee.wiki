@@ -40,4 +40,4 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 
 ---
 
-> Aktuelle Version: [Releases](https://github.com/nicolettas-muggelbude/RechnungsFee/releases) | Fragen & Fehler: [Issues](https://github.com/nicolettas-muggelbude/RechnungsFee/issues)
+> Aktuelle Version: [Releases](https://github.com/nicolettas-muggelbude/RechnungsFee/releases) | Fragen & Fehler: [Issues](https://github.com/nicolettas-muggelbude/RechnungsFee/issues) | [💙 Projekt unterstützen](Spenden)

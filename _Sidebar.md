@@ -82,3 +82,7 @@
 - [Häufige Fragen](Haeufige-Fragen)
 - [Releases](https://github.com/nicolettas-muggelbude/RechnungsFee/releases)
 - [Issues melden](https://github.com/nicolettas-muggelbude/RechnungsFee/issues)
+
+---
+
+- [💙 Spenden](Spenden)
