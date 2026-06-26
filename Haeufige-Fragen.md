@@ -92,6 +92,37 @@ Oder: Rechtsklick auf die App → Öffnen → Öffnen bestätigen.
 
 ---
 
+## Testdaten löschen / Neustart
+
+**Ich habe die App zum Testen genutzt und möchte mit einer leeren Datenbank neu starten – was muss ich löschen?**
+
+RechnungsFee beendet und dann folgende Dateien und Ordner löschen:
+
+| Was | Inhalt |
+|-----|--------|
+| `rechnungsfee.db` | Alle Buchungen, Rechnungen, Stammdaten |
+| `uploads/` | Hochgeladene Belege und PDF-Anhänge |
+| `backups/` | Lokale DB-Snapshots (optional) |
+
+Die Dateien liegen im Datenordner der App:
+- **Windows:** `%APPDATA%\RechnungsFee\` (in Explorer eingeben)
+- **Linux:** `~/.local/share/RechnungsFee/`
+- **macOS:** `~/Library/Application Support/RechnungsFee/`
+
+Nach dem Löschen startet RechnungsFee beim nächsten Start automatisch den **Setup-Assistenten**.
+
+> ⚠️ **Hinweis:** Das Löschen ist unwiderruflich. Wenn du echte Daten hast, vorher ein Backup anlegen (**Backup → Jetzt sichern**).
+
+**Kann ich nur die Testbuchungen löschen, ohne alles zurückzusetzen?**
+
+Nein – RechnungsFee hat keine Funktion zum selektiven Löschen von Buchungen (GoBD: Unveränderlichkeit). Die einzige Möglichkeit für einen sauberen Neustart ist das Löschen der gesamten Datenbank.
+
+**Bleiben meine Einstellungen (Logo, Stammdaten) nach dem Löschen erhalten?**
+
+Nein – alle Daten stecken in `rechnungsfee.db`, einschließlich Stammdaten, Logo-Pfad und Einstellungen. Nach dem Löschen beginnt der Setup-Assistent von vorn.
+
+---
+
 ## Fehler melden
 
 Bitte ein Issue auf GitHub anlegen: [github.com/nicolettas-muggelbude/RechnungsFee/issues](https://github.com/nicolettas-muggelbude/RechnungsFee/issues)
