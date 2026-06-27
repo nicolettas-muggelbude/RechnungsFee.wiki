@@ -14,12 +14,12 @@ Damit die Fristen korrekt berechnet werden, hinterlege einmalig dein Bundesland 
 
 | Feld | Bedeutung |
 |------|-----------|
-| **Bundesland** | Bestimmt, welche gesetzlichen Feiertage berücksichtigt werden – diese sind bundeslandspezifisch und können Fristen verschieben |
+| **Bundesland** | **Schaltet die Steuer-Fristenliste ein.** Solange kein Bundesland gesetzt ist, werden keine Fristen berechnet und der Dashboard-Banner bleibt ausgeblendet. Das Bundesland bestimmt außerdem welche Feiertage berücksichtigt werden – diese sind bundeslandspezifisch und können Fristen verschieben. |
 | **Dauerfristverlängerung (UStVA)** | Aktivieren wenn das Finanzamt eine Dauerfristverlängerung gewährt hat – die UStVA-Frist verschiebt sich um +1 Monat |
 | **Einkommensteuer-Vorauszahlungen** | Zeigt die quartalsweisen ESt-Termine (10.03 / 10.06 / 10.09 / 10.12) |
 | **Gewerbesteuer-Vorauszahlungen** | Zeigt die quartalsweisen GewSt-Termine (15.02 / 15.05 / 15.08 / 15.11) |
 
-> **Hinweis:** Das Bundesland ist Pflicht für korrekte Feiertag-Berechnungen. Ohne Bundesland-Angabe erscheint ein Hinweis auf der Fristenseite.
+Der Abschnittstitel zeigt dir direkt den Status: **aktiv** (grün) wenn ein Bundesland gesetzt ist, **inaktiv** (grau) wenn nicht.
 
 ---
 
@@ -70,7 +70,7 @@ Das Dashboard zeigt immer die **nächste anstehende Frist** als Banner an:
 - **Amber** – Frist in ≤ 14 Tagen: erhöhte Aufmerksamkeit
 - Klick auf das Banner öffnet die vollständige Fristenliste
 
-Das Banner erscheint nur wenn mindestens eine Frist im nächsten 3-Monats-Zeitraum vorhanden ist.
+Das Banner erscheint nur wenn ein Bundesland in den Stammdaten hinterlegt ist und mindestens eine Frist im nächsten 3-Monats-Zeitraum vorhanden ist. Ohne Bundesland bleibt das Dashboard-Banner ausgeblendet.
 
 ---
 
