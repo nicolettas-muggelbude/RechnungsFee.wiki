@@ -123,6 +123,15 @@ Nein – alle Daten stecken in `rechnungsfee.db`, einschließlich Stammdaten, Lo
 
 ---
 
+## Tastaturkürzel
+
+| Kürzel | Aktion |
+|--------|--------|
+| **Strg+F** | Suchfeld auf der aktuellen Seite fokussieren (funktioniert auf allen Seiten mit Suchfunktion) |
+| **Strg+Shift+E** | Direkt zu Eingangsrechnungen |
+
+---
+
 ## Fehler melden
 
 Bitte ein Issue auf GitHub anlegen: [github.com/nicolettas-muggelbude/RechnungsFee/issues](https://github.com/nicolettas-muggelbude/RechnungsFee/issues)
