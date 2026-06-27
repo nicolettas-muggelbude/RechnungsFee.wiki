@@ -61,6 +61,11 @@
   - [Neue Kategorie](Kategorien#neue-kategorie-anlegen)
 
 **Auswertung**
+- [Steuer-Fristenliste](Steuer-Fristenliste)
+  - [Einrichtung](Steuer-Fristenliste#einrichtung)
+  - [UStVA-Fristen](Steuer-Fristenliste#ustva--umsatzsteuer-voranmeldung)
+  - [ESt- & GewSt-Vorauszahlungen](Steuer-Fristenliste#est-vorauszahlungen--einkommensteuer)
+  - [Feiertag-Verschiebung](Steuer-Fristenliste#feiertag-verschiebung)
 - [Auswertungen & Export](Auswertungen-und-Export)
   - [EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
   - [Anlage S](Auswertungen-und-Export#anlage-s--einkünfte-aus-selbstständiger-arbeit)
