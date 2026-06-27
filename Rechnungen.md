@@ -570,6 +570,7 @@ Die Originalversion bleibt immer erhalten und ist weiterhin über den Dateinamen
 
 | Kürzel | Aktion |
 |--------|--------|
+| **Strg + F** | Suchfeld auf der aktuellen Seite fokussieren (Rechnungen, Angebote, Kunden usw.) |
 | **Strg + Shift + E** | Direkt zu Eingangsrechnungen springen |
 
-> Das Kürzel funktioniert innerhalb der App – auch wenn gerade eine andere Seite geöffnet ist.
+> Die Kürzel funktionieren innerhalb der App – auch wenn gerade eine andere Seite geöffnet ist.
