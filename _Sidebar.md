@@ -23,7 +23,7 @@
   - [Rabatt](Rechnungen#rabatt)
   - [Einleitungstext](Rechnungen#einleitungstext)
   - [Gutschriften](Rechnungen#gutschriften)
-  - [Tastaturkürzel](Rechnungen#tastaturkürzel)
+  - [Tastaturkürzel](Tastaturkuerzel)
 - [Wiederkehrende Rechnungen](Wiederkehrende-Rechnungen)
   - [Vorlage anlegen](Wiederkehrende-Rechnungen#vorlage-anlegen)
   - [Auftrag verknüpfen](Wiederkehrende-Rechnungen#auftrag-verknüpfen)
@@ -85,6 +85,7 @@
 ---
 
 - [Häufige Fragen](Haeufige-Fragen)
+- [Tastaturkürzel](Tastaturkuerzel)
 - [Releases](https://github.com/nicolettas-muggelbude/RechnungsFee/releases)
 - [Issues melden](https://github.com/nicolettas-muggelbude/RechnungsFee/issues)
 
