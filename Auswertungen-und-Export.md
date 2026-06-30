@@ -277,6 +277,68 @@ Gewerbetreibende können die gezahlte Gewerbesteuer anteilig auf die Einkommenst
 
 ---
 
+## GuV – Gewinn- und Verlustrechnung
+
+Erreichbar über **Auswertung → GuV** – erscheint nur wenn die GuV-Auswertung aktiviert ist (→ [Einstellungen → Unternehmen → Steuer & Recht](#guv-aktivieren)).
+
+> **Hinweis:** Dies ist eine **Näherungsauswertung** auf Basis der EÜR-Daten (Ist-Versteuerung / Zuflussprinzip). Eine prüfungsfähige GuV nach § 275 HGB erstellt dein Steuerberater.
+
+### Wann ist die GuV relevant?
+
+Einzelgewerbetreibende sind nach **§ 141 AO** zur doppelten Buchführung (und damit zur GuV) verpflichtet, wenn sie im vorangegangenen Wirtschaftsjahr folgende Grenzen überschritten haben:
+
+| Schwellenwert | Grenze |
+|---------------|--------|
+| **Netto-Jahresumsatz** | > 800.000 € |
+| **Jahresgewinn** | > 80.000 € |
+
+> **Freiberufler sind ausgenommen:** § 141 AO gilt nur für Gewerbetreibende. Freiberufler (Anlage S) bleiben immer bei der EÜR.
+
+### Dashboard-Warnung
+
+Wenn die Tätigkeitsart **Gewerblich** oder **Gemischt** gesetzt ist, prüft RechnungsFee laufend die §141 AO-Schwellenwerte und zeigt im Dashboard einen Fortschrittsbalken:
+
+| Anzeige | Bedeutung |
+|---------|-----------|
+| 🟡 amber – „Schwellenwert in Sicht" | 80 % einer der Grenzen erreicht (640.000 € Umsatz oder 64.000 € Gewinn) |
+| 🔴 rot – „Buchführungspflicht erreicht" | 100 % überschritten → GuV-Pflicht aktiv |
+
+Bei Überschreitung wird **GuV-Auswertung automatisch aktiviert** und der Nav-Eintrag erscheint in der Seitenleiste.
+
+### GuV aktivieren
+
+Manuell: **Einstellungen → Unternehmen → Tab Steuer & Recht** → Checkbox **„GuV-Auswertung aktivieren"**.
+
+Automatisch: Wenn §141 AO Schwellenwerte überschritten sind und die Tätigkeitsart Gewerblich oder Gemischt ist.
+
+### Aufbau der GuV-Seite
+
+| Position | Inhalt | EÜR-Zeilen |
+|----------|--------|------------|
+| 1. Umsatzerlöse | Betriebseinnahmen (§19 / steuerpflichtig / steuerfrei) | Z.12, 15, 16 |
+| 2. Sonstige betriebliche Erträge | FA-Erstattungen, Eigenverbrauch, KFZ-Privatnutzung | Z.18, 20, 21 |
+| 3. Materialaufwand | Waren, bezogene Leistungen, Fremdleistungen | Z.27, 28, 29 |
+| 4. Personalaufwand | Löhne, Gehälter, Sozialversicherung | Z.30 |
+| 5. Abschreibungen | GWG + AVEÜR-AfA | Z.36 |
+| 6. Sonstige betriebliche Aufwendungen | Miete, Telefon, Reise, Versicherung, Werbung, Zinsen u. a. | Z.39–70 (außer 57) |
+
+Darunter: **Jahresüberschuss (Gewinn)** oder **Jahresfehlbetrag (Verlust)** = Summe Erträge − Summe Aufwendungen.
+
+### Abweichung vom EÜR-Gewinn
+
+Das GuV-Jahresergebnis weicht vom steuerlichen EÜR-Gewinn ab, weil:
+
+- **Zeile 17** (vereinnahmte USt) ist ein Steuer-Durchlaufposten → in der GuV nicht als Ertrag ausgewiesen
+- **Zeile 57** (abziehbare Vorsteuer) ist ein Steuer-Durchlaufposten → in der GuV nicht als Aufwand ausgewiesen
+
+Für die **§ 141 AO Schwellenwert-Prüfung** verwendet RechnungsFee den EÜR-Gewinn (steuerlicher Gewinn), nicht das GuV-Jahresergebnis.
+
+### Jahresauswahl
+
+Wirtschaftsjahr wählen → GuV wird sofort berechnet. Standard: letztes abgeschlossenes Jahr.
+
+---
+
 ## UStVA (Umsatzsteuer-Voranmeldung)
 
 Erreichbar über **Auswertung → UStVA**.

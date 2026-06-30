@@ -29,6 +29,25 @@ Effekt:
 
 ---
 
+## GuV-Auswertung (§ 141 AO Buchführungspflicht)
+
+Tab **Steuer & Recht** → Checkbox **„GuV-Auswertung aktivieren"**.
+
+Einzelgewerbetreibende sind nach § 141 AO zur doppelten Buchführung (GuV) verpflichtet, sobald sie folgende Grenzen überschreiten:
+
+| Grenze | Schwellenwert |
+|--------|---------------|
+| Netto-Jahresumsatz | > 800.000 € |
+| Jahresgewinn (EÜR) | > 80.000 € |
+
+RechnungsFee prüft diese Werte automatisch und aktiviert die GuV-Auswertung selbsttätig, wenn die Grenzen überschritten sind (nur bei Tätigkeitsart **Gewerblich** oder **Gemischt**). Im Dashboard erscheint ab 80 % der Grenzwerte eine Fortschrittsbalken-Warnung.
+
+> **Freiberufler** sind von § 141 AO ausgenommen – die Checkbox ist dennoch manuell setzbar, falls du die GuV-Ansicht nutzen möchtest.
+
+→ Mehr zur Berechnung und den angezeigten Positionen: [Auswertungen → GuV](Auswertungen-und-Export#guv--gewinn--und-verlustrechnung)
+
+---
+
 ## Bankverbindung & Giro-Code
 
 | Feld | Hinweis |

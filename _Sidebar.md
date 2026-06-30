@@ -68,6 +68,7 @@
   - [Feiertag-Verschiebung](Steuer-Fristenliste#feiertag-verschiebung)
 - [Auswertungen & Export](Auswertungen-und-Export)
   - [EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
+  - [GuV (§141 AO)](Auswertungen-und-Export#guv--gewinn--und-verlustrechnung)
   - [Anlage S](Auswertungen-und-Export#anlage-s--einkünfte-aus-selbstständiger-arbeit)
   - [UStVA](Auswertungen-und-Export#ustva-umsatzsteuer-voranmeldung)
   - [Jahresumsatzsteuererklärung](Auswertungen-und-Export#jahresumsatzsteuererklärung-ust-2a)
