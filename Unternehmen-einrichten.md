@@ -143,9 +143,21 @@ Effekt nach dem Speichern:
 
 ---
 
+## Bank CSV-Import
+
+Checkbox **„Bank CSV-Import aktivieren"** einschalten (Tab **Funktionen**), um Kontoauszüge als CSV-Datei zu importieren.
+
+Effekt nach dem Speichern:
+- Menüpunkt **„Bank-Import"** erscheint in der Seitenleiste unter Buchhaltung
+- Unterstützte Banken: Sparkasse (MT940/CAMT), DKB, ING, Volksbank, Commerzbank, PayPal
+
+→ Mehr zum Import-Workflow: [Bank CSV-Import](Bank-Import)
+
+---
+
 ## Buchungsanzeige
 
-Unter **Rechnungen → Buchungsanzeige** kannst du festlegen ob beim Buchen die SKR-Kontonummer hinter der Kategorie-Bezeichnung angezeigt wird.
+Unter **Funktionen → Buchungsanzeige** kannst du festlegen ob beim Buchen die SKR-Kontonummer hinter der Kategorie-Bezeichnung angezeigt wird.
 
 | Option | Beispiel |
 |--------|---------|
