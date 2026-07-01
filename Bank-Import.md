@@ -1,6 +1,6 @@
 # Bank CSV-Import
 
-Mit dem Bank CSV-Import importierst du Kontoauszüge direkt in RechnungsFee. Die Transaktionen werden geprüft, Duplikate erkannt und können anschließend als Journal-Buchungen übernommen werden.
+Mit dem Bank CSV-Import importierst du Kontoauszüge direkt in RechnungsFee. RechnungsFee gleicht die Transaktionen automatisch mit offenen Rechnungen ab und setzt sie auf bezahlt – ohne manuellen Journal-Eintrag.
 
 > **Aktivierung:** Einstellungen → Unternehmen → Tab **Funktionen** → Checkbox **„Bank CSV-Import aktivieren"**
 
@@ -90,6 +90,122 @@ Die Liste zeigt je Transaktion:
 - Partner-Name
 - Verwendungszweck
 - Klassifizierungs-Badge (bei Mischkonten)
+- Buchungsstatus (offen / Gebucht / Bezahlt)
+
+---
+
+## Zahlungsabgleich mit Rechnungen
+
+Klickst du auf **„Als Buchung übernehmen"**, sucht RechnungsFee zuerst nach passenden offenen Rechnungen – bevor ein Journal-Eintrag angelegt wird.
+
+### Matching-Kriterien
+
+RechnungsFee prüft drei Kriterien. **Mindestens 2 von 3 müssen zutreffen**, damit eine Rechnung als Treffer gilt:
+
+| Kriterium | Was verglichen wird |
+|-----------|---------------------|
+| **Betrag** | Restbetrag der Rechnung ≈ Transaktionsbetrag (Toleranz ±0,02 €) |
+| **Rechnungsnummer** | Rechnungsnummer steht im Verwendungszweck |
+| **Name** | Kundenname bzw. Lieferantenname ähnelt dem Partnernamen der Transaktion |
+
+Die Richtung wird automatisch bestimmt: Positive Transaktionen (Eingang) werden mit Ausgangsrechnungen verglichen, negative Transaktionen (Ausgang) mit Eingangsrechnungen.
+
+### Abgleich-Dialog
+
+Werden Treffer gefunden, öffnet sich der **Abgleich-Dialog**:
+
+- Jede passende Rechnung erscheint als Karte mit Rechnungsnummer, Partner, Datum und offenem Betrag
+- Farbige Chips zeigen welche Kriterien übereinstimmen (Betrag / Rechnungsnr. / Name)
+- Treffer mit ≥ 2 Kriterien stehen oben, schwache Treffer (1 Kriterium) darunter
+
+Ein Klick auf **„Als bezahlt markieren"** bucht die Transaktion mit `zahlungsart = Bank` gegen die gewählte Rechnung. Die USt wird korrekt aus den Rechnungspositionen berechnet. Die Rechnung wechselt automatisch auf `bezahlt` (oder `teilweise` bei Anzahlung).
+
+In der Transaktionsliste erscheint danach ein **„Bezahlt"-Badge**.
+
+### Teilzahlungen
+
+Teilzahlungen werden vollständig unterstützt. Buchst du eine Transaktion über einen Teilbetrag gegen eine Rechnung, setzt RechnungsFee den Zahlungsstatus auf **„Teilweise bezahlt"**. Beim nächsten Bankeingang – jetzt über den verbleibenden Restbetrag – greift das Betrag-Kriterium wieder und die Rechnung wird vollständig bezahlt.
+
+### Ohne Rechnungsbezug buchen
+
+Falls keine passende Rechnung gefunden wird oder du keine Zuordnung willst, klicke im Abgleich-Dialog auf **„Ohne Rechnungsbezug buchen"**:
+
+| Situation | Was passiert |
+|-----------|-------------|
+| Kategorie bereits zugeordnet (Auto-Filter oder manuell) | Buchung wird **automatisch** als freier Journal-Eintrag erstellt |
+| Keine Kategorie gesetzt | **BuchungForm** öffnet sich, vorausgefüllt mit Datum, Betrag, Zahlungsart „Bank" |
+
+---
+
+## Halbautomatik & Manueller Modus
+
+RechnungsFee arbeitet standardmäßig im **Halbautomatik-Modus**:
+
+| Situation | Was passiert |
+|-----------|-------------|
+| Genau 1 Treffer, alle 3 Kriterien erfüllt (Score 3) | Direkt gebucht – kein Dialog |
+| Mehrere Treffer oder Score < 3 | Abgleich-Dialog zur manuellen Auswahl |
+| Kein Treffer, Kategorie gesetzt | Direkt als freie Buchung gebucht |
+| Kein Treffer, keine Kategorie | BuchungForm öffnet sich |
+
+### Manuellen Modus aktivieren
+
+Im **manuellen Modus** öffnet sich immer der Abgleich-Dialog – auch bei einem einzigen eindeutigen Treffer. Du bestätigst jede Zuordnung explizit.
+
+**Persistent (für alle Sessions):**
+Einstellungen → Unternehmen → Tab **Funktionen** → Checkbox **„Manueller Abgleich-Modus"** (erscheint nur wenn CSV-Import aktiviert ist)
+
+**Für diese Session:**
+Der Toggle rechts oben in der Transaktionsliste überschreibt die Einstellung temporär für den aktuellen Browser-Tab.
+
+---
+
+## Lieferantenguthaben
+
+Wenn du eine Eingangsrechnung überzahlst (z. B. 550 € für eine 500 €-Rechnung), splittet RechnungsFee die Buchung automatisch:
+
+| Betrag | Was passiert |
+|--------|-------------|
+| 500 € (Rechnungsbetrag) | Als Betriebsausgabe gebucht, Rechnung auf **bezahlt** gesetzt |
+| 50 € (Differenz) | Als **offenes Lieferantenguthaben** vorgemerkt – noch keine EÜR-Wirkung |
+
+Das Guthaben bleibt offen bis es aufgelöst wird:
+
+| Auflösung | Ablauf |
+|-----------|--------|
+| **Ausgleich** | Lieferant überweist zurück → Bank-Import erkennt den Eingang und bietet Verknüpfung mit dem offenen Posten an → bucht als Betriebseinnahme |
+| **Ausbuchen** | Kein Ausgleich erwartet (z. B. Kleinstbetrag, Jahresabschluss) → Dashboard-Button „Ausbuchen" öffnet Dialog zur Kategorie-Auswahl → bucht als Forderungsausfall (Betriebsausgabe) |
+
+> **Jahresend-Abschreibung:** Nicht einbringliche Lieferantenguthaben können als Forderungsausfall abgeschrieben werden. Wähle beim Ausbuchen eine passende Ausgabe-Kategorie (z. B. „Sonstige Betriebsausgaben").
+
+### Dashboard-Widget
+
+Das Dashboard zeigt ein **oranges Banner** für alle offenen Lieferantenguthaben. Pro Posten gibt es einen **„Ausbuchen"**-Button der direkt einen Forderungsausfall bucht.
+
+Das Banner verschwindet automatisch sobald alle offenen Posten ausgeglichen oder ausgebucht sind.
+
+---
+
+## Überzahlungen
+
+Wenn der Transaktionsbetrag den Restbetrag der Rechnung übersteigt (z. B. Kunde zahlt 1.200 € für eine 1.190 €-Rechnung), wird die volle Summe gebucht und die Rechnung als bezahlt markiert. Direkt danach erscheint ein **Überzahlungs-Dialog**:
+
+| Option | Was passiert |
+|--------|-------------|
+| **Gutschrift erstellen** | Öffnet die Rechnung – dort kannst du über den Gutschrift-Button eine Gutschrift über die Differenz ausstellen |
+| **Später erinnern** | Dialog schließt sich; die Überzahlung erscheint als offene Aufgabe im **Dashboard** |
+| **Kein Handlungsbedarf** | Für bewusste Aufstockungen oder Trinkgelder – die Überzahlung wird nicht mehr angezeigt |
+
+> **Hintergrund:** RechnungsFee arbeitet nach dem EÜR-Prinzip (Zufluss). Der volle Betrag gilt im Moment des Eingangs als Einnahme. Die korrekte buchhalterische Behandlung einer Überzahlung ist eine **Gutschrift** über den Differenzbetrag.
+
+### Dashboard-Widget
+
+Das Dashboard zeigt ein **oranges Banner** für alle offenen Überzahlungen. Es verschwindet automatisch, sobald:
+
+- Eine Gutschrift zur Rechnung erstellt wurde, oder
+- Du **„Kein Handlungsbedarf"** gewählt hast
+
+Über den **„OK"-Button** im Widget kannst du eine Überzahlung direkt als erledigt markieren, ohne zur Rechnung navigieren zu müssen.
 
 ---
 
