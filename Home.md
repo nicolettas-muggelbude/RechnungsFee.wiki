@@ -16,6 +16,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 | [Lieferscheine](Rechnungen#lieferscheine) | Lieferschein erstellen, Einzel- und Sammelrechnung |
 | [Belege scannen & OCR](Belege-scannen-und-OCR) | Scanner-Einstellungen, DPI, Graustufen, Kassenbons, Handy-Fotos |
 | [Journal & Buchungen](Journal-und-Buchungen) | Manuelle Buchungen, Tagesabschluss |
+| [Bank CSV-Import](Bank-Import) | Kontoauszüge importieren, Duplikat-Erkennung, Mischkonten |
 | [Buchungsvorlagen](Buchungsvorlagen) | Dauerauftrag/SEPA und monatliche Eingangsrechnungen automatisieren |
 | [Stammdaten](Stammdaten) | Kunden, Lieferanten, Artikel |
 | [Auswertungen & Export](Auswertungen-und-Export) | EÜR, UStVA, ZM, Anlage EKS, GoBD-Export |
@@ -35,6 +36,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 - **§19 UStG** – Kleinunternehmer-Modus wird automatisch berücksichtigt
 - **Skonto** – auf Rechnung ausweisen, zwei Giro-Codes (Skonto-Betrag + Vollbetrag)
 - **Wiederkehrende Rechnungen** – Vorlagen für Abos, Hosting, Wartung; automatischer Entwurf zum Fälligkeitsdatum
+- **Bank CSV-Import** – Kontoauszüge von Sparkasse, DKB, ING, Volksbank, Commerzbank und PayPal importieren; automatische Duplikat-Erkennung; Mischkonto-Klassifizierung
 - **Buchungsvorlagen** – Fixkosten und monatliche Eingangsrechnungen automatisieren; OCR-Import kombiniert Vorlage + PDF-Analyse
 - **Anlage EKS** – Einkommenserklärung für Bürgergeld/Jobcenter direkt als PDF
 
