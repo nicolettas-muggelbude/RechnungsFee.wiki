@@ -1,6 +1,6 @@
 # Bank CSV-Import
 
-Mit dem Bank CSV-Import importierst du Kontoauszüge direkt in RechnungsFee. RechnungsFee gleicht die Transaktionen automatisch mit offenen Rechnungen ab und setzt sie auf bezahlt – ohne manuellen Journal-Eintrag.
+Mit dem Bank CSV-Import importierst du Kontoauszüge direkt in RechnungsFee. RechnungsFee erkennt das Konto automatisch anhand der IBAN im CSV, gleicht Transaktionen mit offenen Rechnungen ab und bucht sie – ohne manuelle Journal-Einträge.
 
 > **Aktivierung:** Einstellungen → Unternehmen → Tab **Funktionen** → Checkbox **„Bank CSV-Import aktivieren"**
 
@@ -20,7 +20,7 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | Commerzbank | Standard CSV |
 | PayPal | Standard CSV |
 
-Andere Banken können über eigene **Benutzer-Templates** eingebunden werden (→ [Eigene Templates](#eigene-templates)).
+Andere Banken können über eigene **Benutzer-Templates** eingebunden werden. Fehlende Banken gerne als [Issue melden](https://github.com/nicolettas-muggelbude/RechnungsFee/issues).
 
 ---
 
@@ -28,184 +28,245 @@ Andere Banken können über eigene **Benutzer-Templates** eingebunden werden (�
 
 1. **Bank-Import** in der Seitenleiste öffnen
 2. Schaltfläche **„+ CSV importieren"** klicken – der Import-Dialog öffnet sich
-3. **Schritt 1 – Datei:** Konto auswählen und CSV-Datei hochladen (Klick oder Drag & Drop)
-4. **Schritt 2 – Template:** RechnungsFee erkennt das Format automatisch; bei Bedarf manuell aus der Liste wählen
-5. **Schritt 3 – Vorschau:** Alle erkannten Transaktionen werden angezeigt
-   - ↩ **Bereits importiert** (Duplikat) – automatisch markiert, nicht auswählbar
-   - Einzelne Zeilen per Checkbox ab- oder anwählen
-6. **Schritt 4 – Zusammenfassung:** Anzahl importieren / ignorieren / Duplikate auf einen Blick
-7. **Schritt 5 – Fertig:** Bestätigen → Transaktionen werden gespeichert
+
+### Schritt 1 – Datei & Analyse
+
+CSV-Datei hochladen (Klick oder Drag & Drop), dann **„Analysieren"** klicken.
+
+RechnungsFee liest die IBAN aus dem CSV-Header und vergleicht sie mit deinen konfigurierten Konten:
+
+| Ergebnis | Anzeige |
+|----------|---------|
+| IBAN gefunden, Konto bekannt | ✓ grünes Badge mit Kontoname und Anzahl Transaktionen |
+| IBAN gefunden, Konto **nicht** konfiguriert | ⚠ gelbe Warnung: „DE12… ist nicht konfiguriert. Möchtest du das Konto anlegen?" |
+| Keine IBAN in der CSV | Dropdown zur manuellen Kontoauswahl |
+
+Bei der gelben Warnung: **„Ja, Konto anlegen"** navigiert direkt zu *Einstellungen → Konten*. Nach dem Anlegen kannst du den Import erneut starten – die IBAN wird dann erkannt.
+
+Das Template (Bankformat) wird ebenfalls automatisch erkannt. Bei Bedarf kann es manuell aus der Liste gewählt werden.
+
+### Schritt 2 – Vorschau
+
+Alle erkannten Transaktionen werden in einer Tabelle angezeigt:
+
+- **↩** = Duplikat (bereits importiert) – ausgegraut, nicht auswählbar
+- Einzelne Zeilen per Checkbox ab- oder anwählen
+- **„Alle"** / **„Keine"** für Schnellauswahl
+
+### Schritt 3 – Ergebnis
+
+Nach dem Klick auf **„X Transaktionen importieren"** läuft automatisch der Abgleich:
+
+| Kachel | Bedeutung |
+|--------|-----------|
+| **Automatisch gebucht** | Eindeutige Rechnungstreffer wurden sofort gebucht |
+| **Zuordnung nötig** | Transaktionen die noch manuell zugeordnet werden müssen |
 
 ---
 
 ## Duplikat-Erkennung
 
-Beim Import berechnet RechnungsFee für jede Transaktion einen **Prüfwert** aus:
-
-- Datum
-- Betrag
-- Partner-IBAN
-- Verwendungszweck
-
-Bereits importierte Transaktionen werden automatisch übersprungen – auch wenn sie erneut in einem überlappenden CSV-Export enthalten sind.
+Für jede Transaktion wird ein Prüfwert aus **Datum + Betrag + Partner-IBAN + Verwendungszweck** berechnet. Bereits importierte Transaktionen werden automatisch übersprungen – auch bei überlappenden CSV-Exporten.
 
 ---
 
-## Mischkonten
+## Konto-Konfiguration für mehrere Bankkonten
 
-Wenn das gewählte Konto als **Mischkonto** (privat & geschäftlich) eingerichtet ist, erscheint in der Transaktionsliste nach dem Import eine Klassifizierungs-Spalte:
+Wenn du mehrere Bankkonten nutzt, solltest du für jedes Konto die **IBAN** hinterlegen:
 
-| Badge | Bedeutung |
-|-------|-----------|
-| 🟢 Geschäftlich | Betriebseinnahme oder -ausgabe |
-| ⚪ Privat | Private Transaktion, wird nicht gebucht |
-| 🟡 Privatentnahme | Geldentnahme aus dem Betrieb |
-| 🟣 Einlage | Geldeinlage in den Betrieb |
+> Einstellungen → Konten → Konto bearbeiten → Feld **IBAN**
 
-Die Klassifizierung lässt sich in der Transaktionsliste jederzeit nachträglich ändern.
+RechnungsFee erkennt dann beim Import automatisch welchem Konto der CSV-Auszug gehört.
 
-> Kontoart einstellen unter: Einstellungen → Konten → Konto bearbeiten → **Kontotyp**
+Für den DATEV-Export kann pro Konto eine eigene **DATEV-Kontonummer** hinterlegt werden (überschreibt das globale `datev_konto_bank`):
 
----
-
-## Eigene Templates
-
-Wenn deine Bank nicht in der Liste ist, kannst du ein eigenes Template anlegen:
-
-1. **Bank-Import → Einstellungen** (noch nicht verfügbar – folgt in einem der nächsten Updates)
-
-Alternativ: Issue mit dem Bankformat im [GitHub-Tracker](https://github.com/nicolettas-muggelbude/RechnungsFee/issues) melden – wir nehmen die Bank gerne als System-Template auf.
+> Einstellungen → Konten → Konto bearbeiten → Feld **DATEV-Kontonummer (optional)**
 
 ---
 
 ## Transaktionsliste
 
-Nach dem Import sind alle Transaktionen in der **Bank-Import-Seite** sichtbar.
+Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Kontos. Bei mehreren Konten wechselst du über die **Konto-Tabs** oben.
 
-Bei mehreren Konten wechselst du über die **Konto-Tabs** oben.
+| Spalte | Inhalt |
+|--------|--------|
+| Datum | Buchungsdatum der Transaktion |
+| Bankbetrag | Grün = Eingang, Rot = Ausgang |
+| Partner / Verwendungszweck | Angaben aus dem CSV |
+| Art | Klassifizierungs-Badge (Geschäftlich / Privat / Privatentnahme / Einlage) |
+| Buchung / Zuordnung | Status und Aktionen |
 
-Die Liste zeigt je Transaktion:
-- Datum
-- Betrag (grün = Eingang, rot = Ausgang)
-- Partner-Name
-- Verwendungszweck
-- Klassifizierungs-Badge (bei Mischkonten)
-- Buchungsstatus (offen / Gebucht / Bezahlt)
+### Status-Badges
+
+| Badge | Bedeutung |
+|-------|-----------|
+| **Bezahlt** + Rechnungsnummer | Transaktion wurde einer Rechnung zugeordnet |
+| **Gebucht** | Freie Journal-Buchung ohne Rechnungsbezug |
+| **Rückerstattung** | Automatisch als Guthaben-Rückzahlung erkannt |
+| **Zuordnung nötig** + [Abgleichen] | Noch nicht gebucht |
 
 ---
 
 ## Zahlungsabgleich mit Rechnungen
 
-Klickst du auf **„Als Buchung übernehmen"**, sucht RechnungsFee zuerst nach passenden offenen Rechnungen – bevor ein Journal-Eintrag angelegt wird.
+### Automatischer Abgleich (Halbautomatik)
 
-### Matching-Kriterien
-
-RechnungsFee prüft drei Kriterien. **Mindestens 2 von 3 müssen zutreffen**, damit eine Rechnung als Treffer gilt:
+RechnungsFee gleicht Transaktionen nach dem Import automatisch ab. Dabei prüft es drei Kriterien:
 
 | Kriterium | Was verglichen wird |
 |-----------|---------------------|
 | **Betrag** | Restbetrag der Rechnung ≈ Transaktionsbetrag (Toleranz ±0,02 €) |
 | **Rechnungsnummer** | Rechnungsnummer steht im Verwendungszweck |
-| **Name** | Kundenname bzw. Lieferantenname ähnelt dem Partnernamen der Transaktion |
+| **Name** | Kunden-/Lieferantenname ähnelt dem Partnernamen der Transaktion |
 
-Die Richtung wird automatisch bestimmt: Positive Transaktionen (Eingang) werden mit Ausgangsrechnungen verglichen, negative Transaktionen (Ausgang) mit Eingangsrechnungen.
+Die Richtung wird automatisch bestimmt: positive Transaktionen (Eingang) → Ausgangsrechnungen, negative (Ausgang) → Eingangsrechnungen.
 
-### Abgleich-Dialog
+| Situation | Was passiert |
+|-----------|-------------|
+| Genau 1 Treffer, alle 3 Kriterien erfüllt | Direkt gebucht – kein Dialog |
+| Mehrere Treffer oder Score < 3 | **Abgleich-Dialog** zur manuellen Auswahl |
+| Kein Treffer, Kategorie gesetzt | Direkt als freie Journal-Buchung gebucht |
+| Kein Treffer, keine Kategorie | **BuchungForm** öffnet sich (vorausgefüllt) |
 
-Werden Treffer gefunden, öffnet sich der **Abgleich-Dialog**:
+### Manueller Abgleich
 
-- Jede passende Rechnung erscheint als Karte mit Rechnungsnummer, Partner, Datum und offenem Betrag
-- Farbige Chips zeigen welche Kriterien übereinstimmen (Betrag / Rechnungsnr. / Name)
-- Treffer mit ≥ 2 Kriterien stehen oben, schwache Treffer (1 Kriterium) darunter
+Klicke in der Transaktionsliste auf **„Abgleichen"** um eine Transaktion manuell zuzuordnen.
 
-Ein Klick auf **„Als bezahlt markieren"** bucht die Transaktion mit `zahlungsart = Bank` gegen die gewählte Rechnung. Die USt wird korrekt aus den Rechnungspositionen berechnet. Die Rechnung wechselt automatisch auf `bezahlt` (oder `teilweise` bei Anzahlung).
+Im **Abgleich-Dialog** erscheinen alle passenden Rechnungen als Karten mit:
+- Rechnungsnummer, Partner, Datum, offenem Restbetrag
+- Chips für zutreffende Kriterien (Betrag / Rechnungsnr. / Name)
+- Treffer mit ≥ 2 Kriterien oben, schwache Treffer (1 Kriterium) darunter
 
-In der Transaktionsliste erscheint danach ein **„Bezahlt"-Badge**.
-
-### Teilzahlungen
-
-Teilzahlungen werden vollständig unterstützt. Buchst du eine Transaktion über einen Teilbetrag gegen eine Rechnung, setzt RechnungsFee den Zahlungsstatus auf **„Teilweise bezahlt"**. Beim nächsten Bankeingang – jetzt über den verbleibenden Restbetrag – greift das Betrag-Kriterium wieder und die Rechnung wird vollständig bezahlt.
+Klick auf **„Als bezahlt markieren"** bucht die Transaktion gegen die gewählte Rechnung. Die Rechnung wechselt automatisch auf `bezahlt` (oder `teilweise` bei Anzahlung).
 
 ### Ohne Rechnungsbezug buchen
 
-Falls keine passende Rechnung gefunden wird oder du keine Zuordnung willst, klicke im Abgleich-Dialog auf **„Ohne Rechnungsbezug buchen"**:
-
-| Situation | Was passiert |
-|-----------|-------------|
-| Kategorie bereits zugeordnet (Auto-Filter oder manuell) | Buchung wird **automatisch** als freier Journal-Eintrag erstellt |
-| Keine Kategorie gesetzt | **BuchungForm** öffnet sich, vorausgefüllt mit Datum, Betrag, Zahlungsart „Bank" |
+Im Abgleich-Dialog gibt es unten **„Ohne Rechnungsbezug buchen"** – für Transaktionen die keiner Rechnung entsprechen (Gehalt, Miete, Versicherungen …).
 
 ---
 
-## Halbautomatik & Manueller Modus
+## Manuellen Modus aktivieren
 
-RechnungsFee arbeitet standardmäßig im **Halbautomatik-Modus**:
-
-| Situation | Was passiert |
-|-----------|-------------|
-| Genau 1 Treffer, alle 3 Kriterien erfüllt (Score 3) | Direkt gebucht – kein Dialog |
-| Mehrere Treffer oder Score < 3 | Abgleich-Dialog zur manuellen Auswahl |
-| Kein Treffer, Kategorie gesetzt | Direkt als freie Buchung gebucht |
-| Kein Treffer, keine Kategorie | BuchungForm öffnet sich |
-
-### Manuellen Modus aktivieren
-
-Im **manuellen Modus** öffnet sich immer der Abgleich-Dialog – auch bei einem einzigen eindeutigen Treffer. Du bestätigst jede Zuordnung explizit.
+Im **manuellen Modus** öffnet sich immer der Abgleich-Dialog – auch bei einem einzigen eindeutigen Treffer.
 
 **Persistent (für alle Sessions):**
-Einstellungen → Unternehmen → Tab **Funktionen** → Checkbox **„Manueller Abgleich-Modus"** (erscheint nur wenn CSV-Import aktiviert ist)
+Einstellungen → Unternehmen → Tab **Funktionen** → Checkbox **„Manueller Abgleich-Modus"**
 
-**Für diese Session:**
-Der Toggle rechts oben in der Transaktionsliste überschreibt die Einstellung temporär für den aktuellen Browser-Tab.
-
----
-
-## Lieferantenguthaben
-
-Wenn du eine Eingangsrechnung überzahlst (z. B. 550 € für eine 500 €-Rechnung), splittet RechnungsFee die Buchung automatisch:
-
-| Betrag | Was passiert |
-|--------|-------------|
-| 500 € (Rechnungsbetrag) | Als Betriebsausgabe gebucht, Rechnung auf **bezahlt** gesetzt |
-| 50 € (Differenz) | Als **offenes Lieferantenguthaben** vorgemerkt – noch keine EÜR-Wirkung |
-
-Das Guthaben bleibt offen bis es aufgelöst wird:
-
-| Auflösung | Ablauf |
-|-----------|--------|
-| **Ausgleich** | Lieferant überweist zurück → Bank-Import erkennt den Eingang und bietet Verknüpfung mit dem offenen Posten an → bucht als Betriebseinnahme |
-| **Ausbuchen** | Kein Ausgleich erwartet (z. B. Kleinstbetrag, Jahresabschluss) → Dashboard-Button „Ausbuchen" öffnet Dialog zur Kategorie-Auswahl → bucht als Forderungsausfall (Betriebsausgabe) |
-
-> **Jahresend-Abschreibung:** Nicht einbringliche Lieferantenguthaben können als Forderungsausfall abgeschrieben werden. Wähle beim Ausbuchen eine passende Ausgabe-Kategorie (z. B. „Sonstige Betriebsausgaben").
-
-### Dashboard-Widget
-
-Das Dashboard zeigt ein **oranges Banner** für alle offenen Lieferantenguthaben. Pro Posten gibt es einen **„Ausbuchen"**-Button der direkt einen Forderungsausfall bucht.
-
-Das Banner verschwindet automatisch sobald alle offenen Posten ausgeglichen oder ausgebucht sind.
+**Nur für diese Session:**
+Toggle **„Immer manuell bestätigen"** rechts oben in der Transaktionsliste.
 
 ---
 
-## Überzahlungen
+## Mischkonten
 
-Wenn der Transaktionsbetrag den Restbetrag der Rechnung übersteigt (z. B. Kunde zahlt 1.200 € für eine 1.190 €-Rechnung), wird die volle Summe gebucht und die Rechnung als bezahlt markiert. Direkt danach erscheint ein **Überzahlungs-Dialog**:
+Wenn das Konto als **Mischkonto** (privat & geschäftlich) eingerichtet ist, erscheint eine Klassifizierungs-Spalte:
 
-| Option | Was passiert |
-|--------|-------------|
-| **Gutschrift erstellen** | Öffnet die Rechnung – dort kannst du über den Gutschrift-Button eine Gutschrift über die Differenz ausstellen |
-| **Später erinnern** | Dialog schließt sich; die Überzahlung erscheint als offene Aufgabe im **Dashboard** |
-| **Kein Handlungsbedarf** | Für bewusste Aufstockungen oder Trinkgelder – die Überzahlung wird nicht mehr angezeigt |
+| Badge | Bedeutung |
+|-------|-----------|
+| Geschäftlich | Betriebseinnahme oder -ausgabe |
+| Privat | Private Transaktion, wird nicht gebucht |
+| Privatentnahme | Geldentnahme aus dem Betrieb |
+| Einlage | Geldeinlage in den Betrieb |
 
-> **Hintergrund:** RechnungsFee arbeitet nach dem EÜR-Prinzip (Zufluss). Der volle Betrag gilt im Moment des Eingangs als Einnahme. Die korrekte buchhalterische Behandlung einer Überzahlung ist eine **Gutschrift** über den Differenzbetrag.
+Die Klassifizierung lässt sich jederzeit in der Liste nachträglich ändern.
+
+> Kontotyp einstellen: Einstellungen → Konten → Konto bearbeiten → **Kontotyp**
+
+---
+
+## Überzahlungen & Guthaben
+
+### Was ist eine Überzahlung?
+
+Eine Überzahlung entsteht wenn der tatsächlich überwiesene Betrag den Rechnungsbetrag übersteigt:
+
+- **Ausgangsrechnung:** Kunde zahlt mehr als gefordert → **Kundenguthaben**
+- **Eingangsrechnung:** Du zahlst mehr als gefordert → **Lieferantenguthaben**
+
+RechnungsFee bucht in beiden Fällen nur den exakten Rechnungsbetrag (mit korrekter USt) und legt den Überschuss als offenen Guthaben-Posten vor.
 
 ### Dashboard-Widget
 
-Das Dashboard zeigt ein **oranges Banner** für alle offenen Überzahlungen. Es verschwindet automatisch, sobald:
+Das Dashboard zeigt ein oranges Banner für alle offenen Guthaben (Kunden- und Lieferantenguthaben gemeinsam). Jeder Posten zeigt Betrag, Typ (Kunde / Lieferant) und Ursprungsnotiz.
 
-- Eine Gutschrift zur Rechnung erstellt wurde, oder
-- Du **„Kein Handlungsbedarf"** gewählt hast
+- **Kundenguthaben:** Kein manuelles Ausbuchen möglich – wird durch Verrechnung oder Rücküberweisung geschlossen
+- **Lieferantenguthaben:** Button **„Ausbuchen"** verfügbar für Forderungsausfall (z. B. wenn Lieferant nicht zurückzahlt)
 
-Über den **„OK"-Button** im Widget kannst du eine Überzahlung direkt als erledigt markieren, ohne zur Rechnung navigieren zu müssen.
+### Guthaben auflösen
+
+Es gibt drei Wege ein Guthaben zu schließen:
+
+---
+
+#### Weg 1 – Verrechnung mit nächster Rechnung (empfohlen)
+
+Öffne eine offene Rechnung des betreffenden Kunden oder Lieferanten. Im Zahlungsbereich des Detail-Panels erscheint automatisch ein blaues Badge:
+
+> **Kundenguthaben verfügbar: 31,00 €** &nbsp; [Verrechnen]
+
+bzw.
+
+> **Lieferantenguthaben verfügbar: 31,00 €** &nbsp; [Verrechnen]
+
+Ein Klick auf **„Verrechnen"** bucht den Guthabenbetrag (oder den Restbetrag der Rechnung, falls geringer) als Teilzahlung mit `zahlungsart = Verrechnung`. Die USt wird anteilig korrekt berechnet. Die Forderung wird geschlossen.
+
+Der Restbetrag der Rechnung (falls vorhanden) kann dann normal per Bank bezahlt werden.
+
+---
+
+#### Weg 2 – Rücküberweisung (Bank-Import)
+
+Überweist der Lieferant das Guthaben zurück oder erstattest du dem Kunden den Überschuss, erkennt RechnungsFee die Transaktion beim nächsten Bank-Import automatisch.
+
+**Matching-Kriterien für automatische Erkennung:**
+
+| Kriterium | Beschreibung |
+|-----------|-------------|
+| **Betrag** | Transaktionsbetrag ≈ Guthabenbetrag (±0,02 €) |
+| **Name** | Partner-Name im CSV ähnelt dem Kunden-/Lieferantennamen |
+| **Keyword** | `ERSTATTUNG`, `RUECKERSTATTUNG` oder `REFUND` im Verwendungszweck (Fallback wenn Name nicht matcht) |
+
+Bei einem Match: Guthaben wird automatisch geschlossen, Transaktion erhält das Badge **„Rückerstattung"** – kein separater Journal-Eintrag nötig, da der Überschuss nie als Einnahme/Ausgabe verbucht war.
+
+---
+
+##### Kundenguthaben zurückzahlen (du überweist an den Kunden)
+
+Du erstattest dem Kunden den Überschuss per Banküberweisung. Beim Anlegen der Überweisung in deinem Online-Banking:
+
+| Feld | Empfohlener Inhalt |
+|------|--------------------|
+| **Empfänger** | IBAN und Name des Kunden (wie im Kundenstamm) |
+| **Verwendungszweck** | `ERSTATTUNG RE-XXXXXXXX` (Rechnungsnummer eintragen) |
+
+Wenn der Kundenname exakt übereinstimmt reicht der Name allein – der Keyword-Eintrag `ERSTATTUNG` sorgt aber dafür, dass der Match auch bei leichten Abweichungen im Namen klappt (z. B. „Max Mustermann GmbH" vs. „Mustermann GmbH").
+
+Beim nächsten CSV-Import erscheint die ausgehende Überweisung mit dem Badge **„Rückerstattung"** – das Kundenguthaben wird automatisch geschlossen.
+
+---
+
+##### Lieferantenguthaben erhalten (Lieferant überweist zurück)
+
+Der Lieferant erstattet dir den überzahlten Betrag. Du kannst den Lieferanten bitten, im Verwendungszweck `ERSTATTUNG` oder deine Rechnungsnummer anzugeben. Selbst wenn der Lieferant nichts Eindeutiges einträgt, greift der Name-Abgleich: der Lieferantenname aus deinem Stamm wird gegen den Auftraggeber der eingehenden Überweisung geprüft.
+
+> **Barzahlung ist nicht möglich** – Guthaben können nicht bar ausgezahlt werden, da dies keine korrekte buchhalterische Behandlung wäre.
+
+---
+
+#### Weg 3 – Forderungsausfall ausbuchen (nur Lieferantenguthaben)
+
+Falls ein Lieferant das Guthaben weder zurückzahlt noch verrechnet (z. B. Kleinstbetrag, Lieferant nicht mehr erreichbar), kann es über das Dashboard-Widget ausgebucht werden:
+
+1. Dashboard → oranges Guthaben-Banner → **„Ausbuchen"**
+2. Ausgabe-Kategorie wählen (z. B. „Sonstige Betriebsausgaben")
+3. Optional: Notiz eingeben
+4. **„Buchen & schließen"** – legt einen Journal-Eintrag als Forderungsausfall an
+
+---
+
+## Teilzahlungen
+
+Teilzahlungen werden vollständig unterstützt. Buchst du eine Transaktion über einen Teilbetrag gegen eine Rechnung, setzt RechnungsFee den Zahlungsstatus auf **„Teilweise bezahlt"**. Der nächste Bankeingang über den verbleibenden Restbetrag greift erneut ins Matching – die Rechnung wird dann vollständig bezahlt.
 
 ---
 
