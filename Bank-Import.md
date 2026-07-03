@@ -17,10 +17,14 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | DKB | Standard CSV |
 | ING | Standard CSV |
 | Volksbank / Raiffeisenbank | Standard CSV |
+| VR-Bank / Sparda-Bank / GLS Gemeinschaftsbank | Standard CSV (Genossenschaftsformat) |
 | Commerzbank | Standard CSV |
+| Postbank | Standard CSV |
 | PayPal | Standard CSV |
 
-Andere Banken können über eigene **Benutzer-Templates** eingebunden werden. Fehlende Banken gerne als [Issue melden](https://github.com/nicolettas-muggelbude/RechnungsFee/issues).
+Alle aufgeführten Banken werden automatisch erkannt – das passende Template wird beim Import selbstständig ausgewählt.
+
+Weitere Banken können über eigene **Benutzer-Templates** eingebunden werden. Fehlende Banken gerne als [Issue melden](https://github.com/nicolettas-muggelbude/RechnungsFee/issues).
 
 ---
 
