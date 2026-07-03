@@ -107,6 +107,20 @@ Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Konto
 
 ---
 
+## Transaktionen filtern
+
+Über der Tabelle stehen drei Filter:
+
+| Filter | Beschreibung |
+|--------|-------------|
+| **Suche** | Freitext – durchsucht Partner und Verwendungszweck |
+| **Datum von / bis** | Einschränkung auf einen Zeitraum |
+| **Status** | Alle · Offen · Gebucht · Privat |
+
+Der Zähler zeigt „X von Y Transaktionen".
+
+---
+
 ## Zahlungsabgleich mit Rechnungen
 
 ### Automatischer Abgleich (Halbautomatik)
@@ -116,7 +130,7 @@ RechnungsFee gleicht Transaktionen nach dem Import automatisch ab. Dabei prüft 
 | Kriterium | Was verglichen wird |
 |-----------|---------------------|
 | **Betrag** | Restbetrag der Rechnung ≈ Transaktionsbetrag (Toleranz ±0,02 €) |
-| **Rechnungsnummer** | Rechnungsnummer steht im Verwendungszweck |
+| **Rechnungsnummer** | Rechnungsnummer steht im Verwendungszweck – vollständig (`RE-24-0001`) oder nur der Zahlenteil (`240001`). Trennzeichen und Leerzeichen werden ignoriert. |
 | **Name** | Kunden-/Lieferantenname ähnelt dem Partnernamen der Transaktion |
 
 Die Richtung wird automatisch bestimmt: positive Transaktionen (Eingang) → Ausgangsrechnungen, negative (Ausgang) → Eingangsrechnungen.
@@ -142,18 +156,6 @@ Klick auf **„Als bezahlt markieren"** bucht die Transaktion gegen die gewählt
 ### Ohne Rechnungsbezug buchen
 
 Im Abgleich-Dialog gibt es unten **„Ohne Rechnungsbezug buchen"** – für Transaktionen die keiner Rechnung entsprechen (Gehalt, Miete, Versicherungen …).
-
----
-
-## Manuellen Modus aktivieren
-
-Im **manuellen Modus** öffnet sich immer der Abgleich-Dialog – auch bei einem einzigen eindeutigen Treffer.
-
-**Persistent (für alle Sessions):**
-Einstellungen → Unternehmen → Tab **Funktionen** → Checkbox **„Manueller Abgleich-Modus"**
-
-**Nur für diese Session:**
-Toggle **„Immer manuell bestätigen"** rechts oben in der Transaktionsliste.
 
 ---
 
