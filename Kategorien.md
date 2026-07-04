@@ -62,7 +62,7 @@ Für Ausgaben oder Einnahmen ohne passende Standardkategorie kann eine eigene an
 | SKR04-Konto | – | DATEV-Kontonummer SKR04 |
 | EÜR-Zeile | – | Zeile der Anlage EÜR 2025 (leer = nicht ausgewertet) |
 | EKS-Feld | – | Nur sichtbar wenn EKS-Modus aktiv (z. B. `B13`) |
-| Vorsteuer % | – | Abzugsfähiger Anteil der Vorsteuer (Standard: 100 %) – relevant z. B. für Bewirtungskosten (70 %) |
+| Vorsteuer % | – | Abzugsfähiger Anteil der Vorsteuer (Standard: 100 %) |
 | Verwendungsbeispiele | – | Freitext-Hinweis im Buchungsformular |
 
 ---
@@ -78,19 +78,6 @@ Standard-Kategorien (von RechnungsFee mitgeliefert) können nicht gelöscht, nur
 ## Kategorien als PDF exportieren
 
 **„Als PDF herunterladen"** erstellt eine druckbare Übersicht aller aktiven Kategorien mit Kontonummern und EÜR-Zeilen – nützlich als Referenz für Steuerberatung oder DATEV-Abstimmung.
-
----
-
-## Vorsteuer-Prozentsatz
-
-Bei bestimmten Kategorien ist nicht die volle Vorsteuer abzugsfähig:
-
-| Kategorie | Vorsteuer % | Grund |
-|-----------|-------------|-------|
-| Bewirtungskosten | 70 % | § 4 Abs. 5 Nr. 2 EStG |
-| Alle anderen | 100 % | Standard |
-
-Der Wert beeinflusst den `vorsteuer_betrag`-Eintrag im Journal und damit die UStVA.
 
 ---
 
