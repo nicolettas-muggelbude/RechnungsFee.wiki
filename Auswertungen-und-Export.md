@@ -125,7 +125,7 @@ Alle Erlöse aus Buchungen mit USt-Satz 7 % oder 19 % fließen hier ein. Für Kl
 Wird automatisch aus dem `ust_betrag` aller Einnahmen-Buchungen summiert. Für Kleinunternehmer §19 immer 0.
 
 **Zeile 57 – Abziehbare Vorsteuer**  
-Wird automatisch aus dem `vorsteuer_betrag` aller Ausgaben-Buchungen summiert. Bewirtungskosten sind bereits mit 70 % berücksichtigt.
+Wird automatisch aus dem `vorsteuer_betrag` aller Ausgaben-Buchungen summiert. Die Vorsteuer auf Bewirtungskosten ist umsatzsteuerlich zu 100 % abzugsfähig (§ 15 UStG) – der 70 %-Abzug nach § 4 Abs. 5 Nr. 2 EStG betrifft nur den ertragsteuerlichen Betriebsausgabenabzug, nicht die Vorsteuer.
 
 **km-Pauschale (Zeile 70)**  
 Fahrtkosten Privat-PKW (0,30 €/km) sind direkt in den betreffenden Journal-Buchungen enthalten und fließen automatisch in Zeile 70 ein.
