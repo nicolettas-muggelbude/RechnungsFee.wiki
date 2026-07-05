@@ -127,15 +127,25 @@ Ein Backup auf demselben Laufwerk wie die Originaldaten schützt nicht vor Festp
 
 Das Formular zeigt einen Hinweis sobald du einen solchen Pfad einträgst.
 
-### Retry-Dialog bei Fehler
+### Dialog beim App-Beenden
 
-Wenn beim App-Ende ein externes Ziel nicht erreichbar ist (NAS ausgeschaltet, USB nicht eingesteckt):
+Wenn du RechnungsFee schließt und externes Backup konfiguriert ist, läuft folgender Ablauf:
 
-1. RechnungsFee zeigt einen Dialog mit dem Fehler
-2. Laufwerk einstecken oder NAS einschalten
-3. **„Erneut versuchen"** klicken – der lokale Snapshot wurde bereits erstellt
+**Phase 1 – Backup läuft**
+Der lokale Snapshot und das externe Backup werden erstellt. Solange dieser Vorgang läuft, sind keine Buttons aktiv.
 
-Über **„Trotzdem beenden"** kann die App auch ohne erfolgreiches externes Backup geschlossen werden – der lokale Snapshot bleibt erhalten.
+**Phase 2 – Backup erfolgreich**
+Beide Backups wurden angelegt. Du siehst zwei Buttons:
+- **Abbrechen** – schließt den Dialog, die App bleibt offen
+- **App beenden** – beendet RechnungsFee
+
+**Phase 3 – Externes Backup fehlgeschlagen** (NAS ausgeschaltet, USB nicht eingesteckt)
+Der lokale Snapshot wurde bereits erstellt. Du siehst drei Buttons:
+- **Abbrechen** – schließt den Dialog, die App bleibt offen
+- **Trotzdem beenden** – beendet die App ohne externes Backup (lokaler Snapshot bleibt erhalten)
+- **Erneut versuchen** – Laufwerk einstecken oder NAS einschalten, dann klicken
+
+> Du kannst das Schließen bis zum letzten Moment über **Abbrechen** zurückziehen – solange du nicht auf **App beenden** oder **Trotzdem beenden** geklickt hast.
 
 ---
 
