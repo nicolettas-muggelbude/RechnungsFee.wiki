@@ -319,12 +319,15 @@ Steuert Präfixe und Zähler für automatisch vergebene Nummern:
 
 | Typ | Standard-Format | Beispiel |
 |-----|----------------|---------|
-| Ausgangsrechnung | `RE-YY####` | RE-260001 |
-| Eingangsrechnung | `ER-YY####` | ER-260001 |
+| Ausgangsrechnung | `YY####` | 260001 |
+| Eingangsrechnung | `YY####` | 260001 |
 | Gutschrift | `GS-YY####` | GS-260001 |
-| Angebot | `ANG-YY####` | ANG-260001 |
+| Angebot | `ANG-JJNNNN` | ANG-260001 |
 | Lieferschein | `LS-YY####` | LS-260001 |
 | Proforma | `PRF-JJNNNN` | PRF-260001 |
 | Auftrag | `AU-JJNNNN` | AU-260001 |
 | Stornorechnung | `STORNO-JJNNNN` | STORNO-260001 |
-| Journal | `KB-YYYYMMDD-NNN` | KB-20260527-001 |
+| Journal | `YY####` | 260001 |
+| Kundennummern | `KD-####` | KD-0001 |
+| Lieferantennummern | `LI-####` | LI-0001 |
+| Artikelnummern | `ART-####` | ART-0001 |
