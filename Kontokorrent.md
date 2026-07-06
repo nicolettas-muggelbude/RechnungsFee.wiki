@@ -18,7 +18,19 @@ Jedem Kunden wird beim Anlegen automatisch eine **Debitorennummer** zugeteilt
 | Lieferant | 70001, 70002 … | Kreditor 70001 |
 
 Die Nummern sind im Tab **„Kontokorrent"** des jeweiligen Stammsatzes sichtbar.
+
+### Nummer bearbeiten
+
 Zum Bearbeiten auf das 🔒-Symbol klicken – das Feld wird entsperrt.
+Ist noch keine Nummer vergeben, zeigt RechnungsFee einen Hinweis
+**„Nächste freie: XXXXX"** direkt neben dem Schloss. Im Edit-Modus
+erscheint zusätzlich ein Link **„XXXXX übernehmen"**, der die nächste
+freie Nummer mit einem Klick ins Feld überträgt.
+
+Nach dem Speichern wird die Nummer sofort in den DATEV-Export übernommen.
+
+Wird eine bereits vergebene Nummer eingetragen, erscheint eine
+Fehlermeldung – z. B. **„Debitorennummer '10001' ist bereits vergeben."**
 
 > **DATEV:** Die Nummer erscheint automatisch in Spalte 48
 > (Kreditoren-/Debitorennummer) des DATEV-Buchungsstapels – kein manuelles
