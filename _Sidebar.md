@@ -7,6 +7,9 @@
 **Einstieg**
 - [Erste Schritte](Erste-Schritte)
 - [Unternehmen einrichten](Unternehmen-einrichten)
+- [Dashboard](Dashboard)
+  - [Konfigurieren](Dashboard#dashboard-konfigurieren)
+  - [Schnellzugriff-Links](Dashboard#schnellzugriff-links)
 
 **Fakturierung**
 - [Angebote](Angebote)
