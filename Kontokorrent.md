@@ -62,14 +62,14 @@ Zeitraum herunter. Das Dokument enthält:
 - Abschlusszeile „Offener Saldo"
 
 Das PDF eignet sich als Beilage zu einer Mahnung oder zur Abstimmung
-mit dem Kunden.
+mit dem Kunden bzw. Lieferanten.
 
 ---
 
 ## Kontokorrent-Auszug per Mail senden
 
-**✉ Mail** öffnet den Mail-Dialog. Die E-Mail-Adresse des Kunden ist
-vorausgefüllt.
+**✉ Mail** öffnet den Mail-Dialog. Die E-Mail-Adresse des Kunden bzw.
+Lieferanten ist vorausgefüllt.
 
 | Feld | Hinweis |
 |------|---------|
