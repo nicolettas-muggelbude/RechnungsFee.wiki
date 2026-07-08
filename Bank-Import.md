@@ -125,6 +125,43 @@ Der Zähler zeigt „X von Y Transaktionen".
 
 ---
 
+## Transaktionsliste bereinigen
+
+Mit der Zeit sammeln sich gebuchte Transaktionen in der Liste an. Das Zahnrad-Icon ⚙ rechts neben dem Status-Filter öffnet die **Bereinigungseinstellungen**.
+
+### Manuell bereinigen (Standard)
+
+Ohne konfigurierte Regeln erscheint der Button:
+
+> **Jetzt bereinigen (X Einträge)**
+
+Ein Klick löscht alle gebuchten Transaktionen des aktiven Kontos aus der Import-Liste. Die zugehörigen Journal-Einträge und Rechnungen bleiben unverändert – es werden nur die Import-Einträge entfernt.
+
+### Automatische Bereinigung
+
+Im Bereinigungsbereich lassen sich zwei Regeln konfigurieren – einzeln oder kombiniert:
+
+| Einstellung | Wirkung |
+|-------------|---------|
+| **Automatisch löschen nach X Tagen** | Gebuchte Transaktionen die älter als X Tage sind, werden beim nächsten Seitenaufruf automatisch gelöscht |
+| **Maximal N gebuchte behalten** | Überschreitet die Anzahl gebuchter Transaktionen den Wert N, werden die ältesten gelöscht bis N übrig bleibt |
+
+Sind beide Regeln aktiv, löst jede für sich aus – es wird jeweils die größere Menge entfernt.
+
+**Vorschau:** Unter den Eingabefeldern steht „X Einträge würden gelöscht" – so siehst du die Auswirkung der Regeln bevor du speicherst oder bereinigst.
+
+> Die Einstellungen werden im Browser gespeichert (localStorage) und gelten pro Gerät.
+
+### Import abbrechen (Ungebuchte löschen)
+
+Hast du versehentlich die falsche Datei importiert und noch keine Transaktionen gebucht, löscht der Button:
+
+> **Ungebuchte löschen (Y)**
+
+alle Transaktionen des aktiven Kontos ohne Buchung – also den kompletten noch nicht verarbeiteten Import. Dieser Button erscheint nur wenn ungebuchte Transaktionen vorhanden sind.
+
+---
+
 ## Zahlungsabgleich mit Rechnungen
 
 ### Automatischer Abgleich (Halbautomatik)
