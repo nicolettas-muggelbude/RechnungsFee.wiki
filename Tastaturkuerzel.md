@@ -4,6 +4,7 @@ Alle Tastaturkürzel die innerhalb der App verfügbar sind – funktionieren auf
 
 | Kürzel | Aktion |
 |--------|--------|
+| **F1** | Online-Handbuch öffnen (Erste Schritte) |
 | **Strg + F** | Suchfeld auf der aktuellen Seite fokussieren (Rechnungen, Angebote, Aufträge, Proforma, Artikel, Kunden, Lieferanten, Kategorien, Buchungsvorlagen, Wiederkehrende Vorlagen) |
 | **Strg + Shift + E** | Direkt zu Eingangsrechnungen springen |
 | **Strg + Mausrad** | App-Zoom vergrößern / verkleinern |
