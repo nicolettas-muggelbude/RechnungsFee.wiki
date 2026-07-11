@@ -24,6 +24,8 @@ Folgende Widgets sind **immer sichtbar** (Schloss-Symbol 🔒) und können nicht
 
 > **Zufluss-Monitor:** Dieses Widget erscheint nur, wenn unter Stammdaten → Unternehmen die Option „Transferleistungen" aktiviert ist.
 
+> **Cockpit-Widget:** Zeigt Einnahmen, Ausgaben und Gewinn des aktuellen Monats mit Trendpfeil gegenüber dem Vorjahresmonat. → [Cockpit](Cockpit#dashboard-widget-cockpit)
+
 ## Schnellzugriff-Links
 
 Im Konfigurationsdialog können eigene Buttons angelegt werden – für Online-Banking, ELSTER, Behördenportale oder lokale Programme.

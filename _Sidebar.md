@@ -77,6 +77,10 @@
   - [Neue Kategorie](Kategorien#neue-kategorie-anlegen)
 
 **Auswertung**
+- [Unternehmer-Cockpit](Cockpit)
+  - [KPI-Kacheln](Cockpit#kpi-kacheln)
+  - [Grafiken](Cockpit#grafiken)
+  - [Dashboard-Widget](Cockpit#dashboard-widget-cockpit)
 - [Steuer-Fristenliste](Steuer-Fristenliste)
   - [Einrichtung](Steuer-Fristenliste#einrichtung)
   - [UStVA-Fristen](Steuer-Fristenliste#ustva--umsatzsteuer-voranmeldung)
