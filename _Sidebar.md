@@ -1,3 +1,7 @@
+- <a href="https://community.rechnungsfee.app" target="_blank" rel="noopener">💬 Community</a>
+
+---
+
 **RechnungsFee Handbuch**
 
 - [🏠 Startseite](Home)
