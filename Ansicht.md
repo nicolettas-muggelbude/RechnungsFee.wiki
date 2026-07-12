@@ -32,6 +32,14 @@ Betrifft alle Seiten mit einem Zwei-Spalten-Layout – also Listenbereich links 
 
 ---
 
-## Weitere Optionen (geplant)
+## Farbschema
 
-- **Hell / Dunkel**: Umschalten zwischen hellem und dunklem Design (wird ebenfalls hier erscheinen)
+Legt fest ob die App hell oder dunkel dargestellt wird, unabhängig von der Systemeinstellung.
+
+| Option | Verhalten |
+|--------|-----------|
+| **Systemeinstellung** (Standard) | Folgt automatisch der Hell/Dunkel-Einstellung des Betriebssystems. Wechselt die Systemeinstellung, wechselt auch die App. |
+| **Hell** | Immer helles Design, unabhängig davon ob das Betriebssystem gerade dunkel ist. |
+| **Dunkel** | Immer dunkles Design, unabhängig davon ob das Betriebssystem gerade hell ist. |
+
+> Die Einstellung wird sofort übernommen – kein Neustart nötig.
