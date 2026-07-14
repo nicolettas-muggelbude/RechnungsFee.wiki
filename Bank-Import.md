@@ -19,6 +19,7 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | Volksbank / Raiffeisenbank | Standard CSV |
 | VR-Bank / Sparda-Bank / GLS Gemeinschaftsbank | Standard CSV (Genossenschaftsformat) |
 | Commerzbank | Standard CSV |
+| Deutsche Bank | Standard CSV |
 | Postbank | Standard CSV |
 | PayPal | Standard CSV |
 
