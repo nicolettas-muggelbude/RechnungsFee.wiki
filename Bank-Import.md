@@ -122,10 +122,10 @@ Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Konto
 | Filter | Beschreibung |
 |--------|-------------|
 | **Suche** | Freitext – durchsucht Partner und Verwendungszweck |
-| **Datum von / bis** | Einschränkung auf einen Zeitraum |
+| **Datum von / bis** | Einschränkung auf einen Zeitraum – fragt direkt beim Server ab, findet also auch ältere Transaktionen jenseits der aktuell geladenen Liste |
 | **Status** | Alle · Offen · Gebucht · Privat |
 
-Der Zähler zeigt „X von Y Transaktionen".
+Der Zähler zeigt „X von Y Transaktionen" (Y = tatsächliche Gesamtzahl). Sind mehr Transaktionen vorhanden als geladen, erscheint daneben **„Weitere laden"**.
 
 ---
 
