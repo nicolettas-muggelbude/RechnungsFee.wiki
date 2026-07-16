@@ -99,6 +99,8 @@ Alle Zeilen der CSV werden mit einem Status-Badge angezeigt:
 | 🟡 Duplikat | Datensatz existiert bereits – Strategie wählen |
 | 🔴 Fehler | Pflichtfeld fehlt oder ungültiger Wert |
 
+> Bei sehr großen Dateien (mehrere Tausend Zeilen) zeigt die Vorschau nur die ersten 500 Zeilen an – importiert werden trotzdem alle, mit ihrer jeweiligen Standard-Aktion. Das schützt vor spürbaren Verzögerungen auf schwächerer Hardware.
+
 Bei Duplikaten kann pro Zeile gewählt werden:
 - **Ignorieren** – bestehender Datensatz bleibt unverändert
 - **Überschreiben** – bestehende Felder werden mit den CSV-Werten aktualisiert

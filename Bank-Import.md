@@ -59,6 +59,8 @@ Alle erkannten Transaktionen werden in einer Tabelle angezeigt:
 - Einzelne Zeilen per Checkbox ab- oder anwählen
 - **„Alle"** / **„Keine"** für Schnellauswahl
 
+> Bei sehr großen Dateien (mehrere Tausend Zeilen) zeigt die Vorschau nur die ersten 500 Zeilen an – importiert werden trotzdem alle. Das schützt vor spürbaren Verzögerungen auf schwächerer Hardware.
+
 ### Schritt 3 – Ergebnis
 
 Nach dem Klick auf **„X Transaktionen importieren"** läuft automatisch der Abgleich:
