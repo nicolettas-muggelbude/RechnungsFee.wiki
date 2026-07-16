@@ -85,6 +85,7 @@ Gleiche Felder wie Kunden, statt `kundennummer` → `lieferantennummer`.
 | artikelnummer | nein (wird automatisch vergeben) |
 | hersteller, artikelcode | nein |
 | beschreibung | nein |
+| gruppe | nein – Warengruppe/Servicegruppe; wird automatisch angelegt, wenn sie noch nicht existiert |
 
 ---
 
