@@ -22,6 +22,7 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | Deutsche Bank | Standard CSV |
 | Postbank | Standard CSV |
 | PayPal | Standard CSV |
+| Vivid | Standard CSV |
 
 Alle aufgeführten Banken werden automatisch erkannt – das passende Template wird beim Import selbstständig ausgewählt.
 

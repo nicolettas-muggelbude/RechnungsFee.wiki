@@ -36,7 +36,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 - **§19 UStG** – Kleinunternehmer-Modus wird automatisch berücksichtigt
 - **Skonto** – auf Rechnung ausweisen, zwei Giro-Codes (Skonto-Betrag + Vollbetrag)
 - **Wiederkehrende Rechnungen** – Vorlagen für Abos, Hosting, Wartung; automatischer Entwurf zum Fälligkeitsdatum
-- **Bank CSV-Import** – Kontoauszüge von Sparkasse, DKB, ING, Volksbank, Commerzbank und PayPal importieren; automatische Duplikat-Erkennung; Mischkonto-Klassifizierung
+- **Bank CSV-Import** – Kontoauszüge von Sparkasse, DKB, ING, Volksbank, Commerzbank, PayPal und Vivid importieren; automatische Duplikat-Erkennung; Mischkonto-Klassifizierung
 - **Buchungsvorlagen** – Fixkosten und monatliche Eingangsrechnungen automatisieren; OCR-Import kombiniert Vorlage + PDF-Analyse
 - **Anlage EKS** – Einkommenserklärung für Bürgergeld/Jobcenter direkt als PDF
 
