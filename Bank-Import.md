@@ -74,6 +74,8 @@ Nach dem Klick auf **„X Transaktionen importieren"** läuft automatisch der Ab
 
 Für jede Transaktion wird ein Prüfwert aus **Datum + Betrag + Partner-IBAN + Verwendungszweck** berechnet. Bereits importierte Transaktionen werden automatisch übersprungen – auch bei überlappenden CSV-Exporten.
 
+Liefert das Bankformat zusätzlich eine eindeutige Transaktions-Referenz (z. B. den PayPal-Transaktionscode), fließt diese ebenfalls ein – wichtig bei Formaten ohne IBAN und Verwendungszweck, damit zwei unterschiedliche Zahlungen mit gleichem Datum und Betrag nicht fälschlich als Duplikat erkannt werden.
+
 ---
 
 ## Konto-Konfiguration für mehrere Bankkonten
