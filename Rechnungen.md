@@ -14,7 +14,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Feld | Hinweis |
 |------|---------|
 | Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) |
-| Datum | Rechnungsdatum |
+| Datum | Rechnungsdatum – im Entwurf frei wählbar (auch Zukunftsdatum, z. B. Rechnung heute vorbereiten, Versand erst in einigen Tagen). Beim **Finalisieren** wird ein Datum in der Zukunft abgelehnt (§ 14 Abs. 4 UStG: das Ausstellungsdatum muss dem tatsächlichen Tag der Rechnungsstellung entsprechen). |
 | Leistungszeitraum | Optional: Von–Bis statt Einzeldatum (z. B. „Mai 2026") |
 | Fällig am | Wird aus Datum + Zahlungsziel berechnet |
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
@@ -195,6 +195,8 @@ Buttons:
 **Auf der Rechnung** erscheint eine Skonto-Zeile: `2% Skonto bei Zahlung bis 03.06.2026: 98,00 €`
 
 **Giro-Code mit Skonto:** zwei QR-Codes nebeneinander – links Skonto-Betrag, rechts Vollbetrag.
+
+**Automatische Erkennung beim Bank-Import:** Überweist der Kunde selbstständig genau den Skonto-Betrag (Rechnungsbetrag abzüglich des hinterlegten Skontos) innerhalb der Skonto-Frist, erkennt RechnungsFee das beim Bank-CSV-Import automatisch und bucht die Rechnung direkt als vollständig bezahlt – inklusive korrektem Skonto-Journaleintrag. Ein manueller Eingriff ist dafür nicht nötig. Zahlt der Kunde einen davon abweichenden (z. B. gerundeten) Betrag, bleibt es bei einer Teilzahlung – die Differenz lässt sich über **Forderungsausfall** ausbuchen. Siehe [Bank-Import → Zahlungsabgleich](Bank-Import#zahlungsabgleich-mit-rechnungen).
 
 ---
 

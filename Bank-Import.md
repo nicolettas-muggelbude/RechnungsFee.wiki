@@ -176,11 +176,13 @@ RechnungsFee gleicht Transaktionen nach dem Import automatisch ab. Dabei prüft 
 
 | Kriterium | Was verglichen wird |
 |-----------|---------------------|
-| **Betrag** | Restbetrag der Rechnung ≈ Transaktionsbetrag (Toleranz ±0,02 €) |
+| **Betrag** | Restbetrag der Rechnung ≈ Transaktionsbetrag (Toleranz ±0,02 €) – **oder** Rechnungsbetrag abzüglich hinterlegtem Skonto, wenn die Skonto-Frist eingehalten wurde |
 | **Rechnungsnummer** | Rechnungsnummer steht im Verwendungszweck – vollständig (`RE-24-0001`) oder nur der Zahlenteil (`240001`). Trennzeichen und Leerzeichen werden ignoriert. |
 | **Name** | Kunden-/Lieferantenname ähnelt dem Partnernamen der Transaktion |
 
 Die Richtung wird automatisch bestimmt: positive Transaktionen (Eingang) → Ausgangsrechnungen, negative (Ausgang) → Eingangsrechnungen.
+
+> **Skonto-Zahlungen:** Überweist der Kunde exakt den Betrag mit Skontoabzug innerhalb der auf der Rechnung hinterlegten Skonto-Frist, wird das automatisch erkannt – die Rechnung wird als vollständig bezahlt gebucht, inklusive korrektem Skonto-Journaleintrag. Nach Ablauf der Frist oder bei einem abweichenden Betrag zählt nur noch der volle Restbetrag als Treffer; siehe [Rechnungen → Skonto](Rechnungen#skonto).
 
 | Situation | Was passiert |
 |-----------|-------------|
