@@ -1,5 +1,7 @@
 # Auswertungen & Export
 
+> **Hinweis:** RechnungsFee arbeitet ausschließlich mit der **Ist-Versteuerung nach § 20 UStG** – alle Auswertungen unten basieren auf dem Zahlungsdatum, nicht dem Rechnungsdatum. Die Ist-Versteuerung muss beim Finanzamt beantragt werden; im Zweifel mit deinem Steuerbüro absprechen.
+
 ---
 
 ## GoBD-Export

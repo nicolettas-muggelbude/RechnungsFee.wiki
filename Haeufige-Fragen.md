@@ -25,6 +25,9 @@ Ja – seit v0.3.13. Beim Anlegen einer Vorlage den Umschalter auf **📥 Einnah
 **Muss ich jeden Laptop / PC einzeln ins Anlagenverzeichnis eintragen?**
 Nein – wenn der Nettokaufpreis **unter 800 € netto** liegt, gilt das Gerät als Geringwertiges Wirtschaftsgut (GWG) und kann sofort als Betriebsausgabe abgezogen werden. Buche es direkt im Journal mit der Kategorie **„EDV / Software (Sofortabschreibung)"**. Das [Anlagenverzeichnis (Anlage AVEÜR)](Anlage-AVEÜR) ist nur für Güter über 800 € netto nötig.
 
+**Unterstützt RechnungsFee die Soll-Versteuerung?**
+Nein – RechnungsFee arbeitet ausschließlich mit der **Ist-Versteuerung nach § 20 UStG** (Besteuerung nach vereinnahmten statt vereinbarten Entgelten). Alle Auswertungen (EÜR, UStVA, GuV) basieren auf dem Zahlungsdatum, nicht dem Rechnungsdatum. Die Ist-Versteuerung muss beim Finanzamt beantragt werden (Antrag ist bei den meisten Freiberuflern/Kleinunternehmern formlos möglich) – im Zweifel mit deinem Steuerbüro absprechen, ob du dafür berechtigt bist.
+
 ---
 
 ## Rechnungen
