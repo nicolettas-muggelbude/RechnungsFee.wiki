@@ -49,6 +49,7 @@
 
 **Buchhaltung**
 - [Journal & Buchungen](Journal-und-Buchungen)
+  - [Schnellbuchungen](Journal-und-Buchungen#schnellbuchungen)
   - [Journal-Export PDF/CSV](Journal-und-Buchungen#journal-export-pdf--csv)
   - [Kassenbuch-Export](Journal-und-Buchungen#kassenbuch-export-bar-kasse)
 - [Bank CSV-Import](Bank-Import)

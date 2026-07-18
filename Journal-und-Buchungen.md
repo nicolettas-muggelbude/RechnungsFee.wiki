@@ -35,6 +35,32 @@ Für Einkäufe mit mehreren Kategorien (z. B. Büromaterial + Hardware):
 
 ---
 
+## Schnellbuchungen
+
+Presets für häufig wiederkehrende, manuelle Bar-Buchungen (z. B. Tankquittung, Parkschein, Portokasse) – ohne Automatik, ohne Termin. Zu unterscheiden von den [Buchungsvorlagen](Buchungsvorlagen), die für terminierte/wiederkehrende Buchungen (Dauerauftrag, erwartete Eingangsrechnungen) gedacht sind.
+
+Bei jeder Schnellbuchung sind **Kategorie, Zahlungsart und Buchungstext** fest hinterlegt – beim eigentlichen Buchen sind nur noch **Betrag und Datum** einzugeben.
+
+### Verwendung
+
+Die Presets erscheinen als kleine Buttons (⚡ Name) direkt neben **„+ Neue Buchung"** im Journal. Ein Klick öffnet den Buchungsdialog bereits ausgefüllt – nur Betrag und Datum fehlen noch.
+
+### Anlegen / Bearbeiten / Löschen
+
+Über das **⚙**-Symbol neben den Presets (oder den Button **„⚡ Schnellbuchung anlegen"**, solange noch keine existieren) öffnet sich die Verwaltung:
+
+| Feld | Bedeutung |
+|------|-----------|
+| Name | Beschriftung des Buttons (z. B. „Tankquittung") |
+| Art | Einnahme oder Ausgabe |
+| Kategorie | Steuerliche Zuordnung |
+| Zahlungsart | Bar / Karte / Bank / PayPal |
+| Buchungstext | Wird als Beschreibung in die Buchung übernommen |
+
+Es gibt keine separate Einstellungsseite – die Verwaltung sitzt bewusst direkt im Journal, wo die Presets auch benutzt werden.
+
+---
+
 ## Buchung bearbeiten (5-Minuten-Fenster)
 
 Innerhalb von **5 Minuten** nach dem Speichern kannst du eine Buchung direkt korrigieren:
