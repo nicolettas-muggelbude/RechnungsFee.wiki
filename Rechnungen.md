@@ -177,6 +177,24 @@ Die Rechnung wechselt den Status: `offen → teilweise → bezahlt`
 ### Teilzahlungen
 Mehrere Zahlungen auf eine Rechnung möglich. Der Restbetrag wird automatisch berechnet.
 
+### Zahlung korrigieren (Datum / Betrag)
+
+Passiert bei der Zahlungsbuchung ein Tippfehler oder Zahlendreher (falsches Datum oder falscher Betrag), lässt sich das direkt korrigieren:
+
+1. Rechnung öffnen → im Abschnitt **„Verknüpfte Journalbuchungen"** bei der betreffenden Zahlung auf das **Stift-Symbol** klicken
+2. Datum und/oder Betrag anpassen → **„Speichern"**
+
+Anders als bei normalen Journalbuchungen ([5-Minuten-Fenster](Journal-und-Buchungen#buchung-bearbeiten-5-minuten-fenster)) gibt es hier **kein** Korrekturfenster – Rechnungs-Zahlungen sind von der ersten Sekunde an unveränderlich (GoBD). Jede Korrektur läuft daher immer über eine automatische Storno- und Neubuchung im Journal, unabhängig davon wie kurz die Buchung zurückliegt. Beide Buchungen bleiben sichtbar – das ist gewollt und GoBD-konform (Nachvollziehbarkeit).
+
+**Einschränkungen:**
+- Bereits stornierte oder korrigierte Zahlungen lassen sich kein zweites Mal korrigieren (dafür jeweils eine neue Zahlung buchen)
+- Der neue Betrag darf den Restbetrag der Rechnung nicht übersteigen
+- Zahlungen auf stornierten Rechnungen können nicht mehr korrigiert werden
+- Bei Split-Zahlungen muss jede Position einzeln korrigiert werden
+- §25a-Differenzbesteuerungs-Zahlungen können hier nicht korrigiert werden – bitte stornieren und neu buchen
+
+Das Rechnungsdokument selbst (Positionen, Beträge, Rechnungsnummer) bleibt davon unberührt und unveränderlich – korrigiert wird ausschließlich die Zahlungsbuchung im Journal.
+
 ---
 
 ## Skonto

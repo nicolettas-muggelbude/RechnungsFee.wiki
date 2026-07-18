@@ -30,6 +30,7 @@
   - [Rabatt](Rechnungen#rabatt)
   - [Einleitungstext](Rechnungen#einleitungstext)
   - [Gutschriften](Rechnungen#gutschriften)
+  - [Zahlung korrigieren](Rechnungen#zahlung-korrigieren-datum--betrag)
   - [Tastaturkürzel](Tastaturkuerzel)
 - [Wiederkehrende Rechnungen](Wiederkehrende-Rechnungen)
   - [Vorlage anlegen](Wiederkehrende-Rechnungen#vorlage-anlegen)
