@@ -341,6 +341,26 @@ Wirtschaftsjahr wählen → GuV wird sofort berechnet. Standard: letztes abgesch
 
 ---
 
+## Kontenübersicht
+
+Erreichbar über **Auswertung → Kontenübersicht** – erscheint nur wenn die Kontenübersicht aktiviert ist (→ **Einstellungen → Unternehmen → Steuer & Recht** → Checkbox **„Kontenübersicht aktivieren"**).
+
+Zeigt auf einen Blick **alle im gewählten Zeitraum gebuchten Kategorien** mit Kontonummer, Anzahl Buchungen und Summe – als Ergänzung zum Journal-Filter, der immer nur das **Kontenblatt zu einem einzelnen Konto** anzeigt.
+
+### Kontonummern-Spalte
+
+Die Kontonummer wird automatisch aus dem unter **Einstellungen → Unternehmen** hinterlegten Kontenrahmen (SKR03/SKR04) gezogen – dieselbe Nummer, die auch im DATEV-Export verwendet wird. Ändert sich künftig der Kontenrahmen, zeigt die Kontenübersicht automatisch die passende Spalte.
+
+### Zeitraum wählen
+
+Wie im Journal-Filter: **Jahr**, **Monat** oder frei wählbarer **Zeitraum** (z. B. für ein Quartal).
+
+### Export
+
+**„📄 PDF"** oder **„CSV"** oben rechts → Tabelle mit Firmenkopf (Name, Anschrift, Steuernummer), allen Kategorien und Gesamtsumme.
+
+---
+
 ## UStVA (Umsatzsteuer-Voranmeldung)
 
 Erreichbar über **Auswertung → UStVA**.
