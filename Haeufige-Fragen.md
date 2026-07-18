@@ -23,7 +23,10 @@ Nein. Das Passwort wird nirgendwo gespeichert. Ohne Passwort ist eine verschlüs
 Ja – seit v0.3.13. Beim Anlegen einer Vorlage den Umschalter auf **📥 Einnahme** setzen. Die Kategorienliste zeigt dann die passenden Erlös-Kategorien (z. B. Eigenverbrauch, Sonstige Einnahmen). Typische Anwendungsfälle: monatlicher Eigenverbrauch Telefon, Sachentnahmen Waren. Siehe [Buchungsvorlagen → Einnahmen-Vorlagen](Buchungsvorlagen#einnahmen-vorlagen).
 
 **Muss ich jeden Laptop / PC einzeln ins Anlagenverzeichnis eintragen?**
-Nein – wenn der Nettokaufpreis **unter 800 € netto** liegt, gilt das Gerät als Geringwertiges Wirtschaftsgut (GWG) und kann sofort als Betriebsausgabe abgezogen werden. Buche es direkt im Journal mit der Kategorie **„EDV / Software (Sofortabschreibung)"**. Das [Anlagenverzeichnis (Anlage AVEÜR)](Anlage-AVEÜR) ist nur für Güter über 800 € netto nötig.
+Kommt darauf an:
+- **Bis 800 € netto:** Echtes Geringwertiges Wirtschaftsgut (GWG, §6 Abs. 2 EStG) – direkt im Journal mit der Kategorie **„Geringwertige Wirtschaftsgüter (GWG)"** buchen, sofort vollständig abzugsfähig, **kein** Eintrag im Anlagenverzeichnis nötig.
+- **EDV-Hardware unabhängig vom Preis** (PC, Laptop, Tablet, Smartphone, Drucker): Wahlrecht auf Nutzungsdauer 1 Jahr (BMF 26.02.2021, §7 Abs. 1 EStG) – das ist **kein GWG**, das Gerät **muss** trotzdem ins [Anlagenverzeichnis (Anlage AVEÜR)](Anlage-AVEÜR), nur mit ND=1. Zweistufig buchen: Kauf im Journal mit Kategorie „EDV / Software (Sofortabschreibung)", zusätzlich das Gerät im Anlagenverzeichnis mit Nutzungsdauer 1 Jahr anlegen – dann fließt die volle AfA automatisch im Kaufjahr in die EÜR ein.
+- **Alles andere über 800 € netto:** normales Anlagenverzeichnis mit realistischer Nutzungsdauer.
 
 **Unterstützt RechnungsFee die Soll-Versteuerung?**
 Nein – RechnungsFee arbeitet ausschließlich mit der **Ist-Versteuerung nach § 20 UStG** (Besteuerung nach vereinnahmten statt vereinbarten Entgelten). Alle Auswertungen (EÜR, UStVA, GuV) basieren auf dem Zahlungsdatum, nicht dem Rechnungsdatum. Die Ist-Versteuerung muss beim Finanzamt beantragt werden (Antrag ist bei den meisten Freiberuflern/Kleinunternehmern formlos möglich) – im Zweifel mit deinem Steuerbüro absprechen, ob du dafür berechtigt bist.

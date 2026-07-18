@@ -178,7 +178,7 @@ Die AfA-Tabellen des BMF geben für häufige Wirtschaftsgüter folgende Nutzungs
 | Regale (Holz) | 13 Jahre | |
 | Maschinen (allgemein) | 10–15 Jahre | je nach AfA-Tabelle |
 
-> **EDV-Sofortabschreibung (BMF 2021):** PCs, Laptops und Peripheriegeräte können im Jahr der Anschaffung vollständig als Betriebsausgabe abgezogen werden (Nutzungsdauer 1 Jahr, § 7 Abs. 1 EStG). In diesem Fall nutze die Kategorie **„EDV / Software (Sofortabschreibung)"** direkt im Journal – kein Eintrag im Anlagenverzeichnis nötig.
+> **EDV-Sofortabschreibung (BMF 2021):** PCs, Laptops und Peripheriegeräte können im Jahr der Anschaffung vollständig abgeschrieben werden (Wahlrecht auf Nutzungsdauer 1 Jahr, § 7 Abs. 1 EStG). Das ist **kein GWG** (§ 6 Abs. 2 EStG) – das Wirtschaftsgut muss trotzdem ins Anlagenverzeichnis, nur eben mit **Nutzungsdauer = 1 Jahr**. Zweistufig buchen: 1. Kauf im Journal mit Kategorie „EDV / Software (Sofortabschreibung)" (kontenart Anlage), 2. Wirtschaftsgut hier im Anlagenverzeichnis mit ND=1 anlegen – die volle AfA fließt dann automatisch im selben Jahr in EÜR Zeile 33 ein.
 
 ---
 
