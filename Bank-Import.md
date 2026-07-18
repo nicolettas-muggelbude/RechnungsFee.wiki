@@ -124,8 +124,10 @@ Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Konto
 | Filter | Beschreibung |
 |--------|-------------|
 | **Suche** | Freitext – durchsucht Partner und Verwendungszweck |
-| **Datum von / bis** | Einschränkung auf einen Zeitraum – fragt direkt beim Server ab, findet also auch ältere Transaktionen jenseits der aktuell geladenen Liste |
+| **Zeitraum** | Modus **Alle · Jahr · Monat · Tag · Zeitraum** (wie im [Journal](Journal-und-Buchungen#filter--suche)) – fragt direkt beim Server ab, findet also auch ältere Transaktionen jenseits der aktuell geladenen Liste |
 | **Status** | Alle · Offen · Gebucht · Privat |
+
+Der gewählte Zeitraum bleibt beim Wechsel zu einer anderen Seite und zurück erhalten – nur ein Neustart der App setzt ihn auf „Alle" zurück.
 
 Der Zähler zeigt „X von Y Transaktionen" (Y = tatsächliche Gesamtzahl). Sind mehr Transaktionen vorhanden als geladen, erscheint daneben **„Weitere laden"**.
 
