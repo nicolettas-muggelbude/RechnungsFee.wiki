@@ -28,6 +28,14 @@ Nein – wenn der Nettokaufpreis **unter 800 € netto** liegt, gilt das Gerät 
 **Unterstützt RechnungsFee die Soll-Versteuerung?**
 Nein – RechnungsFee arbeitet ausschließlich mit der **Ist-Versteuerung nach § 20 UStG** (Besteuerung nach vereinnahmten statt vereinbarten Entgelten). Alle Auswertungen (EÜR, UStVA, GuV) basieren auf dem Zahlungsdatum, nicht dem Rechnungsdatum. Die Ist-Versteuerung muss beim Finanzamt beantragt werden (Antrag ist bei den meisten Freiberuflern/Kleinunternehmern formlos möglich) – im Zweifel mit deinem Steuerbüro absprechen, ob du dafür berechtigt bist.
 
+**Ich steige mitten im Geschäftsjahr auf RechnungsFee um – wie erfasse ich Anfangsbestände?**
+RechnungsFee kennt keine Bilanzkonten und keinen Saldenvortrag (kein Bilanz-, sondern ein EÜR-Programm) – Anfangsbestände lassen sich trotzdem einfach abbilden:
+
+- **Kassenbestand:** Wurde der Kassenbestand-Schritt im Setup-Assistenten übersprungen oder falsch gesetzt, einfach eine manuelle Journal-Buchung nachtragen: Art *Einnahme*, Zahlungsart *Bar*, Kategorie **„Privateinlage"**, Betrag = tatsächlich gezählter Bestand, Datum = Starttag. Die Kategorie „Privateinlage" fließt nicht als Betriebseinnahme in die EÜR ein (nur Hinweiszeile 107) – verfälscht also nichts. Der Kassenbuch-Anfangsbestand wird automatisch aus allen Bar-Buchungen vor dem gewählten Zeitraum berechnet, egal ob diese vom Setup-Wizard oder manuell angelegt wurden.
+- **Offene Rechnungen / Verbindlichkeiten aus der Zeit vor dem Umstieg:** Ganz normal als Rechnung bzw. Eingangsrechnung mit dem ursprünglichen (Vergangenheits-)Datum anlegen und als „unbezahlt" stehen lassen. Da erst der tatsächliche Zahlungseingang bucht (Ist-Versteuerung), verfälscht eine offene Alt-Rechnung weder EÜR noch UStVA – sie erscheint einfach korrekt im [Kontokorrent](Kontokorrent) als offener Posten, bis sie beglichen wird.
+
+Ein „automatischer Übertrag ins Folgejahr" ist nicht nötig: Der Kassenbestand läuft über die Tagesabschluss-Kette automatisch weiter (Endbestand Tag N = Anfangsbestand Tag N+1), und EÜR/UStVA/GuV werden ohnehin jedes Jahr frisch aus den Journalbuchungen berechnet.
+
 ---
 
 ## Rechnungen
