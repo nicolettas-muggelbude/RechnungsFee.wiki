@@ -111,6 +111,7 @@
   - [Buchhalter-CSV](Auswertungen-und-Export#buchhalter-csv)
 - [AVEÜR](Anlage-AVEÜR)
   - [AfA-Berechnung](Anlage-AVEÜR#afa-berechnung-linear-monatsprinzip)
+  - [Degressive AfA (Investitionsbooster)](Anlage-AVEÜR#degressive-afa-investitionsbooster)
   - [KFZ-Privatanteil](Anlage-AVEÜR#kfz-privatanteil)
   - [PDF-Export](Anlage-AVEÜR#pdf-export)
 

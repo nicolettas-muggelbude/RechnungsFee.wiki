@@ -38,7 +38,7 @@ Statt Löschen: Gut auf **„inaktiv"** setzen – der Abschreibungsplan bleibt 
 
 ## AfA-Berechnung (linear, Monatsprinzip)
 
-RechnungsFee verwendet ausschließlich die **lineare Abschreibung** nach § 7 Abs. 1 EStG:
+Standardmäßig verwendet RechnungsFee die **lineare Abschreibung** nach § 7 Abs. 1 EStG:
 
 ```
 Jährliche AfA = Kaufpreis netto ÷ Nutzungsdauer
@@ -83,6 +83,42 @@ Der Abschreibungsplan zeigt beide Werte (volle AfA und steuerlicher Anteil) für
 > **Wichtig – 1%-Regelung:** Grundlage ist immer der **Bruttolistenpreis zum Zeitpunkt der Erstzulassung** (§ 6 Abs. 1 Nr. 4 EStG) – nicht der tatsächliche Kaufpreis. Ein Gebrauchtwagen für 8.000 € mit originalem Listenpreis von 25.000 € ergibt 1 % = 250 €/Monat. Bei günstigen Gebrauchtwagen ist das Fahrtenbuch deshalb oft deutlich vorteilhafter.
 
 > **Fahrtenbuch:** Das Feld bleibt während des Jahres bei 0 % – erst nach Abschluss des Fahrtenbuchs am Jahresende trägst du den tatsächlich ermittelten Prozentsatz ein. Die EÜR übernimmt den korrekten Betrag automatisch.
+
+---
+
+## Degressive AfA (Investitionsbooster)
+
+Für **bewegliche Wirtschaftsgüter**, die zwischen **01.07.2025 und 31.12.2027** angeschafft werden, erlaubt § 7 Abs. 2 EStG („Investitionsbooster") alternativ die **degressive Abschreibung**:
+
+```
+Jährliche AfA = Restbuchwert × Satz   (Satz = min(3 × linearer Satz; 30 %))
+```
+
+Im Anschaffungsjahr und im letzten (Rest-)Jahr gilt wie bei linear das Monatsprinzip.
+
+### Auswahl im Formular
+
+Beim Anlegen oder Bearbeiten eines Wirtschaftsguts erscheint das Feld **„AfA-Methode"** (Linear / Degressiv). Die Option **„Degressiv"** ist nur wählbar, wenn das Kaufdatum im zulässigen Zeitraum liegt – sonst ist sie ausgegraut mit Hinweistext. Änderst du das Kaufdatum nachträglich außerhalb des Zeitraums, springt die Methode automatisch auf „Linear" zurück.
+
+### Automatischer Wechsel zu linear
+
+Degressive AfA allein würde das Wirtschaftsgut **nie** vollständig abschreiben (der Restbuchwert nähert sich nur asymptotisch der Null). RechnungsFee prüft deshalb **jedes Jahr automatisch**: Sobald die lineare Abschreibung auf den verbleibenden Restbuchwert und die verbleibende Restnutzungsdauer **günstiger** ist als die degressive, wechselt der Abschreibungsplan ab diesem Jahr endgültig zu linear – am Ende der Nutzungsdauer ist der Restbuchwert dann exakt 0 €.
+
+> Ein Wechsel **von linear zu degressiv** ist steuerlich nicht zulässig und deshalb in RechnungsFee auch nicht möglich – nur der umgekehrte Weg (degressiv → linear).
+
+**Beispiel:** Maschine, Kauf 15.08.2025, 5.000 € netto, ND 5 Jahre (Satz = min(3×20 %; 30 %) = 30 %)
+
+| Jahr | Methode | AfA | Restbuchwert Ende |
+|------|---------|-----|--------------------|
+| 2025 | Degressiv (Monatsanteil Aug.–Dez.) | 625,00 € | 4.375,00 € |
+| 2026 | Degressiv | 1.312,50 € | 3.062,50 € |
+| 2027 | Degressiv → linear (Wechsel, da linear günstiger) | 1.020,83 € | 2.041,67 € |
+| 2028 | Linear (Restbuchwert ÷ 2 Restjahre) | 1.020,83 € | 1.020,83 € |
+| 2029 | Linear | 1.020,83 € | 0,00 € |
+
+### PDF-Export
+
+Für degressive Wirtschaftsgüter zeigt die Spalte „AfA/Jahr" im PDF **„degressiv X %"** statt eines festen Eurobetrags, da sich der Betrag jedes Jahr ändert – die tatsächliche AfA des gewählten Jahres steht wie gewohnt in der Spalte „AfA {Jahr}".
 
 ---
 
