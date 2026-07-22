@@ -557,10 +557,12 @@ RechnungsFee setzt den Buchungsschlüssel automatisch je Eintrag:
 | **3** | Einnahmen | 19 % USt auf nicht-automatischen Erlöskonten |
 | **8** | Ausgaben | 7 % Vorsteuer |
 | **9** | Ausgaben | 19 % Vorsteuer |
-| **89** | Einnahmen | Innergemeinschaftlicher Erwerb 19 % (§1a UStG) |
-| **93** | Einnahmen | Innergemeinschaftlicher Erwerb 7 % (§1a UStG) |
-| **94** | Einnahmen/Ausgaben | Reverse Charge §13b (Bauleistungen / EU-Dienstleistungen) |
-| **57** | Einnahmen | §25a Differenzbesteuerung – Umsatz = Brutto-Handelsmarge |
+| **19** | Einnahmen | Innergemeinschaftlicher Erwerb 19 % (§1a UStG) |
+| **18** | Einnahmen | Innergemeinschaftlicher Erwerb 7 % (§1a UStG) |
+| **94** | Einnahmen/Ausgaben | Reverse Charge §13b Abs. 2 Nr. 4 UStG (Bauleistungen) 19 % |
+| **91** | Einnahmen/Ausgaben | Reverse Charge §13b Abs. 2 Nr. 4 UStG (Bauleistungen) 7 % |
+
+> **§25a Differenzbesteuerung:** Hierfür gibt es keinen zweistelligen BU-Schlüssel – DATEV verwendet stattdessen Automatikkonten (8199 bei SKR03 / 4134 bei SKR04).
 
 > **DATEV-Automatikkonten (AM):** Erlöskonten mit AM-Markierung kennen ihren Steuersatz bereits eingebaut (z. B. 8300/8301, 8400/8401, 8736, 8920–8925 in SKR03). Für diese Konten wird **kein** BU-Schlüssel gesetzt – ein zusätzlicher Schlüssel würde DATEV-Importfehler REW00306 auslösen.
 
