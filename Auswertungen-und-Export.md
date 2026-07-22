@@ -570,7 +570,7 @@ Das **Gegenkonto** (Bank/Kasse-Konto) muss einmalig hinterlegt werden – der St
 
 | Zahlungsart | SKR03 Standard | SKR04 Standard |
 |-------------|---------------|---------------|
-| Bar (Kasse) | 1000 | 1000 |
+| Bar (Kasse) | 1000 | 1600 |
 | Bank / Überweisung | 1200 | 1800 |
 | Karte (EC / Kredit) | 1200 | 1800 |
 | PayPal | 1361 | 1460 |
