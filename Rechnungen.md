@@ -436,6 +436,19 @@ Das Format der Stornorechnung-Nummern lässt sich unter **Einstellungen → Numm
 
 → Formatoptionen für alle Nummernkreise: [Stammdaten → Nummernkreise](Stammdaten#nummernkreise)
 
+### Ersatzrechnung erstellen
+
+Bei einer stornierten Ausgangsrechnung erscheint im Detail-Panel der Button **„→ Ersatzrechnung erstellen"**.
+
+- Legt eine neue Rechnung als **Entwurf** an – Kunde, Positionen (inkl. Rabatt, Skonto, §25a-Angaben, Einleitungstext) werden 1:1 übernommen
+- Eigene, frische **Rechnungsnummer** aus dem normalen Nummernkreis – Zahlungsstatus und Journal-Bezug werden **nicht** übernommen, die Ersatzrechnung ist eigenständig unbezahlt
+- Original und Ersatzrechnung werden beidseitig verknüpft: die stornierte Rechnung zeigt einen Link zur Ersatzrechnung, die Ersatzrechnung zeigt „Ersatz für RE-xxx" zurück zur stornierten Rechnung
+- Der Entwurf lässt sich vor dem Finalisieren noch anpassen (z. B. falls sich Positionen geändert haben)
+
+**Kette im Blick behalten:** In der Rechnungsliste erscheint bei allen Rechnungen einer Ersatzrechnungs-Kette das Badge **„🔗 Kette anzeigen"** – ein Klick filtert die Liste auf genau die zusammengehörigen Dokumente (Original, ggf. mehrere aufeinanderfolgende Ersatzrechnungen), unabhängig vom Zahlungsstatus. Das funktioniert auch, wenn die Original-Rechnung nie bezahlt wurde.
+
+Wurde bereits eine Zahlung gebucht (auf Original und/oder Ersatzrechnung), erscheinen die zugehörigen Journalbuchungen zusätzlich dokumentübergreifend in der [Buchungsgruppen-Anzeige](Journal-und-Buchungen#buchungsgruppen) – Original-Zahlung, Storno-Gegenbuchung und Ersatzrechnungs-Zahlung werden dort gemeinsam als eine Kette dargestellt.
+
 ---
 
 ## Gutschriften

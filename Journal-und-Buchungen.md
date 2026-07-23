@@ -89,6 +89,10 @@ Wird eine Buchung storniert oder nach Ablauf des 5-Minuten-Fensters korrigiert, 
 
 Anders als im Rechnungs-Detailpanel (→ [Zahlung korrigieren](Rechnungen#zahlung-korrigieren-datum--betrag)) werden Korrektur-Ketten im Journal **nicht** automatisch eingeklappt – die Journal-Ansicht bleibt bewusst die vollständige, tabellarische Ledger-Ansicht mit allen Buchungen einzeln sichtbar.
 
+### Dokumentübergreifende Ketten (Ersatzrechnung)
+
+Wird eine bezahlte Rechnung storniert und über eine [Ersatzrechnung](Rechnungen#ersatzrechnung-erstellen) ersetzt, gehört die Zahlung der Ersatzrechnung zur selben Buchungsgruppe wie die Original-Zahlung und deren Storno – auch wenn es sich um zwei verschiedene Rechnungsdokumente handelt. Das gilt unabhängig davon, ob die Zahlung über „Zahlung erfassen" oder über den Bank-Import gebucht wurde. Im Rechnungs-Detailpanel erscheint diese Kette dann bei **beiden** Rechnungen (Original und Ersatzrechnung) gemeinsam unter „Verknüpfte Journalbuchungen".
+
 ---
 
 ## Rechnungsbezug
