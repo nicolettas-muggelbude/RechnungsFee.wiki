@@ -81,6 +81,16 @@ Buchung öffnen → **„Stornieren"** → Gegenbuchung wird automatisch angeleg
 
 ---
 
+## Buchungsgruppen
+
+Wird eine Buchung storniert oder nach Ablauf des 5-Minuten-Fensters korrigiert, entstehen mehrere zusammengehörige Journaleinträge: die **Original-Buchung**, der **Storno-Gegeneintrag** und ggf. eine **neue korrigierte Buchung**. RechnungsFee verknüpft diese intern über eine gemeinsame Gruppen-ID, statt sie nur über den Buchungstext zu erkennen.
+
+**„🔗 Kette anzeigen"** – erscheint als blaue Markierung an Buchungen, die Teil einer solchen Korrektur-Kette sind. Ein Klick filtert die Journal-Liste gezielt auf genau diese zusammengehörigen Einträge (unabhängig vom sonst gesetzten Zeitraum-, Kategorie- oder Art-Filter) – so lässt sich eine Korrektur lückenlos nachvollziehen, auch wenn die Neubuchung ein abweichendes Datum trägt. Ein blaues Banner zeigt an, dass der Ketten-Filter aktiv ist; per Klick lässt er sich wieder verlassen.
+
+Anders als im Rechnungs-Detailpanel (→ [Zahlung korrigieren](Rechnungen#zahlung-korrigieren-datum--betrag)) werden Korrektur-Ketten im Journal **nicht** automatisch eingeklappt – die Journal-Ansicht bleibt bewusst die vollständige, tabellarische Ledger-Ansicht mit allen Buchungen einzeln sichtbar.
+
+---
+
 ## Rechnungsbezug
 
 Zahlungsbuchungen die aus dem Rechnungs-Dialog stammen, zeigen die Rechnungsnummer als Verweis. Diese Einträge können **nicht** manuell storniert oder per Mail versendet werden – Storno nur über die Rechnung selbst.

@@ -584,8 +584,25 @@ Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen
 
 - Eine Zeile pro Journaleintrag (Modus A – Zuflussprinzip / EÜR)
 - Sachkonto aus dem Journal-Snapshot; Fallback auf Kategorie-Konto; bei Ausgangsrechnungs-Zahlungen weiterer Fallback über die Rechnungspositionen
-- Dateiname: `DATEV_Buchungsstapel_YYYYMMDD_YYYYMMDD.csv`
+- Dateiname: `EXTF_Buchungsstapel.csv` (fester, von DATEV erwarteter Name)
 - Encoding: UTF-8 mit BOM, Semikolon-getrennt, Dezimalkomma
+
+### Belege mitexportieren (ZIP)
+
+Der Export bietet zusätzlich die Option **„Belege mitexportieren"** (Checkbox oberhalb von **„DATEV exportieren"**, standardmäßig aktiviert). Damit lädt RechnungsFee statt einer einzelnen CSV ein **ZIP-Archiv** herunter:
+
+| Datei im ZIP | Inhalt |
+|---|---|
+| `EXTF_Buchungsstapel.csv` | Die Buchungszeilen wie oben, inkl. Beleglink-Spalte |
+| `Belege/` | Die zu den exportierten Buchungen gehörenden Belegdateien (PDF, JPG …) |
+
+**Verknüpfung Beleg ↔ Buchung:** DATEV verknüpft Belegbilder nicht über den Dateinamen, sondern über den **Beleglink** (Spalte 20 / „Spalte T" im EXTF-Format) – eine eindeutige ID, die pro Buchungszeile in der CSV mitgegeben wird. RechnungsFee vergibt hier die interne Belegnummer und benennt die zugehörige Datei im `Belege/`-Ordner entsprechend – der Dateiname selbst ist für DATEV nicht relevant, nur der Beleglink-Wert in der CSV zählt.
+
+Nur Buchungen mit **tatsächlich angehängtem Beleg** (Eingangsrechnung, hochgeladener Kassenbon o. ä.) erhalten eine Datei im `Belege/`-Ordner; die Beleglink-Spalte bleibt bei Buchungen ohne Beleg leer.
+
+Ohne die Checkbox wird weiterhin die reine CSV-Datei heruntergeladen (ohne ZIP, ohne Beleglink-Auswertung durch DATEV nötig).
+
+> ⚠ Auch dieser Teil ist **Beta** – nach DATEV-Dokumentation umgesetzt, aber mangels DATEV-Lizenz nicht gegen die echte Software getestet. Rückmeldungen gerne als [GitHub-Issue](https://github.com/nicolettas-muggelbude/RechnungsFee/issues).
 
 ### Einschränkungen
 

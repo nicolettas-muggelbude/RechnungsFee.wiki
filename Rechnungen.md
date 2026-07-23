@@ -195,6 +195,10 @@ Anders als bei normalen Journalbuchungen ([5-Minuten-Fenster](Journal-und-Buchun
 
 Das Rechnungsdokument selbst (Positionen, Beträge, Rechnungsnummer) bleibt davon unberührt und unveränderlich – korrigiert wird ausschließlich die Zahlungsbuchung im Journal.
 
+### Anzeige von Korrektur-Ketten
+
+Original-Buchung, Storno und ggf. neue korrigierte Buchung gehören zu einer **Buchungsgruppe** (→ [Journal & Buchungen](Journal-und-Buchungen#buchungsgruppen)). Im Abschnitt „Verknüpfte Journalbuchungen" wird eine solche Kette standardmäßig **eingeklappt** als eine Zeile mit dem aktuellen Stand angezeigt – mit einem Badge wie **„korrigiert (3)"** oder **„storniert (2)"**. Per Klick auf den Pfeil lässt sich die Kette aufklappen und alle Einzelbuchungen ansehen. Einzelbuchungen ohne Korrektur werden unverändert wie bisher angezeigt.
+
 ---
 
 ## Skonto
