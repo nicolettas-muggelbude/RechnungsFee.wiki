@@ -33,6 +33,18 @@ Für Einkäufe mit mehreren Kategorien (z. B. Büromaterial + Hardware):
 - Mehrere Zeilen mit je Betrag und Kategorie anlegen
 - Summe muss dem Gesamtbetrag entsprechen
 
+### Beleg anhängen
+
+Wie bei Rechnungen lässt sich auch direkt im Journal ein Beleg (PDF, JPEG, PNG oder TIFF) an eine Buchung hängen – über das Feld **„Beleg"** im Buchungsformular. Nützlich z. B. für:
+
+- Buchhaltung, die Einnahmen/Ausgaben direkt bucht statt über den Eingangsrechnungs-Import
+- Darlehenskontoauszug oder Zinsbescheinigung bei Abschlussbuchungen
+- eigene Berechnungsnotizen (z. B. Aufstellung der gefahrenen Kilometer, Ermittlung des Eigenverbrauchs, Berechnung des gewerblichen Stromkosten-Anteils) – zur späteren Nachvollziehbarkeit
+
+Bei einer **Splitbuchung** gilt der hochgeladene Beleg für die gesamte Buchung (alle Positionen gemeinsam), da er fachlich einem einzigen Vorgang entspricht.
+
+**Bereits gespeicherte Buchung bearbeiten:** Beim Öffnen einer Buchung zum Bearbeiten (innerhalb des 5-Minuten-Fensters, siehe unten) lässt sich ein vorhandener Beleg ansehen (Klick auf den Dateinamen) oder mit **„✕"** entfernen. Ist die Buchung bereits festgeschrieben (`immutable`), kann kein Beleg mehr angehängt oder entfernt werden – GoBD-Buchungen sind unveränderlich.
+
 ---
 
 ## Schnellbuchungen
