@@ -12,14 +12,16 @@ Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalend
 
 | Datei | Inhalt |
 |-------|--------|
-| `journal.csv` | Alle Buchungen mit Belegnummer, Datum, Betrag, USt, Kategorie |
-| `rechnungen.csv` | Alle Rechnungen |
+| `index.xml` | GDPdU-Beschreibungsdatei: listet alle enthaltenen CSVs mit Struktur und Datensatzanzahl |
+| `journal.csv` | Alle Buchungen mit Belegnummer, Datum, Betrag, USt, Kategorie, Konto, Signatur |
+| `tagesabschluesse.csv` | Kassenabschlüsse |
+| `kategorien.csv` | Kategorie-Stammdaten (Konten, EÜR-Zeile, USt-Satz) |
 | `kunden.csv` | Kundenstammdaten |
 | `lieferanten.csv` | Lieferantenstammdaten |
-| `tagesabschluesse.csv` | Kassenabschlüsse |
+| `integritaetspruefung.csv` | SHA-256-Signaturprüfung aller Journaleinträge und Tagesabschlüsse |
 | `belege.csv` | Index aller angehängten Belege mit SHA256-Prüfsumme |
 | `belege/` | Die zugehörigen Dateien: Eingangsbelege (PDF/A wenn verfügbar, sonst Original) sowie die archivierten Original-PDFs eigener Ausgangsrechnungen |
-| `prüfbericht.pdf` | Übersicht mit Summen und Validierungsergebnis |
+| `gobd_pruefbericht.pdf` | Übersicht mit Summen und Validierungsergebnis |
 
 **Verwendung:** Für Steuerberater, Betriebsprüfung oder eigene Archivierung. Jährlich exportieren und sicher aufbewahren (GoBD: 10 Jahre Aufbewahrungspflicht).
 
