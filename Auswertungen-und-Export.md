@@ -18,7 +18,7 @@ Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalend
 | `lieferanten.csv` | Lieferantenstammdaten |
 | `tagesabschluesse.csv` | Kassenabschlüsse |
 | `belege.csv` | Index aller angehängten Belege mit SHA256-Prüfsumme |
-| `belege/` | Die zugehörigen Dateien (PDF/A wenn verfügbar, sonst Original) |
+| `belege/` | Die zugehörigen Dateien: Eingangsbelege (PDF/A wenn verfügbar, sonst Original) sowie die archivierten Original-PDFs eigener Ausgangsrechnungen |
 | `prüfbericht.pdf` | Übersicht mit Summen und Validierungsergebnis |
 
 **Verwendung:** Für Steuerberater, Betriebsprüfung oder eigene Archivierung. Jährlich exportieren und sicher aufbewahren (GoBD: 10 Jahre Aufbewahrungspflicht).
@@ -594,11 +594,11 @@ Der Export bietet zusätzlich die Option **„Belege mitexportieren"** (Checkbox
 | Datei im ZIP | Inhalt |
 |---|---|
 | `EXTF_Buchungsstapel.csv` | Die Buchungszeilen wie oben, inkl. Beleglink-Spalte |
-| `Belege/` | Die zu den exportierten Buchungen gehörenden Belegdateien (PDF, JPG …) |
+| *(restliche Dateien)* | Die zu den exportierten Buchungen gehörenden Belegdateien (PDF, JPG …), flach im ZIP-Root neben der CSV – **kein** Unterordner. DATEV lehnt ZIP-Archive mit Ordnern beim Belegtransfer (Unternehmen online) ab ("Ungültiges Zip-Archiv: Ordner im Zip-Archiv sind nicht erlaubt", Issue #306) |
 
-**Verknüpfung Beleg ↔ Buchung:** DATEV verknüpft Belegbilder nicht über den Dateinamen, sondern über den **Beleglink** (Spalte 20 / „Spalte T" im EXTF-Format) – eine eindeutige ID, die pro Buchungszeile in der CSV mitgegeben wird. RechnungsFee vergibt hier die interne Belegnummer und benennt die zugehörige Datei im `Belege/`-Ordner entsprechend – der Dateiname selbst ist für DATEV nicht relevant, nur der Beleglink-Wert in der CSV zählt.
+**Verknüpfung Beleg ↔ Buchung:** DATEV verknüpft Belegbilder nicht über den Dateinamen, sondern über den **Beleglink** (Spalte 20 / „Spalte T" im EXTF-Format) – eine eindeutige ID, die pro Buchungszeile in der CSV mitgegeben wird. RechnungsFee vergibt hier die interne Belegnummer und benennt die zugehörige Datei entsprechend – der Dateiname selbst ist für DATEV nicht relevant, nur der Beleglink-Wert in der CSV zählt.
 
-Nur Buchungen mit **tatsächlich angehängtem Beleg** (Eingangsrechnung, hochgeladener Kassenbon o. ä.) erhalten eine Datei im `Belege/`-Ordner; die Beleglink-Spalte bleibt bei Buchungen ohne Beleg leer.
+Buchungen mit **tatsächlich angehängtem Beleg** (Eingangsrechnung, hochgeladener Kassenbon o. ä.) erhalten eine Datei; bei **Ausgangsrechnungen** wird zusätzlich das archivierte Original-PDF der Rechnung mitexportiert (dasselbe PDF, das beim ersten Drucken/Mailen abgelegt wurde). Die Beleglink-Spalte bleibt nur bei Buchungen ohne jeglichen Beleg leer.
 
 Ohne die Checkbox wird weiterhin die reine CSV-Datei heruntergeladen (ohne ZIP, ohne Beleglink-Auswertung durch DATEV nötig).
 
