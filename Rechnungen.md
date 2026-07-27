@@ -71,6 +71,32 @@ Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orang
 
 ---
 
+## Reverse Charge – innergemeinschaftliche Dienstleistungen (§13b UStG)
+
+Erbringst du eine Dienstleistung an einen Unternehmer in einem anderen EU-Land (z. B. Beratung, Webdesign, Software für einen Kunden in Polen), verlagert sich der Ort der Leistung nach §3a Abs. 2 UStG zum Kunden. Die Rechnung wird dann **ohne deutsche USt** gestellt – der Kunde schuldet die Steuer in seinem Land selbst (Reverse Charge).
+
+**Automatische Erkennung:** Beim Anlegen einer Ausgangsrechnung schlägt RechnungsFee „Reverse Charge" vor, wenn alle drei Bedingungen erfüllt sind:
+- Du hast eine USt-IdNr. hinterlegt (**Stammdaten → Unternehmen → Steuer & Recht**) und bist kein Kleinunternehmer
+- Der gewählte Kunde hat eine USt-IdNr. hinterlegt
+- Das Land des Kunden ist ein EU-Land außer Deutschland
+
+Die Checkbox lässt sich jederzeit manuell an- oder abwählen – der automatische Vorschlag überschreibt eine bereits getroffene manuelle Wahl nicht mehr.
+
+**Was passiert bei aktiviertem Reverse Charge:**
+- Alle Positionen werden mit **0 % USt** berechnet (Rechnungsbetrag = Nettobetrag)
+- Auf dem PDF erscheint der Pflichthinweis „Steuerschuldnerschaft des Leistungsempfängers (§13b UStG)" – an derselben Stelle wie der Kleinunternehmer- bzw. §25a-Hinweis, direkt unter der Summe
+- Beim Verbuchen der Zahlung (manuell oder per Bank-Import) wird der Umsatz automatisch korrekt in der **Zusammenfassenden Meldung** (Kennzeichen „D") erfasst und bleibt in der EÜR ergebnisneutral
+
+> **Nur Dienstleistungen:** Dieser Mechanismus gilt ausschließlich für Dienstleistungen. Für Warenlieferungen an EU-Unternehmer (innergemeinschaftliche Lieferung, §4 Nr. 1b UStG) gelten andere Voraussetzungen (u. a. Gelangensbestätigung) – das ist ein separates Thema.
+>
+> **Nicht für die Schweiz:** Die Schweiz ist kein EU-Mitglied. Rechnungen an Schweizer Kunden lösen aktuell keine automatische Sonderbehandlung aus.
+
+### Land-Auswahl bei Kunden, Lieferanten und Unternehmen
+
+Das Land-Feld ist bei Kunden, Lieferanten und im eigenen Unternehmensprofil ein Dropdown mit allen EU-Ländern und der Schweiz (vorher Freitext). Auf Rechnungen und Lieferscheinen erscheint das Land in der Adresse weiterhin nur, wenn es **nicht Deutschland** ist – die Vorauswahl „Deutschland" ändert am gewohnten Rechnungsbild für inländische Kunden nichts.
+
+---
+
 ## Einmalkunden (ohne Stammdaten)
 
 Nicht jeder Kunde braucht einen eigenen Stammdatensatz. Für Gelegenheitsaufträge reicht ein Name – optional mit vollständiger Adresse für den PDF-Adressblock.

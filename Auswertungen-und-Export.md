@@ -494,7 +494,7 @@ RechnungsFee zeigt automatisch einen **Hinweis im Dashboard**, sobald eine Meldu
 | Kennzeichen | Bedeutung |
 |-------------|-----------|
 | **L** | Innergemeinschaftliche Lieferung (steuerfreie Warenlieferung an EU-Unternehmer mit gültiger USt-IdNr.) |
-| **D** | Innergemeinschaftliche Dienstleistung nach §13b Abs. 1 UStG (z.B. Google Ads, AWS aus EU) |
+| **D** | Innergemeinschaftliche Dienstleistung nach §13b Abs. 1 UStG – sowohl **eingekaufte** Dienstleistungen aus dem EU-Ausland (z. B. Google Ads, AWS) als auch **eigene, verkaufte** Dienstleistungen an EU-Geschäftskunden (→ [Reverse Charge bei Ausgangsrechnungen](Rechnungen#reverse-charge--innergemeinschaftliche-dienstleistungen-13b-ustg)) |
 
 RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land**.
 
