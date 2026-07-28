@@ -87,13 +87,34 @@ Die Checkbox lässt sich jederzeit manuell an- oder abwählen – der automatisc
 - Auf dem PDF erscheint der Pflichthinweis „Steuerschuldnerschaft des Leistungsempfängers (§13b UStG)" – an derselben Stelle wie der Kleinunternehmer- bzw. §25a-Hinweis, direkt unter der Summe
 - Beim Verbuchen der Zahlung (manuell oder per Bank-Import) wird der Umsatz automatisch korrekt in der **Zusammenfassenden Meldung** (Kennzeichen „D") erfasst und bleibt in der EÜR ergebnisneutral
 
-> **Nur Dienstleistungen:** Dieser Mechanismus gilt ausschließlich für Dienstleistungen. Für Warenlieferungen an EU-Unternehmer (innergemeinschaftliche Lieferung, §4 Nr. 1b UStG) gelten andere Voraussetzungen (u. a. Gelangensbestätigung) – das ist ein separates Thema.
+> **Nur Dienstleistungen:** Dieser Mechanismus gilt ausschließlich für Dienstleistungen. Für Warenlieferungen an EU-Unternehmer gilt die **innergemeinschaftliche Lieferung** (§4 Nr. 1b UStG, siehe nächster Abschnitt) mit anderen Voraussetzungen.
 >
 > **Nicht für die Schweiz:** Die Schweiz ist kein EU-Mitglied. Rechnungen an Schweizer Kunden lösen aktuell keine automatische Sonderbehandlung aus.
+
+## Innergemeinschaftliche Lieferung (§4 Nr. 1b UStG)
+
+Lieferst du Ware an einen Unternehmer in einem anderen EU-Land (z. B. Handelsware für einen Kunden in Frankreich), ist diese Lieferung nach §4 Nr. 1b i. V. m. §6a UStG **steuerfrei** – die Rechnung wird ohne USt gestellt.
+
+**Automatische Erkennung:** Beim Anlegen einer Ausgangsrechnung schlägt RechnungsFee die Checkbox vor, wenn die gleichen drei Bedingungen wie bei Reverse Charge erfüllt sind (eigene USt-IdNr. + kein Kleinunternehmer, Kunde hat USt-IdNr., Kunde-Land ist EU außer Deutschland) **und** die Positionen anhand ihres Artikel-Typs als Ware erkannt werden. Genau wie bei Reverse Charge lässt sich die Checkbox jederzeit manuell an-/abwählen, ohne dass der automatische Vorschlag eine bereits getroffene Wahl überschreibt.
+
+Die beiden Checkboxen (Reverse Charge / ig. Lieferung) schließen sich **gegenseitig aus** – aktivierst du die eine, wird die andere automatisch deaktiviert.
+
+**Was passiert bei aktivierter ig. Lieferung:**
+- Alle Positionen werden mit **0 % USt** berechnet (Rechnungsbetrag = Nettobetrag)
+- Auf dem PDF erscheint der Pflichthinweis „Steuerfreie innergemeinschaftliche Lieferung (§4 Nr. 1b i. V. m. §6a UStG)"
+- Beim Verbuchen der Zahlung wird die Kategorie „Innergemeinschaftliche Lieferungen" gebucht (statt der generischen Betriebseinnahmen-Kategorie), damit der Umsatz korrekt in **EÜR Zeile 16** (steuerfreie Betriebseinnahmen) und in der **Zusammenfassenden Meldung** (Kennzeichen „L") landet
+
+> **Mischrechnungen (Ware + Dienstleistung):** RechnungsFee bildet die Steuerbehandlung pro Rechnung ab, nicht pro Position. Enthält eine Rechnung an denselben EU-Kunden sowohl Ware als auch Dienstleistungen, zeigt das Formular eine Warnung – bitte in diesem Fall **zwei getrennte Rechnungen** erstellen (eine mit ig. Lieferung, eine mit Reverse Charge).
+
+> **Gelangensbestätigung:** Voraussetzung für die Steuerbefreiung ist ein Nachweis, dass die Ware tatsächlich ins EU-Ausland transportiert wurde (z. B. Bestätigung des Abnehmers, Spediteurbescheinigung, Tracking-Nachweis, §17a UStDV). RechnungsFee fragt diesen Nachweis **bewusst nicht** als Checkbox im Formular ab: Bei Rechnungsstellung liegt er in der Praxis meist noch gar nicht vor, weil die Lieferung oft erst danach erfolgt – und die Rechnung ist zu dem Zeitpunkt häufig schon GoBD-unveränderlich, sodass eine nachträgliche Korrektur ohnehin nicht möglich wäre. Organisiere und archiviere die Gelangensbestätigung stattdessen außerhalb von RechnungsFee (z. B. als Anhang beim Kundenbeleg) und bewahre sie mit den übrigen Geschäftsunterlagen auf.
 
 ### Land-Auswahl bei Kunden, Lieferanten und Unternehmen
 
 Das Land-Feld ist bei Kunden, Lieferanten und im eigenen Unternehmensprofil ein Dropdown mit allen EU-Ländern und der Schweiz (vorher Freitext). Auf Rechnungen und Lieferscheinen erscheint das Land in der Adresse weiterhin nur, wenn es **nicht Deutschland** ist – die Vorauswahl „Deutschland" ändert am gewohnten Rechnungsbild für inländische Kunden nichts.
+
+### Wann die Checkboxen überhaupt sichtbar sind
+
+Die Checkboxen für Reverse Charge und ig. Lieferung werden nur eingeblendet, wenn Kunde und eigenes Unternehmen die oben genannten Voraussetzungen erfüllen (beidseitig USt-IdNr., Kunde in EU-Land ≠ Deutschland). Bei allen anderen Rechnungen bleiben sie ausgeblendet, damit das Formular für rein inländisches Geschäft aufgeräumt bleibt.
 
 ---
 
