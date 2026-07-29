@@ -89,7 +89,7 @@ Die Checkbox lässt sich jederzeit manuell an- oder abwählen – der automatisc
 
 > **Nur Dienstleistungen:** Dieser Mechanismus gilt ausschließlich für Dienstleistungen. Für Warenlieferungen an EU-Unternehmer gilt die **innergemeinschaftliche Lieferung** (§4 Nr. 1b UStG, siehe nächster Abschnitt) mit anderen Voraussetzungen.
 >
-> **Nicht für die Schweiz:** Die Schweiz ist kein EU-Mitglied. Rechnungen an Schweizer Kunden lösen aktuell keine automatische Sonderbehandlung aus.
+> **Nicht für Drittländer:** Schweiz und Vereinigtes Königreich sind keine EU-Mitglieder. Für Dienstleistungen an Unternehmer dort gilt die **Drittland-Dienstleistung** (§3a Abs. 2 UStG, siehe unten) mit eigener Erkennung.
 
 ## Innergemeinschaftliche Lieferung (§4 Nr. 1b UStG)
 
@@ -108,13 +108,36 @@ Die beiden Checkboxen (Reverse Charge / ig. Lieferung) schließen sich **gegense
 
 > **Gelangensbestätigung:** Voraussetzung für die Steuerbefreiung ist ein Nachweis, dass die Ware tatsächlich ins EU-Ausland transportiert wurde (z. B. Bestätigung des Abnehmers, Spediteurbescheinigung, Tracking-Nachweis, §17a UStDV). RechnungsFee fragt diesen Nachweis **bewusst nicht** als Checkbox im Formular ab: Bei Rechnungsstellung liegt er in der Praxis meist noch gar nicht vor, weil die Lieferung oft erst danach erfolgt – und die Rechnung ist zu dem Zeitpunkt häufig schon GoBD-unveränderlich, sodass eine nachträgliche Korrektur ohnehin nicht möglich wäre. Organisiere und archiviere die Gelangensbestätigung stattdessen außerhalb von RechnungsFee (z. B. als Anhang beim Kundenbeleg) und bewahre sie mit den übrigen Geschäftsunterlagen auf.
 
+## Drittland-Dienstleistung (§3a Abs. 2 UStG)
+
+Erbringst du eine Dienstleistung an einen Unternehmer außerhalb der EU (z. B. Schweiz, Großbritannien, USA), verlagert sich der Ort der Leistung nach §3a Abs. 2 UStG ebenfalls zum Kunden – **unabhängig davon, ob der Kunde in der EU oder im Drittland sitzt**. Der Umsatz ist in Deutschland **nicht steuerbar**, die Rechnung wird ohne USt gestellt.
+
+**Unterschied zum EU-Reverse-Charge-Fall:**
+- **Keine Zusammenfassende Meldung** – die ZM ist ausschließlich für EU-Umsätze vorgeschrieben (§18a UStG)
+- **Keine USt-IdNr./VIES-Prüfung möglich** – Drittländer sind nicht im VIES-System. Stattdessen genügt eine im Kundenstamm hinterlegte **Steuer-/Unternehmens-ID** (z. B. Schweizer UID `CHE-xxx.xxx.xxx MWST`, UK-VAT-Nr.) als Nachweis, dass der Kunde Unternehmer ist
+
+**Automatische Erkennung:** Beim Anlegen einer Ausgangsrechnung schlägt RechnungsFee die Checkbox vor, wenn:
+- Du kein Kleinunternehmer bist
+- Der Kunde eine Steuer-/Unternehmens-ID (Ausland) hinterlegt hat
+- Das Land des Kunden weder Deutschland noch ein EU-Land ist
+- Die Positionen anhand ihres Artikel-Typs als Dienstleistung erkannt werden
+
+Die Checkbox lässt sich jederzeit manuell an- oder abwählen. Sie schließt sich mit Reverse Charge und ig. Lieferung gegenseitig aus – aktivierst du eine der drei Checkboxen, werden die anderen beiden automatisch deaktiviert.
+
+**Was passiert bei aktivierter Drittland-Dienstleistung:**
+- Alle Positionen werden mit **0 % USt** berechnet (Rechnungsbetrag = Nettobetrag)
+- Auf dem PDF erscheint der Hinweis „Nicht steuerbar in Deutschland – Leistungsort im Drittland (§3a Abs. 2 UStG)"
+- Beim Verbuchen der Zahlung wird die Kategorie „Nicht steuerbare Auslandsumsätze (Drittland)" gebucht (Konto SKR03 8338 / SKR04 4338), damit der Umsatz korrekt in **EÜR Zeile 16** landet und aus der UStVA/ZM heraussgehalten wird
+
+> **Nur Dienstleistungen:** Genau wie beim EU-Fall gilt dieser Mechanismus ausschließlich für Dienstleistungen. Für **Warenlieferungen** ins Drittland (Ausfuhrlieferung, §4 Nr. 1a i. V. m. §6 UStG) gibt es aktuell noch keine automatische Sonderbehandlung – das ist ein separates, noch nicht umgesetztes Thema (Issue #323). Enthält eine Rechnung an einen Drittland-Kunden eine Warenposition, wird für diese Position weiterhin die normale USt berechnet; bitte die steuerliche Behandlung in diesem Fall manuell prüfen.
+
 ### Land-Auswahl bei Kunden, Lieferanten und Unternehmen
 
-Das Land-Feld ist bei Kunden, Lieferanten und im eigenen Unternehmensprofil ein Dropdown mit allen EU-Ländern und der Schweiz (vorher Freitext). Auf Rechnungen und Lieferscheinen erscheint das Land in der Adresse weiterhin nur, wenn es **nicht Deutschland** ist – die Vorauswahl „Deutschland" ändert am gewohnten Rechnungsbild für inländische Kunden nichts.
+Das Land-Feld ist bei Kunden, Lieferanten und im eigenen Unternehmensprofil ein Dropdown mit allen EU-Ländern, der Schweiz und dem Vereinigten Königreich (vorher Freitext). Auf Rechnungen und Lieferscheinen erscheint das Land in der Adresse weiterhin nur, wenn es **nicht Deutschland** ist – die Vorauswahl „Deutschland" ändert am gewohnten Rechnungsbild für inländische Kunden nichts.
 
 ### Wann die Checkboxen überhaupt sichtbar sind
 
-Die Checkboxen für Reverse Charge und ig. Lieferung werden nur eingeblendet, wenn Kunde und eigenes Unternehmen die oben genannten Voraussetzungen erfüllen (beidseitig USt-IdNr., Kunde in EU-Land ≠ Deutschland). Bei allen anderen Rechnungen bleiben sie ausgeblendet, damit das Formular für rein inländisches Geschäft aufgeräumt bleibt.
+Die Checkboxen für Reverse Charge, ig. Lieferung und Drittland-Dienstleistung werden nur eingeblendet, wenn Kunde und eigenes Unternehmen die jeweiligen Voraussetzungen erfüllen. Bei allen anderen Rechnungen bleiben sie ausgeblendet, damit das Formular für rein inländisches Geschäft aufgeräumt bleibt.
 
 ---
 
