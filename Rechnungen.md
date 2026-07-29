@@ -122,14 +122,38 @@ Erbringst du eine Dienstleistung an einen Unternehmer außerhalb der EU (z. B. S
 - Das Land des Kunden weder Deutschland noch ein EU-Land ist
 - Die Positionen anhand ihres Artikel-Typs als Dienstleistung erkannt werden
 
-Die Checkbox lässt sich jederzeit manuell an- oder abwählen. Sie schließt sich mit Reverse Charge und ig. Lieferung gegenseitig aus – aktivierst du eine der drei Checkboxen, werden die anderen beiden automatisch deaktiviert.
+Die Checkbox lässt sich jederzeit manuell an- oder abwählen. Sie schließt sich mit Reverse Charge, ig. Lieferung und Ausfuhrlieferung gegenseitig aus – aktivierst du eine der vier Checkboxen, werden die anderen drei automatisch deaktiviert.
 
 **Was passiert bei aktivierter Drittland-Dienstleistung:**
 - Alle Positionen werden mit **0 % USt** berechnet (Rechnungsbetrag = Nettobetrag)
 - Auf dem PDF erscheint der Hinweis „Nicht steuerbar in Deutschland – Leistungsort im Drittland (§3a Abs. 2 UStG)"
 - Beim Verbuchen der Zahlung wird die Kategorie „Nicht steuerbare Auslandsumsätze (Drittland)" gebucht (Konto SKR03 8338 / SKR04 4338), damit der Umsatz korrekt in **EÜR Zeile 16** landet und aus der UStVA/ZM heraussgehalten wird
 
-> **Nur Dienstleistungen:** Genau wie beim EU-Fall gilt dieser Mechanismus ausschließlich für Dienstleistungen. Für **Warenlieferungen** ins Drittland (Ausfuhrlieferung, §4 Nr. 1a i. V. m. §6 UStG) gibt es aktuell noch keine automatische Sonderbehandlung – das ist ein separates, noch nicht umgesetztes Thema (Issue #323). Enthält eine Rechnung an einen Drittland-Kunden eine Warenposition, wird für diese Position weiterhin die normale USt berechnet; bitte die steuerliche Behandlung in diesem Fall manuell prüfen.
+> **Nur Dienstleistungen:** Genau wie beim EU-Fall gilt dieser Mechanismus ausschließlich für Dienstleistungen. Für **Warenlieferungen** ins Drittland gilt stattdessen die **Ausfuhrlieferung** (§4 Nr. 1a i. V. m. §6 UStG, siehe nächster Abschnitt) mit eigener Erkennung.
+
+## Ausfuhrlieferung (§4 Nr. 1a i. V. m. §6 UStG)
+
+Lieferst du Ware an einen Kunden außerhalb der EU (z. B. Handelsware für einen Kunden in der Schweiz), ist diese Lieferung nach §4 Nr. 1a i. V. m. §6 UStG **steuerfrei** – die Rechnung wird ohne USt gestellt.
+
+**Wichtiger Unterschied zur ig. Lieferung (EU) und zur Drittland-Dienstleistung:** Der Kunde muss **kein Unternehmer** sein. Auch Privatkunden im Drittland können steuerfrei beliefert werden – Voraussetzung ist ein **Ausfuhrnachweis** (Zollanmeldung/Ausgangsvermerk), keine Steuer-/Unternehmens-ID.
+
+**Automatische Erkennung:** Beim Anlegen einer Ausgangsrechnung schlägt RechnungsFee die Checkbox vor, wenn:
+- Du kein Kleinunternehmer bist
+- Das Land des Kunden weder Deutschland noch ein EU-Land ist
+- Die Positionen anhand ihres Artikel-Typs als Ware erkannt werden
+
+Die Checkbox lässt sich jederzeit manuell an- oder abwählen. Sie schließt sich mit Reverse Charge, ig. Lieferung und Drittland-Dienstleistung gegenseitig aus.
+
+**Was passiert bei aktivierter Ausfuhrlieferung:**
+- Alle Positionen werden mit **0 % USt** berechnet (Rechnungsbetrag = Nettobetrag)
+- Auf dem PDF erscheint der Hinweis „Steuerfreie Ausfuhrlieferung (§4 Nr. 1a i. V. m. §6 UStG)"
+- Beim Verbuchen der Zahlung wird die Kategorie „Steuerfreie Ausfuhrlieferungen (Drittland)" gebucht (Konto SKR03 8120 / SKR04 4120), damit der Umsatz korrekt in **EÜR Zeile 16** landet
+
+> **Nur Waren:** Dieser Mechanismus gilt ausschließlich für Warenlieferungen. Für Dienstleistungen ins Drittland gilt die **Drittland-Dienstleistung** (§3a Abs. 2 UStG, siehe vorheriger Abschnitt).
+>
+> **Ausfuhrnachweis:** RechnungsFee fragt den Ausfuhrnachweis bewusst nicht als Checkbox im Formular ab – aus demselben Grund wie bei der Gelangensbestätigung (liegt bei Rechnungsstellung typischerweise noch nicht vor, Rechnung ist danach oft schon GoBD-unveränderlich). Organisiere und archiviere den Nachweis außerhalb von RechnungsFee.
+
+Bei einem Drittland-Kunden mit hinterlegter Steuer-/Unternehmens-ID können **beide** Checkboxen (Drittland-Dienstleistung und Ausfuhrlieferung) gleichzeitig zur Auswahl stehen – welche zutrifft, hängt davon ab, ob die Rechnung Ware oder eine Dienstleistung enthält.
 
 ### Land-Auswahl bei Kunden, Lieferanten und Unternehmen
 
@@ -137,7 +161,7 @@ Das Land-Feld ist bei Kunden, Lieferanten und im eigenen Unternehmensprofil ein 
 
 ### Wann die Checkboxen überhaupt sichtbar sind
 
-Die Checkboxen für Reverse Charge, ig. Lieferung und Drittland-Dienstleistung werden nur eingeblendet, wenn Kunde und eigenes Unternehmen die jeweiligen Voraussetzungen erfüllen. Bei allen anderen Rechnungen bleiben sie ausgeblendet, damit das Formular für rein inländisches Geschäft aufgeräumt bleibt.
+Die Checkboxen für Reverse Charge, ig. Lieferung, Drittland-Dienstleistung und Ausfuhrlieferung werden nur eingeblendet, wenn Kunde und eigenes Unternehmen die jeweiligen Voraussetzungen erfüllen. Bei allen anderen Rechnungen bleiben sie ausgeblendet, damit das Formular für rein inländisches Geschäft aufgeräumt bleibt.
 
 ---
 
