@@ -220,6 +220,17 @@ Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen, Proforma-Rech
 4. Ist der Lieferant nicht im Stamm (Freitext-Modus), erscheint ein optionales Adressfeld inkl. **Land-Auswahl** – wichtig für die richtige Kategorie bei Auslandslieferanten
 5. Ohne Kategorie an den Positionen: wird spätestens beim **Bezahlen** zugewiesen
 
+### Wareneinkäufe aus der EU
+
+Für Warenlieferungen von Lieferanten aus anderen EU-Ländern kommt es auf die USt-IdNr des Verkäufers an:
+
+| Kategorie | Wann? | Vorsteuer |
+|---|---|---|
+| **Wareneinkauf EU** | Verkäufer hat eine gültige USt-IdNr (innergemeinschaftlicher Erwerb, §1a UStG) | 100 % abziehbar (Reverse Charge) |
+| **Wareneinkauf EU (ohne USt-IdNr)** | Verkäufer hat keine USt-IdNr (z. B. EU-Kleinunternehmer-Äquivalent, Privatperson) – Rechnung enthält ausländische USt | nicht abziehbar |
+
+Sitzt der Lieferant in der EU und ist noch eine unspezifische Kategorie gewählt, zeigt RechnungsFee einen Hinweis. Ist im Lieferantenstamm keine USt-IdNr hinterlegt, weist der Hinweis direkt auf „Wareneinkauf EU (ohne USt-IdNr)" hin statt auf die reguläre EU-Kategorie.
+
 ### Drittland-Einkäufe (Alibaba, Amazon/Ebay, DHL-Zoll)
 
 Für Wareneinkäufe aus Nicht-EU-Ländern (z. B. China) gibt es eigene Kategorien, je nachdem ob die Rechnung bereits USt ausweist:
