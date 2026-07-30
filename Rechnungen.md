@@ -235,6 +235,18 @@ Für Wareneinkäufe aus Nicht-EU-Ländern (z. B. China) gibt es eigene Kategorie
 
 Sitzt der Lieferant außerhalb der EU und ist noch eine der unspezifischen Wareneinkauf-Kategorien gewählt, zeigt RechnungsFee einen Hinweis auf die passendere Drittland-Kategorie. Werden „Zoll / Einfuhrabgaben" bzw. „Einfuhrumsatzsteuer" zusammen mit einer anderen Kategorie beim gleichen USt-Satz auf derselben Rechnung verwendet, warnt RechnungsFee zusätzlich – diese Kombination würde beim Bezahlen sonst in einer Buchung zusammengefasst.
 
+### Dienstleistungen aus dem Ausland einkaufen (Reverse Charge)
+
+Kaufst du eine Dienstleistung von einem ausländischen Anbieter (z. B. Google Ads, AWS, Beratung, aber auch Software-Abos wie Anthropic/Claude oder OpenAI), verlagert sich die Steuerschuld nach §13b UStG zu dir: Die Rechnung kommt **ohne USt**, du schuldest sie selbst und ziehst sie gleichzeitig als Vorsteuer ab (Rechnungsbetrag = Nettobetrag, USt wird von RechnungsFee automatisch draufgerechnet).
+
+| Kategorie | Wann? |
+|---|---|
+| **EU-Dienstleistungen (§13b Abs. 1)** | Anbieter in einem anderen EU-Land ansässig |
+| **Drittland-Dienstleistungen (§13b Abs. 1)** | Anbieter außerhalb der EU ansässig (z. B. USA) |
+| **Bauleistungen / §13b Abs. 2** | Bauleistungen, Gebäudereinigung, Sicherheitsdienste, Metalllieferungen – auch von inländischen Anbietern |
+
+Die drei Kategorien unterscheiden sich nur im hinterlegten DATEV-Sachkonto (für den Export) – die UStVA-Kennziffern (46/47 bzw. 84/85, Vorsteuer 67) und der Rechenweg sind identisch. Bei „EU-Dienstleistungen" und „Drittland-Dienstleistungen" entscheidet also nur der Sitz des Anbieters, welche der beiden Kategorien richtig ist.
+
 ---
 
 ## Rechnung importieren (PDF / ZUGFeRD / XRechnung / Scan)
