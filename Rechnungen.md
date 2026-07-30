@@ -190,7 +190,7 @@ Sobald du im Freitext-Modus einen Namen eingegeben hast, erscheinen darunter die
 | Hausnummer | Hausnummer (Pflichtfeld wenn Straße befüllt) |
 | PLZ | Postleitzahl |
 | Ort | Ortsname |
-| Land | 2-stelliger ISO-Code, z. B. `DE`, `AT`, `CH` (Standard: `DE`) |
+| Land | Dropdown mit Ländernamen (EU-Staaten, Schweiz, Vereinigtes Königreich, China) – Standard: Deutschland |
 
 Alle Adressfelder sind optional. Ohne Adresse erscheint auf dem PDF nur der Name – wie bisher.
 
@@ -216,7 +216,24 @@ Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen, Proforma-Rech
 
 1. **Rechnungen → Eingang → „+ Neu"** (manuell) oder **„Importieren"** (aus PDF/XML)
 2. Lieferant wählen, Betrag und Positionen eingeben
-3. Kategorie: wird beim **Bezahlen** zugewiesen (nicht beim Anlegen)
+3. Optional: jeder Position direkt eine **Kategorie** zuweisen (Spalte „Konto") – der USt-Satz wird dabei automatisch aus der Kategorie übernommen. Haben mehrere Positionen unterschiedliche Kategorien, schlägt RechnungsFee beim Bezahlen automatisch eine Splitbuchung vor, damit keine Kategorie verloren geht.
+4. Ist der Lieferant nicht im Stamm (Freitext-Modus), erscheint ein optionales Adressfeld inkl. **Land-Auswahl** – wichtig für die richtige Kategorie bei Auslandslieferanten
+5. Ohne Kategorie an den Positionen: wird spätestens beim **Bezahlen** zugewiesen
+
+### Drittland-Einkäufe (Alibaba, Amazon/Ebay, DHL-Zoll)
+
+Für Wareneinkäufe aus Nicht-EU-Ländern (z. B. China) gibt es eigene Kategorien, je nachdem ob die Rechnung bereits USt ausweist:
+
+| Kategorie | Wann? | Vorsteuer |
+|---|---|---|
+| **Wareneinkauf Drittland (USt bereits in Rechnung)** | Marktplatz-Bestellung (Amazon/Ebay), Rechnung zeigt schon 19 % USt (IOSS-Verfahren) | 100 % abziehbar |
+| **Wareneinkauf Drittland (ohne USt)** | Direktimport (z. B. Alibaba), keine USt auf der Rechnung | nicht abziehbar |
+| **Zoll / Einfuhrabgaben** | Zollanteil einer DHL-Nachforderung | nicht abziehbar |
+| **Einfuhrumsatzsteuer (Zoll/DHL)** | EUSt-Anteil einer DHL-Nachforderung | 100 % abziehbar, meldet automatisch KZ 62 in der UStVA |
+
+> **Zoll/DHL gehört auf eine eigene Rechnung.** Der Zoll-Dienstleister (meist DHL) stellt die Einfuhrabgaben immer separat in Rechnung, nie zusammen mit der Warenrechnung des Verkäufers – daher als eigene Eingangsrechnung mit eigenem Lieferanten erfassen, nicht als zusätzliche Position auf der Warenrechnung.
+
+Sitzt der Lieferant außerhalb der EU und ist noch eine der unspezifischen Wareneinkauf-Kategorien gewählt, zeigt RechnungsFee einen Hinweis auf die passendere Drittland-Kategorie. Werden „Zoll / Einfuhrabgaben" bzw. „Einfuhrumsatzsteuer" zusammen mit einer anderen Kategorie beim gleichen USt-Satz auf derselben Rechnung verwendet, warnt RechnungsFee zusätzlich – diese Kombination würde beim Bezahlen sonst in einer Buchung zusammengefasst.
 
 ---
 

@@ -385,6 +385,7 @@ Monatlich oder quartalsweise – abhängig vom Voranmeldungsrhythmus, den du unt
 | **89** | Innergemeinschaftlicher Erwerb | Journal: `ust_sonderfall = ig_erwerb` |
 | **93** | USt aus ig. Erwerb | Auto aus KZ 89 |
 | **61** | Vorsteuer aus ig. Erwerb | = KZ 93 (selbst liquidierend) |
+| **62** | Einfuhrumsatzsteuer (Zoll/DHL) | Journal: `ust_sonderfall = einfuhr_ust` – voller Buchungsbetrag = Vorsteuer |
 | **35** | §13b Bauleistungen (Leistungsempfänger) | Journal: `ust_sonderfall = 13b_abs1` |
 | **36** | §13b EU-Dienstleistungen | Journal: `ust_sonderfall = 13b_abs2` |
 | **66** | Vorsteuer Inland | Journal: `vorsteuer_betrag` (Ausgaben) |
@@ -442,6 +443,7 @@ Nur Kennziffern mit Betrag ≠ 0 werden angezeigt, gruppiert nach Abschnitt:
 | **84/85** | §13b Abs. 2 – andere Leistungen (Bau, Telekommunikation …) |
 | **66** | Vorsteuer aus Rechnungen (§15 Abs. 1 Satz 1 Nr. 1 UStG) |
 | **61** | Vorsteuer aus ig. Erwerb (§15 Abs. 1 Satz 1 Nr. 3 UStG) |
+| **62** | Vorsteuer aus Einfuhrumsatzsteuer (§15 Abs. 1 Satz 1 Nr. 2 UStG) |
 | **67** | Vorsteuer aus §13b-Leistungen (§15 Abs. 1 Satz 1 Nr. 4 UStG) |
 
 ### Jahressteuer & Vorauszahlungsanrechnung
@@ -466,7 +468,7 @@ Wenn innergemeinschaftliche Umsätze oder §13b-Leistungen vorhanden sind (KZ 41
 4. [ELSTER](https://www.elster.de) öffnen → **Umsatzsteuererklärung (USt 2A)** ausfüllen → absenden
 5. Falls Anlage UR angezeigt: diese ebenfalls in ELSTER ausfüllen
 
-> **Hinweis:** Die Jahreserklärung basiert direkt auf den Journalbuchungen (Ist-Versteuerung / Zuflussprinzip). KZ 62 (Einfuhrumsatzsteuer), KZ 50 (unterjähriger §19-Wechsel) und Reiseleistungen §25 sind nicht abgedeckt.
+> **Hinweis:** Die Jahreserklärung basiert direkt auf den Journalbuchungen (Ist-Versteuerung / Zuflussprinzip). KZ 50 (unterjähriger §19-Wechsel) und Reiseleistungen §25 sind nicht abgedeckt.
 
 ---
 
