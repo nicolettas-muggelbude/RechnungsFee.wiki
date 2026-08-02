@@ -190,7 +190,7 @@ Sobald du im Freitext-Modus einen Namen eingegeben hast, erscheinen darunter die
 | Hausnummer | Hausnummer (Pflichtfeld wenn Straße befüllt) |
 | PLZ | Postleitzahl |
 | Ort | Ortsname |
-| Land | 2-stelliger ISO-Code, z. B. `DE`, `AT`, `CH` (Standard: `DE`) |
+| Land | Dropdown mit Ländernamen (EU-Staaten, Schweiz, Vereinigtes Königreich, China) – Standard: Deutschland |
 
 Alle Adressfelder sind optional. Ohne Adresse erscheint auf dem PDF nur der Name – wie bisher.
 
@@ -216,7 +216,47 @@ Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen, Proforma-Rech
 
 1. **Rechnungen → Eingang → „+ Neu"** (manuell) oder **„Importieren"** (aus PDF/XML)
 2. Lieferant wählen, Betrag und Positionen eingeben
-3. Kategorie: wird beim **Bezahlen** zugewiesen (nicht beim Anlegen)
+3. Optional: jeder Position direkt eine **Kategorie** zuweisen (Spalte „Konto") – der USt-Satz wird dabei automatisch aus der Kategorie übernommen. Haben mehrere Positionen unterschiedliche Kategorien, schlägt RechnungsFee beim Bezahlen automatisch eine Splitbuchung vor, damit keine Kategorie verloren geht.
+4. Ist der Lieferant nicht im Stamm (Freitext-Modus), erscheint ein optionales Adressfeld inkl. **Land-Auswahl** – wichtig für die richtige Kategorie bei Auslandslieferanten
+5. Ohne Kategorie an den Positionen: wird spätestens beim **Bezahlen** zugewiesen
+
+### Wareneinkäufe aus der EU
+
+Für Warenlieferungen von Lieferanten aus anderen EU-Ländern kommt es auf die USt-IdNr des Verkäufers an:
+
+| Kategorie | Wann? | Vorsteuer |
+|---|---|---|
+| **Wareneinkauf EU** | Verkäufer hat eine gültige USt-IdNr (innergemeinschaftlicher Erwerb, §1a UStG) | 100 % abziehbar (Reverse Charge) |
+| **Wareneinkauf EU (ohne USt-IdNr)** | Verkäufer hat keine USt-IdNr (z. B. EU-Kleinunternehmer-Äquivalent, Privatperson) – Rechnung enthält ausländische USt | nicht abziehbar |
+
+Sitzt der Lieferant in der EU und ist noch eine unspezifische Kategorie gewählt, zeigt RechnungsFee einen Hinweis. Ist im Lieferantenstamm keine USt-IdNr hinterlegt, weist der Hinweis direkt auf „Wareneinkauf EU (ohne USt-IdNr)" hin statt auf die reguläre EU-Kategorie.
+
+### Drittland-Einkäufe (Alibaba, Amazon/Ebay, DHL-Zoll)
+
+Für Wareneinkäufe aus Nicht-EU-Ländern (z. B. China) gibt es eigene Kategorien, je nachdem ob die Rechnung bereits USt ausweist:
+
+| Kategorie | Wann? | Vorsteuer |
+|---|---|---|
+| **Wareneinkauf Drittland (USt bereits in Rechnung)** | Marktplatz-Bestellung (Amazon/Ebay), Rechnung zeigt schon 19 % USt (IOSS-Verfahren) | 100 % abziehbar |
+| **Wareneinkauf Drittland (ohne USt)** | Direktimport (z. B. Alibaba), keine USt auf der Rechnung | nicht abziehbar |
+| **Zoll / Einfuhrabgaben** | Zollanteil einer DHL-Nachforderung | nicht abziehbar |
+| **Einfuhrumsatzsteuer (Zoll/DHL)** | EUSt-Anteil einer DHL-Nachforderung | 100 % abziehbar, meldet automatisch KZ 62 in der UStVA |
+
+> **Zoll/DHL gehört auf eine eigene Rechnung.** Der Zoll-Dienstleister (meist DHL) stellt die Einfuhrabgaben immer separat in Rechnung, nie zusammen mit der Warenrechnung des Verkäufers – daher als eigene Eingangsrechnung mit eigenem Lieferanten erfassen, nicht als zusätzliche Position auf der Warenrechnung.
+
+Sitzt der Lieferant außerhalb der EU und ist noch eine der unspezifischen Wareneinkauf-Kategorien gewählt, zeigt RechnungsFee einen Hinweis auf die passendere Drittland-Kategorie. Werden „Zoll / Einfuhrabgaben" bzw. „Einfuhrumsatzsteuer" zusammen mit einer anderen Kategorie beim gleichen USt-Satz auf derselben Rechnung verwendet, warnt RechnungsFee zusätzlich – diese Kombination würde beim Bezahlen sonst in einer Buchung zusammengefasst.
+
+### Dienstleistungen aus dem Ausland einkaufen (Reverse Charge)
+
+Kaufst du eine Dienstleistung von einem ausländischen Anbieter (z. B. Google Ads, AWS, Beratung, aber auch Software-Abos wie Anthropic/Claude oder OpenAI), verlagert sich die Steuerschuld nach §13b UStG zu dir: Die Rechnung kommt **ohne USt**, du schuldest sie selbst und ziehst sie gleichzeitig als Vorsteuer ab (Rechnungsbetrag = Nettobetrag, USt wird von RechnungsFee automatisch draufgerechnet).
+
+| Kategorie | Wann? |
+|---|---|
+| **EU-Dienstleistungen (§13b Abs. 1)** | Anbieter in einem anderen EU-Land ansässig |
+| **Drittland-Dienstleistungen (§13b Abs. 1)** | Anbieter außerhalb der EU ansässig (z. B. USA) |
+| **Bauleistungen / §13b Abs. 2** | Bauleistungen, Gebäudereinigung, Sicherheitsdienste, Metalllieferungen – auch von inländischen Anbietern |
+
+Die drei Kategorien unterscheiden sich nur im hinterlegten DATEV-Sachkonto (für den Export) – die UStVA-Kennziffern (46/47 bzw. 84/85, Vorsteuer 67) und der Rechenweg sind identisch. Bei „EU-Dienstleistungen" und „Drittland-Dienstleistungen" entscheidet also nur der Sitz des Anbieters, welche der beiden Kategorien richtig ist.
 
 ---
 
