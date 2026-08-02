@@ -88,11 +88,13 @@ Eine direkt erstellte Proforma zeigt kein Badge.
 
 | Badge | Bedeutung |
 |-------|-----------|
-| **Offen** (blau) | Zahlung noch ausstehend |
-| **14d offen** (amber) | Mehr als 14 Tage offen – Hinweis dass Nachfassen sinnvoll ist |
+| **Offen** (blau) | Zahlung noch ausstehend, weniger als 14 Tage seit dem Proforma-Datum |
+| **Xd offen** (amber, z. B. „25d offen") | Zahlung noch ausstehend, X = Tage seit dem Proforma-Datum – ab 14 Tagen hervorgehoben als Hinweis dass Nachfassen sinnvoll ist |
 | **Abgerechnet** (grün) | Zahlung eingegangen, Rechnung erstellt |
 
 Zeilen mit überfälligem Status sind in der Liste **amber hervorgehoben**.
+
+> Der Schwellenwert (14 Tage) ist rein visuell und aktuell nicht konfigurierbar. Das Label hat **keinen Zusammenhang mit dem Mahnwesen** – dessen Mahnstufen/-fristen betreffen ausschließlich echte Rechnungen, nie Proformas.
 
 ---
 
