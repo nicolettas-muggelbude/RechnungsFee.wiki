@@ -208,6 +208,10 @@ Klick auf **„Als bezahlt markieren"** bucht die Transaktion gegen die gewählt
 
 Im Abgleich-Dialog gibt es unten **„Ohne Rechnungsbezug buchen"** – für Transaktionen die keiner Rechnung entsprechen (Gehalt, Miete, Versicherungen …).
 
+### Zahlung auf eine Mahnung
+
+Steht im Verwendungszweck eine Mahnungsnummer (Format `MHN-YY####`), wird das automatisch erkannt – auch wenn die Mahnung mehrere Rechnungen zusammenfasst. Details dazu unter [Mahnwesen → Zahlungseingänge zuordnen](Mahnwesen#zahlungseingänge-zuordnen).
+
 ---
 
 ## Mischkonten
