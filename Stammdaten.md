@@ -12,7 +12,7 @@ Erreichbar über **Stammdaten → Kunden**.
 | Firmenname / Name | Erscheint auf Rechnungen |
 | Adresse | Für Rechnungsanschrift |
 | E-Mail | Für E-Mail-Versand |
-| USt-ID | Aktiviert automatisch ZUGFeRD/Nettorechnung (B2B); nur für EU-Kunden |
+| USt-IdNr. / Steuernummer | Aktiviert automatisch ZUGFeRD (B2B), sobald Firmenname + Kennung ausgefüllt sind. Bei Kunden in Deutschland und im Drittland akzeptiert das Feld sowohl USt-IdNr. als auch Steuernummer. Bei EU-Kunden (außer Deutschland) ist zwingend eine gültige USt-IdNr. nötig – der Wert fließt unverändert in die Zusammenfassende Meldung für innergemeinschaftliche Lieferungen ein, eine Steuernummer wäre dort ungültig |
 | Steuer-/Unternehmens-ID (Ausland) | Nur bei Drittland-Kunden sichtbar (z. B. Schweiz, GB) – Label passt sich dem Land an (z. B. „Schweizer UID-Nr."). Voraussetzung für die automatische Erkennung der Drittland-Dienstleistung (§3a Abs. 2 UStG) |
 | z. Hd. | Ansprechpartner (erscheint auf Rechnung) |
 | Skonto % / Frist | Kundenspezifischer Skonto – überschreibt den Unternehmens-Standard |
