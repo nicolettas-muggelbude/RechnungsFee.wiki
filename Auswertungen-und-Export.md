@@ -367,7 +367,7 @@ Wie im Journal-Filter: **Jahr**, **Monat** oder frei wählbarer **Zeitraum** (z.
 
 Erreichbar über **Auswertung → UStVA**.
 
-RechnungsFee berechnet alle Voranmeldungs-Kennziffern automatisch aus dem Journal und stellt sie als **Anzeigehilfe** bereit – zum manuellen Eintragen ins [ELSTER-Portal](https://www.elster.de).
+RechnungsFee berechnet alle Voranmeldungs-Kennziffern automatisch und stellt sie als **Anzeigehilfe** bereit – zum manuellen Eintragen ins [ELSTER-Portal](https://www.elster.de). Quelle ist überwiegend das Journal (Zahlungsdatum, Ist-Versteuerung), mit einer Ausnahme: die Vorsteuer aus Eingangsrechnungen läuft ab dem 01.10.2026 nach dem Soll-Prinzip (siehe [Abschnitt unten](#vorsteuerabzug-nach-soll-prinzip-ab-01102026)).
 
 ### Zeitraum wählen
 
@@ -382,17 +382,28 @@ Monatlich oder quartalsweise – abhängig vom Voranmeldungsrhythmus, den du unt
 | **86** | Umsätze 7 % | Journal: `netto_betrag` bei 7 % |
 | **88** | Umsatzsteuer 7 % | Auto aus KZ 86 |
 | **41** | Innergemeinschaftliche Lieferungen (0 %) | Kategorie „Innergemeinschaftliche Lieferung" |
-| **89** | Innergemeinschaftlicher Erwerb | Journal: `ust_sonderfall = ig_erwerb` |
+| **89** | Innergemeinschaftlicher Erwerb | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = ig_erwerb` |
 | **93** | USt aus ig. Erwerb | Auto aus KZ 89 |
 | **61** | Vorsteuer aus ig. Erwerb | = KZ 93 (selbst liquidierend) |
 | **62** | Einfuhrumsatzsteuer (Zoll/DHL) | Journal: `ust_sonderfall = einfuhr_ust` – voller Buchungsbetrag = Vorsteuer |
-| **35** | §13b Bauleistungen (Leistungsempfänger) | Journal: `ust_sonderfall = 13b_abs1` |
-| **36** | §13b EU-Dienstleistungen | Journal: `ust_sonderfall = 13b_abs2` |
-| **66** | Vorsteuer Inland | Journal: `vorsteuer_betrag` (Ausgaben) |
+| **35** | §13b Bauleistungen (Leistungsempfänger) | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = 13b_abs1` |
+| **36** | §13b EU-Dienstleistungen | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = 13b_abs2` |
+| **66** | Vorsteuer Inland | Journal: `vorsteuer_betrag` (Ausgaben) – bei Eingangsrechnungen mit Rechnungsdatum ab 01.10.2026 stattdessen aus dem bei Finalisierung eingefrorenen Vorsteuer-Anspruch |
 
 ### §25a Differenzbesteuerung
 
 Bei Rechnungen mit §25a-Positionen (Gebrauchtwarenhandel) wird die USt nur auf die **Handelsmarge** berechnet. RechnungsFee speichert die Brutto-Marge je Buchung und verwendet sie automatisch für KZ 81/83 – kein manuelles Umrechnen nötig.
+
+### Vorsteuerabzug nach Soll-Prinzip (ab 01.10.2026)
+
+Der Vorsteuerabzug (§15 UStG) ist rechtlich bereits mit Rechnungseingang abzugsfähig – unabhängig vom Zahlungsdatum und unabhängig davon, ob du selbst Ist- oder Soll-versteuerst (das betrifft nur deine eigene USt-Schuld auf Ausgangsumsätze, § 20 UStG). Für **Eingangsrechnungen mit Rechnungsdatum ab dem 01.10.2026** gilt deshalb:
+
+- Die Vorsteuer fließt bereits bei der **Finalisierung** in die UStVA ein (KZ 66/61/62/67, je nach Kategorie), unabhängig davon ob und wann die Rechnung bezahlt wird.
+- Dafür ist ab diesem Datum bereits bei der Finalisierung eine Kategorie nötig (Position oder Hauptkategorie) – vorher genügte das erst bei der Zahlung.
+- Wird die Rechnung später storniert, erscheint die Korrektur im **aktuellen** Voranmeldungszeitraum (Stornodatum), nicht rückwirkend im ursprünglichen Zeitraum (§ 17 Abs. 1 Satz 2 UStG).
+- Die tatsächliche Zahlung bucht wie gewohnt im Journal, hat aber keinen Einfluss mehr auf die UStVA-Vorsteuer – nur noch auf EÜR und Kontostand.
+
+Eingangsrechnungen mit Rechnungsdatum **vor** dem 01.10.2026 sind davon nicht betroffen und laufen unverändert über das Zahlungsdatum. Die **EÜR** ist von dieser Änderung komplett unberührt – sie folgt weiterhin korrekt dem Zufluss-/Abflussprinzip (§ 11 EStG) und bucht Zeile 57 (abziehbare Vorsteuer) wie bisher erst bei tatsächlicher Zahlung.
 
 ### PDF-Export
 
