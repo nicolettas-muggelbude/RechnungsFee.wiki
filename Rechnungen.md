@@ -358,7 +358,7 @@ Buttons:
 
 ## Rabatt
 
-RechnungsFee unterstützt Rabatte auf zwei Ebenen: pro Position und auf die gesamte Rechnung.
+RechnungsFee unterstützt Rabatte auf zwei Ebenen: pro Position und auf die gesamte Rechnung. Identisch verfügbar auch bei [Angeboten](Angebote), [Aufträgen](Auftraege) und [Proforma-Rechnungen](Proforma-Rechnungen).
 
 ### Positionsrabatt
 
