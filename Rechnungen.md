@@ -509,7 +509,8 @@ In der Rechnungsdetailansicht unterscheidet RechnungsFee zwischen Entwurf und fi
 | **👁 Ansehen** | Öffnet das aktuelle PDF in einem separaten Fenster – ohne Druckdialog, ohne Statusänderung. Setzt weder `ausgegeben` noch speichert es ein Original. Nützlich um schnell nachzuschauen wie das Dokument aussieht. |
 | **Drucken** | Öffnet das PDF zum Drucken. Beim **ersten Klick** wird das Original-PDF gespeichert und der Button wechselt auf „Kopie drucken" |
 | **Kopie drucken** | Lädt das gespeicherte Original und legt ein rotes KOPIE-Wasserzeichen diagonal darüber – Inhalt identisch zum Original |
-| **✉️ Mail senden** | Öffnet den Compose-Dialog (SMTP) mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Beim **ersten Versand** wird das Original gespeichert; danach wird die Kopie gesendet (Buttontext: „Kopie senden") |
+| **✉️ Mail senden** (SMTP aktiv) | Öffnet den Compose-Dialog mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Beim **ersten Versand** wird das Original gespeichert; danach wird die Kopie gesendet (Buttontext: „Kopie senden") |
+| **✉️ Mail senden** (ohne SMTP) | Lädt das PDF automatisch herunter (zählt wie „Drucken" als erste Ausgabe → Original wird gespeichert) und öffnet danach das OS-Mailprogramm (mailto:) mit vorausgefülltem Empfänger/Betreff/Text – die heruntergeladene PDF-Datei musst du selbst manuell anhängen. Details: [Dokumente per E-Mail senden](E-Mail-Versand#voraussetzung-smtp-einrichten) |
 | **ZUGFeRD** | Strukturierte E-Rechnung (nur bei aktiviertem ZUGFeRD-Kunden) |
 
 > **Warum Original speichern?** Der Inhalt einer Rechnung kann sich nach der Finalisierung nicht mehr ändern – aber Stammdaten wie Firmenname oder Bankverbindung können es. Das gespeicherte Original friert den Zustand beim ersten Ausdruck ein, sodass alle Kopien immer identisch zum tatsächlich versendeten Dokument sind.

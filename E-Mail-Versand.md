@@ -12,7 +12,16 @@ Damit der direkte Versand funktioniert, muss SMTP konfiguriert sein:
 
 → Schritt-für-Schritt-Anleitung: [Unternehmen einrichten → E-Mail-Versand](Unternehmen-einrichten#e-mail-versand)
 
-Ohne SMTP öffnet der **„✉️ Mail senden"**-Button das OS-Mailprogramm (mailto:). Dabei erscheint ein Hinweis-Toast der dich direkt zur Einrichtung führt – Dokumentenpakete können per mailto nicht als Anhang mitgeschickt werden.
+Ohne SMTP öffnet der **„✉️ Mail senden"**-Button dein OS-Mailprogramm (mailto:) mit vorausgefülltem Empfänger, Betreff und Text. Dabei erscheint ein Hinweis-Toast der dich direkt zur Einrichtung führt.
+
+**Wichtig:** Der `mailto:`-Standard kennt keine Dateianhänge – das gilt für jedes Mailprogramm, nicht nur für RechnungsFee. Deshalb läuft der Klick auf „Mail senden" ohne SMTP in zwei Schritten ab:
+
+1. RechnungsFee lädt das PDF automatisch als Datei herunter (genau wie beim Klick auf „Drucken")
+2. Direkt danach öffnet sich das Mailprogramm mit leerem Anhang – die heruntergeladene PDF-Datei musst du selbst manuell an die Mail hängen
+
+Dieser automatische Download zählt als **erste echte Ausgabe** des Dokuments: Das Original wird dabei genauso archiviert und `ausgegeben` genauso gesetzt wie beim Drucken oder beim tatsächlichen SMTP-Versand (→ [Finalisierte Rechnung](Rechnungen#finalisierte-rechnung)). Ein zweiter Klick auf „Mail senden" (jetzt „Kopie senden") lädt entsprechend eine Kopie mit KOPIE-Wasserzeichen herunter.
+
+Dokumentenpakete (AGB, DSE, Leistungsverzeichnis) lassen sich über diesen Weg gar nicht mitschicken – die müssten bei Bedarf zusätzlich manuell angehängt werden.
 
 ---
 
