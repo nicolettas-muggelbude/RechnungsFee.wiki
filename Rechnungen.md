@@ -13,7 +13,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 
 | Feld | Hinweis |
 |------|---------|
-| Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) |
+| Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) – Feld frei überschreibbar, z. B. um eine bereits vor RechnungsFee vergebene Nummer zu übernehmen |
 | Datum | Rechnungsdatum – im Entwurf frei wählbar (auch Zukunftsdatum, z. B. Rechnung heute vorbereiten, Versand erst in einigen Tagen). Beim **Finalisieren** wird ein Datum in der Zukunft abgelehnt (§ 14 Abs. 4 UStG: das Ausstellungsdatum muss dem tatsächlichen Tag der Rechnungsstellung entsprechen). |
 | Leistungszeitraum | Optional: Von–Bis statt Einzeldatum (z. B. „Mai 2026") |
 | Fällig bis | Wird aus Datum + Zahlungsziel berechnet |
