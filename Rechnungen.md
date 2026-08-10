@@ -16,7 +16,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) |
 | Datum | Rechnungsdatum – im Entwurf frei wählbar (auch Zukunftsdatum, z. B. Rechnung heute vorbereiten, Versand erst in einigen Tagen). Beim **Finalisieren** wird ein Datum in der Zukunft abgelehnt (§ 14 Abs. 4 UStG: das Ausstellungsdatum muss dem tatsächlichen Tag der Rechnungsstellung entsprechen). |
 | Leistungszeitraum | Optional: Von–Bis statt Einzeldatum (z. B. „Mai 2026") |
-| Fällig am | Wird aus Datum + Zahlungsziel berechnet |
+| Fällig bis | Wird aus Datum + Zahlungsziel berechnet |
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (→ [Einmalkunden](#einmalkunden-ohne-stammdaten)) |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
@@ -543,7 +543,7 @@ Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original v
 - Die Rechnung wird als `Storniert` markiert und ist nicht mehr bearbeitbar
 - Hat die Rechnung bereits gebuchte Zahlungen, werden automatisch **GoBD-konforme Gegenbuchungen** im Journal erstellt
 - Eine eigene **Stornorechnung-Nummer** wird aus dem Nummernkreis `STORNO-JJNNNN` vergeben (z. B. `STORNO-260001`)
-- Im Detail-Panel erscheinen **Storniert am**, **Stornorechnung-Nr.** und die **Stornobegründung**; „Fällig am" wird ausgeblendet
+- Im Detail-Panel erscheinen **Storniert am**, **Stornorechnung-Nr.** und die **Stornobegründung**; „Fällig bis" wird ausgeblendet
 
 > **Hinweis:** Ein Storno ist **irreversibel**. Die ursprüngliche Rechnung bleibt im System erhalten (GoBD-Anforderung).
 
