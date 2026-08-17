@@ -139,6 +139,10 @@ Das Journal lässt sich filtern nach:
 - Kategorie
 - Zahlungsart (Bar / Unbar)
 
+### Sortierung
+
+Ein Klick auf die Spaltenüberschrift **„Datum"** wechselt zwischen absteigend (↓, Standard – neueste Buchung oben) und aufsteigend (↑ – älteste oben, wie auf einem Kontoauszug). Praktisch beim Abgleich mit Bankunterlagen, die meist chronologisch aufsteigend sortiert sind.
+
 ### Nachbuchungen zum Jahreswechsel
 
 Wenn du im neuen Jahr noch Buchungen für das Vorjahr erfassen musst (z. B. AfA, Eigenverbrauch, 10-Tages-Regel), stelle den Filter zuerst auf den entsprechenden Vorjahreszeitraum ein. Das Datumsfeld bleibt dann beim Erstellen einer neuen Buchung **leer** – so kannst du das korrekte Vorjahres-Datum nicht versehentlich vergessen.
