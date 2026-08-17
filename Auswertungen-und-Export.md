@@ -390,6 +390,10 @@ Monatlich oder quartalsweise – abhängig vom Voranmeldungsrhythmus, den du unt
 | **36** | §13b EU-Dienstleistungen | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = 13b_abs2` |
 | **66** | Vorsteuer Inland | Journal: `vorsteuer_betrag` (Ausgaben) – bei Eingangsrechnungen mit Rechnungsdatum ab 01.10.2026 stattdessen aus dem bei Finalisierung eingefrorenen Vorsteuer-Anspruch |
 
+### Einzelposten ansehen
+
+Jede Kennziffer mit einem Wert lässt sich aufklappen (▸-Pfeil neben der Bezeichnung) – darunter erscheinen die einzelnen Journaleinträge bzw. Vorsteuer-Ansprüche, aus denen sich die Summe zusammensetzt (Datum, Beschreibung, Betrag). Bei verknüpften Rechnungen führt ein Klick auf „↗" direkt zur Rechnung. Praktisch zum Abstimmen und um Fehlbuchungen schnell zu finden, ohne das Journal separat durchsuchen zu müssen.
+
 ### §25a Differenzbesteuerung
 
 Bei Rechnungen mit §25a-Positionen (Gebrauchtwarenhandel) wird die USt nur auf die **Handelsmarge** berechnet. RechnungsFee speichert die Brutto-Marge je Buchung und verwendet sie automatisch für KZ 81/83 – kein manuelles Umrechnen nötig.
