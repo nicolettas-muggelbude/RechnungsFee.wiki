@@ -28,7 +28,8 @@ Eine Proforma kann auch **ohne Angebot** direkt neu erstellt werden.
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
 | Datum | Ausstellungsdatum |
 | Zahlungsziel | Aus Unternehmenseinstellung vorausgefüllt, überschreibbar |
-| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, USt-Satz |
+| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
+| Rabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag); Funktionsweise identisch zum Rechnungsrabatt → [Details](Rechnungen#rabatt) |
 | Notizen | Erscheinen als Fußtext auf dem PDF |
 
 3. **„Entwurf speichern"** oder **„Proforma erstellen"**

@@ -1,6 +1,6 @@
 # Tastaturkürzel
 
-Alle Tastaturkürzel die innerhalb der App verfügbar sind – funktionieren auf jeder Seite, solange das Anwendungsfenster den Fokus hat.
+Alle Tastaturkürzel die innerhalb der App verfügbar sind – funktionieren auf jeder Seite, solange das Anwendungsfenster den Fokus hat (sofern nicht anders angegeben).
 
 | Kürzel | Aktion |
 |--------|--------|
@@ -8,6 +8,7 @@ Alle Tastaturkürzel die innerhalb der App verfügbar sind – funktionieren auf
 | **Strg + F** | Suchfeld auf der aktuellen Seite fokussieren (Rechnungen, Angebote, Aufträge, Proforma, Artikel, Kunden, Lieferanten, Kategorien, Buchungsvorlagen, Wiederkehrende Vorlagen) |
 | **Strg + Shift + D** | Direkt zum Dashboard springen |
 | **Strg + Shift + E** | Direkt zu Eingangsrechnungen springen |
+| **+** | Neue Buchung öffnen (nur auf der Journal-Seite, wenn kein Eingabefeld fokussiert ist) |
 | **Strg + Mausrad** | App-Zoom vergrößern / verkleinern |
 | **Strg + +** | App-Zoom vergrößern (+10 %) |
 | **Strg + –** | App-Zoom verkleinern (−10 %) |

@@ -13,10 +13,10 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 
 | Feld | Hinweis |
 |------|---------|
-| Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) |
+| Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) – Feld frei überschreibbar, z. B. um eine bereits vor RechnungsFee vergebene Nummer zu übernehmen |
 | Datum | Rechnungsdatum – im Entwurf frei wählbar (auch Zukunftsdatum, z. B. Rechnung heute vorbereiten, Versand erst in einigen Tagen). Beim **Finalisieren** wird ein Datum in der Zukunft abgelehnt (§ 14 Abs. 4 UStG: das Ausstellungsdatum muss dem tatsächlichen Tag der Rechnungsstellung entsprechen). |
 | Leistungszeitraum | Optional: Von–Bis statt Einzeldatum (z. B. „Mai 2026") |
-| Fällig am | Wird aus Datum + Zahlungsziel berechnet |
+| Fällig bis | Wird aus Datum + Zahlungsziel berechnet |
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (→ [Einmalkunden](#einmalkunden-ohne-stammdaten)) |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
@@ -218,7 +218,7 @@ Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen, Proforma-Rech
 2. Lieferant wählen, Betrag und Positionen eingeben
 3. Optional: jeder Position direkt eine **Kategorie** zuweisen (Spalte „Konto") – der USt-Satz wird dabei automatisch aus der Kategorie übernommen. Haben mehrere Positionen unterschiedliche Kategorien, schlägt RechnungsFee beim Bezahlen automatisch eine Splitbuchung vor, damit keine Kategorie verloren geht.
 4. Ist der Lieferant nicht im Stamm (Freitext-Modus), erscheint ein optionales Adressfeld inkl. **Land-Auswahl** – wichtig für die richtige Kategorie bei Auslandslieferanten
-5. Ohne Kategorie an den Positionen: wird spätestens beim **Bezahlen** zugewiesen
+5. Ohne Kategorie an den Positionen: Rechnungsdatum vor dem 01.10.2026 – wird spätestens beim **Bezahlen** zugewiesen. Ab dem 01.10.2026 bereits bei der **Finalisierung** Pflicht (Vorsteuerabzug nach Soll-Prinzip, siehe [Auswertungen & Export](Auswertungen-und-Export#vorsteuerabzug-nach-soll-prinzip-ab-01102026))
 
 ### Wareneinkäufe aus der EU
 
@@ -358,7 +358,7 @@ Buttons:
 
 ## Rabatt
 
-RechnungsFee unterstützt Rabatte auf zwei Ebenen: pro Position und auf die gesamte Rechnung.
+RechnungsFee unterstützt Rabatte auf zwei Ebenen: pro Position und auf die gesamte Rechnung. Identisch verfügbar auch bei [Angeboten](Angebote), [Aufträgen](Auftraege) und [Proforma-Rechnungen](Proforma-Rechnungen).
 
 ### Positionsrabatt
 
@@ -509,7 +509,8 @@ In der Rechnungsdetailansicht unterscheidet RechnungsFee zwischen Entwurf und fi
 | **👁 Ansehen** | Öffnet das aktuelle PDF in einem separaten Fenster – ohne Druckdialog, ohne Statusänderung. Setzt weder `ausgegeben` noch speichert es ein Original. Nützlich um schnell nachzuschauen wie das Dokument aussieht. |
 | **Drucken** | Öffnet das PDF zum Drucken. Beim **ersten Klick** wird das Original-PDF gespeichert und der Button wechselt auf „Kopie drucken" |
 | **Kopie drucken** | Lädt das gespeicherte Original und legt ein rotes KOPIE-Wasserzeichen diagonal darüber – Inhalt identisch zum Original |
-| **✉️ Mail senden** | Öffnet den Compose-Dialog (SMTP) mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Beim **ersten Versand** wird das Original gespeichert; danach wird die Kopie gesendet (Buttontext: „Kopie senden") |
+| **✉️ Mail senden** (SMTP aktiv) | Öffnet den Compose-Dialog mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Beim **ersten Versand** wird das Original gespeichert; danach wird die Kopie gesendet (Buttontext: „Kopie senden") |
+| **✉️ Mail senden** (ohne SMTP) | Lädt das PDF automatisch herunter (zählt wie „Drucken" als erste Ausgabe → Original wird gespeichert) und öffnet danach das OS-Mailprogramm (mailto:) mit vorausgefülltem Empfänger/Betreff/Text – die heruntergeladene PDF-Datei musst du selbst manuell anhängen. Details: [Dokumente per E-Mail senden](E-Mail-Versand#voraussetzung-smtp-einrichten) |
 | **ZUGFeRD** | Strukturierte E-Rechnung (nur bei aktiviertem ZUGFeRD-Kunden) |
 
 > **Warum Original speichern?** Der Inhalt einer Rechnung kann sich nach der Finalisierung nicht mehr ändern – aber Stammdaten wie Firmenname oder Bankverbindung können es. Das gespeicherte Original friert den Zustand beim ersten Ausdruck ein, sodass alle Kopien immer identisch zum tatsächlich versendeten Dokument sind.
@@ -542,7 +543,7 @@ Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original v
 - Die Rechnung wird als `Storniert` markiert und ist nicht mehr bearbeitbar
 - Hat die Rechnung bereits gebuchte Zahlungen, werden automatisch **GoBD-konforme Gegenbuchungen** im Journal erstellt
 - Eine eigene **Stornorechnung-Nummer** wird aus dem Nummernkreis `STORNO-JJNNNN` vergeben (z. B. `STORNO-260001`)
-- Im Detail-Panel erscheinen **Storniert am**, **Stornorechnung-Nr.** und die **Stornobegründung**; „Fällig am" wird ausgeblendet
+- Im Detail-Panel erscheinen **Storniert am**, **Stornorechnung-Nr.** und die **Stornobegründung**; „Fällig bis" wird ausgeblendet
 
 > **Hinweis:** Ein Storno ist **irreversibel**. Die ursprüngliche Rechnung bleibt im System erhalten (GoBD-Anforderung).
 
