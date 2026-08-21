@@ -9,6 +9,7 @@ Alle Tastaturkürzel die innerhalb der App verfügbar sind – funktionieren auf
 | **Strg + Shift + D** | Direkt zum Dashboard springen |
 | **Strg + Shift + E** | Direkt zu Eingangsrechnungen springen |
 | **+** | Neue Buchung öffnen (nur auf der Journal-Seite, wenn kein Eingabefeld fokussiert ist) |
+| **E** / **A** | Im Fenster „Neue Buchung": Art auf Einnahme (E) bzw. Ausgabe (A) setzen (wenn kein Eingabefeld fokussiert ist) |
 | **Strg + Mausrad** | App-Zoom vergrößern / verkleinern |
 | **Strg + +** | App-Zoom vergrößern (+10 %) |
 | **Strg + –** | App-Zoom verkleinern (−10 %) |
