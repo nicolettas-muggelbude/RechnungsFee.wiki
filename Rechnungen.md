@@ -587,12 +587,17 @@ Wurde bereits eine Zahlung gebucht (auf Original und/oder Ersatzrechnung), ersch
 
 ## Gutschriften
 
-Eine Gutschrift korrigiert oder erstattet eine bereits ausgestellte **Ausgangsrechnung** – vollständig oder teilweise.
+Eine Gutschrift korrigiert oder erstattet eine bereits ausgestellte Rechnung – vollständig oder teilweise. Das funktioniert in beide Richtungen:
+
+- **Kundengutschrift** – zu einer **Ausgangsrechnung**, z. B. bei einer Reklamation oder Rechnungskorrektur
+- **Lieferantengutschrift** – zu einer **Eingangsrechnung**, z. B. bei einer Erstattung durch einen Lieferanten (etwa eine Amazon-Rückerstattung)
+
+Beide funktionieren technisch identisch und teilen sich denselben Nummernkreis (`GS-YY####`) – im Folgenden ist der Einfachheit halber von „Rechnung" die Rede, gemeint ist aber immer die jeweilige Ausgangs- oder Eingangsrechnung.
 
 ### Gutschrift erstellen
 
-1. Finalisierte Ausgangsrechnung öffnen
-2. **„Gutschrift erstellen"** klicken
+1. Finalisierte Rechnung öffnen
+2. **„↩ Gutschrift"** klicken
 3. RechnungsFee legt automatisch an:
    - Eigene Gutschrift-Nummer (`GS-YY####`)
    - Alle Positionen der Originalrechnung mit **negativen Mengen** (spiegelt die Rechnung)
@@ -608,11 +613,18 @@ Nach dem Finalisieren:
 
 1. Gutschrift öffnen → **„Rückerstattung buchen"**
 2. Betrag, Datum, Zahlungsart wählen
-3. **„Bestätigen"**
+3. Bei einer Lieferantengutschrift zusätzlich die **Kategorie** bestätigen (wird aus den Original-Positionen vorausgefüllt, sofern dort bereits gesetzt)
+4. **„Bestätigen"**
 
 Die Gutschrift wechselt auf `bezahlt`. Erst jetzt gilt sie als vollständig abgeschlossen.
 
-**Buchung im Journal:** Die Rückerstattung erscheint als **Einnahme mit negativem Betrag** (= Erlösminderung in der EÜR). Dies ist die korrekte Darstellung: die ursprüngliche Einnahme wird gemindert.
+**Buchung im Journal:**
+- Kundengutschrift: erscheint als **Einnahme mit negativem Betrag** (= Erlösminderung in der EÜR)
+- Lieferantengutschrift: erscheint als **Ausgabe mit negativem Betrag** (= Aufwands-/Vorsteuerminderung in der EÜR bzw. UStVA)
+
+Eine Bar-Rückerstattung wirkt sich entsprechend auf den Kassenstand aus: Bei einer Kundengutschrift **mindert** sie ihn (Geld fließt an den Kunden zurück), bei einer Lieferantengutschrift **erhöht** sie ihn (Geld fließt vom Lieferanten zurück).
+
+**Bank-Import:** Eine per Überweisung eingehende oder ausgehende Erstattung wird beim [automatischen Zahlungsabgleich](Bank-Import#automatischer-abgleich-halbautomatik) ebenfalls erkannt – siehe dort.
 
 ### PDF der Gutschrift
 
@@ -634,7 +646,7 @@ Wenn eine Gutschrift fehlerhaft ist, kann sie (solange finalisiert und noch nich
 
 1. Gutschrift öffnen → **„Stornieren"**
 2. Begründung angeben
-3. War die Gutschrift bereits erstattet, werden GoBD-konforme Gegenbuchungen im Journal angelegt (die Erlösminderung wird rückgängig gemacht)
+3. War die Gutschrift bereits erstattet, werden GoBD-konforme Gegenbuchungen im Journal angelegt (die Erlös- bzw. Aufwandsminderung wird rückgängig gemacht)
 
 Nach dem Storno kann eine neue Gutschrift zur gleichen Rechnung erstellt werden.
 
