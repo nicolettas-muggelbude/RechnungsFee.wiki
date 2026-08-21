@@ -85,6 +85,7 @@ Die Checkbox lässt sich jederzeit manuell an- oder abwählen – der automatisc
 **Was passiert bei aktiviertem Reverse Charge:**
 - Alle Positionen werden mit **0 % USt** berechnet (Rechnungsbetrag = Nettobetrag)
 - Auf dem PDF erscheint der Pflichthinweis „Steuerschuldnerschaft des Leistungsempfängers (§13b UStG)" – an derselben Stelle wie der Kleinunternehmer- bzw. §25a-Hinweis, direkt unter der Summe
+- Direkt darunter erscheint zusätzlich die **USt-IdNr. des Kunden** – bei dieser grenzüberschreitenden Konstellation ist das nach §14a Abs. 1 UStG Pflicht (anders als beim rein inländischen §13b-Fall, wo das nur „sofern vorhanden" gilt)
 - Beim Verbuchen der Zahlung (manuell oder per Bank-Import) wird der Umsatz automatisch korrekt in der **Zusammenfassenden Meldung** (Kennzeichen „D") erfasst und bleibt in der EÜR ergebnisneutral
 
 > **Nur Dienstleistungen:** Dieser Mechanismus gilt ausschließlich für Dienstleistungen. Für Warenlieferungen an EU-Unternehmer gilt die **innergemeinschaftliche Lieferung** (§4 Nr. 1b UStG, siehe nächster Abschnitt) mit anderen Voraussetzungen.
@@ -101,10 +102,16 @@ Die beiden Checkboxen (Reverse Charge / ig. Lieferung) schließen sich **gegense
 
 **Was passiert bei aktivierter ig. Lieferung:**
 - Alle Positionen werden mit **0 % USt** berechnet (Rechnungsbetrag = Nettobetrag)
-- Auf dem PDF erscheint der Pflichthinweis „Steuerfreie innergemeinschaftliche Lieferung (§4 Nr. 1b i. V. m. §6a UStG)"
+- Auf dem PDF erscheint der Pflichthinweis „Steuerfreie innergemeinschaftliche Lieferung (§4 Nr. 1b i. V. m. §6a UStG)" – direkt darunter zusätzlich die **USt-IdNr. des Kunden** (Pflichtangabe nach §14a Abs. 1 UStG, siehe oben)
 - Beim Verbuchen der Zahlung wird die Kategorie „Innergemeinschaftliche Lieferungen" gebucht (statt der generischen Betriebseinnahmen-Kategorie), damit der Umsatz korrekt in **EÜR Zeile 16** (steuerfreie Betriebseinnahmen) und in der **Zusammenfassenden Meldung** (Kennzeichen „L") landet
 
 > **Mischrechnungen (Ware + Dienstleistung):** RechnungsFee bildet die Steuerbehandlung pro Rechnung ab, nicht pro Position. Enthält eine Rechnung an denselben EU-Kunden sowohl Ware als auch Dienstleistungen, zeigt das Formular eine Warnung – bitte in diesem Fall **zwei getrennte Rechnungen** erstellen (eine mit ig. Lieferung, eine mit Reverse Charge).
+
+### 15-Tage-Rechnungsfrist
+
+Für beide Fälle (Reverse Charge und ig. Lieferung) schreibt §14a Abs. 1 UStG zusätzlich vor, dass die Rechnung bis zum 15. Tag des Monats ausgestellt sein muss, der auf den Monat der Leistungserbringung folgt (z. B. Leistung im August → Rechnung spätestens 15. September).
+
+RechnungsFee prüft das automatisch anhand von Leistungsdatum/-zeitraum und Rechnungsdatum: Wird die Frist überschritten, erscheint im Formular ein **Hinweis** (kein Blocker) – die Einschätzung, ob das im konkreten Fall relevant ist, bleibt bewusst bei dir.
 
 > **Gelangensbestätigung:** Voraussetzung für die Steuerbefreiung ist ein Nachweis, dass die Ware tatsächlich ins EU-Ausland transportiert wurde (z. B. Bestätigung des Abnehmers, Spediteurbescheinigung, Tracking-Nachweis, §17a UStDV). RechnungsFee fragt diesen Nachweis **bewusst nicht** als Checkbox im Formular ab: Bei Rechnungsstellung liegt er in der Praxis meist noch gar nicht vor, weil die Lieferung oft erst danach erfolgt – und die Rechnung ist zu dem Zeitpunkt häufig schon GoBD-unveränderlich, sodass eine nachträgliche Korrektur ohnehin nicht möglich wäre. Organisiere und archiviere die Gelangensbestätigung stattdessen außerhalb von RechnungsFee (z. B. als Anhang beim Kundenbeleg) und bewahre sie mit den übrigen Geschäftsunterlagen auf.
 
