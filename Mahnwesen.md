@@ -42,6 +42,10 @@ Ab einer konfigurierbaren Stufe (Standard: Stufe 2) werden **alle** offenen Rech
 
 Solange noch Mahngebühr oder Verzugszinsen offen sind, läuft die Eskalation weiter – auch wenn zwischenzeitlich keine Rechnung des Kunden mehr offen ist. In diesem Fall erscheint der Kunde in der Übersicht mit dem Hinweis „Keine Rechnung mehr offen – noch X € Mahngebühr/Verzugszinsen offen" und lässt sich weiter eskalieren oder direkt bezahlen (siehe [Restgebühr bezahlen](#zahlungseingänge-zuordnen)). Eine neue Mahnung übernimmt dabei automatisch alle noch offenen Beträge aus älteren, bereits versendeten Mahnungen desselben Kunden – es wird aber **nie** eine zusätzliche Mahngebühr allein für eine offene Alt-Gebühr berechnet.
 
+### Offene Gutschriften werden automatisch verrechnet
+
+Hat ein Kunde noch eine offene [Gutschrift](Rechnungen#gutschriften), wird sie beim Anlegen einer Mahnung automatisch mit den gemahnten Rechnungen verrechnet, bevor der Mahnbetrag berechnet wird – so wird nie ein Betrag angemahnt, der eigentlich schon gutgeschrieben ist. Die Vorschau zeigt den bereits verrechneten Betrag vorab an, damit das keine Überraschung ist.
+
 ---
 
 ## Mahnung erstellen & versenden

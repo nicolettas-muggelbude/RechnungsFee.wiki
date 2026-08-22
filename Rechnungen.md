@@ -634,6 +634,19 @@ Eine Bar-Rückerstattung wirkt sich entsprechend auf den Kassenstand aus: Bei ei
 
 **Bank-Import:** Eine per Überweisung eingehende oder ausgehende Erstattung wird beim [automatischen Zahlungsabgleich](Bank-Import#automatischer-abgleich-halbautomatik) ebenfalls erkannt – siehe dort.
 
+### Mit Rechnung verrechnen
+
+Statt eine tatsächliche Rückerstattung zu buchen, lässt sich eine finalisierte Gutschrift auch direkt mit einer anderen offenen Rechnung desselben Kunden bzw. Lieferanten gegenrechnen – ohne dass Geld fließt. Beispiel: Rechnung über 500 €, Gutschrift über 200 € → nach der Verrechnung bleiben 300 € offen.
+
+1. Gutschrift öffnen – im Detailbereich erscheint automatisch eine Liste offener Rechnungen desselben Partners (sofern vorhanden)
+2. Gewünschte Rechnung auswählen → **„Mit dieser Rechnung verrechnen"**
+
+RechnungsFee verrechnet dabei automatisch den kleineren der beiden offenen Beträge. Reicht die Gutschrift nicht für die volle Rechnung, bleibt die Rechnung **teilweise bezahlt**; ist die Gutschrift größer als der Restbetrag der Rechnung, bleibt der Rest der Gutschrift weiterhin offen und lässt sich gegen eine weitere Rechnung verrechnen.
+
+Es werden zwei Journal-Einträge gebucht (Zahlungsart „Verrechnung"): einer mindert den Erlös bzw. Aufwand der Gutschrift, der andere verbucht die Rechnung als bezahlt – beide ohne Auswirkung auf den Kassenstand.
+
+> Diese Option steht nur für die reguläre Verrechnung mit einer normalen Rechnung zur Verfügung (nicht mit einer weiteren Gutschrift, einem Angebot, Auftrag oder Lieferschein) und nur zwischen Dokumenten derselben Richtung (Kundengutschrift ↔ Ausgangsrechnung, Lieferantengutschrift ↔ Eingangsrechnung).
+
 ### PDF der Gutschrift
 
 Das PDF-Deckblatt zeigt **„Gutschrift"** statt „Rechnung" und enthält einen Hinweis auf die Originalrechnung:
