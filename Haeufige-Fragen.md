@@ -5,10 +5,10 @@
 ## Allgemein
 
 **Wo werden meine Daten gespeichert?**
-Lokal auf deinem Rechner – keine Cloud, keine Server. Pfad:
-- Windows: `%APPDATA%\RechnungsFee\`
-- Linux: `~/.local/share/RechnungsFee/`
-- macOS: `~/Library/Application Support/RechnungsFee/`
+Lokal auf deinem Rechner – keine Cloud, keine Server. Innerhalb des Ordners deines aktiven [Profils](Profile):
+- Windows: `%APPDATA%\RechnungsFee\profile\<Name>\`
+- Linux: `~/.local/share/RechnungsFee/profile/<Name>/`
+- macOS: `~/Library/Application Support/RechnungsFee/profile/<Name>/`
 
 **Gibt es automatische Backups?**
 Ja – beim Beenden der App und vor jeder Datenbank-Migration wird automatisch ein lokaler DB-Snapshot angelegt (max. 5 Kopien). Zusätzlich kann unter **Backup → „Automatisches Backup beim Beenden"** ein externes Ziel (NAS, USB, Netzlaufwerk) konfiguriert werden – das externe Backup enthält Datenbank und alle Belege, ist AES-256-GCM-verschlüsselt und läuft automatisch beim App-Ende mit.
@@ -112,7 +112,9 @@ Oder: Rechtsklick auf die App → Öffnen → Öffnen bestätigen.
 
 **Ich habe die App zum Testen genutzt und möchte mit einer leeren Datenbank neu starten – was muss ich löschen?**
 
-RechnungsFee beendet und dann folgende Dateien und Ordner löschen:
+Der einfachste Weg: unter **[Profile](Profile)** ein neues Profil anlegen und dorthin wechseln – startet automatisch leer mit dem Einrichtungs-Assistenten, ohne dass irgendetwas manuell gelöscht werden muss. Dein bisheriges Profil (samt Testdaten) bleibt daneben bestehen, falls du später doch nochmal reinschauen willst.
+
+Willst du stattdessen das **bestehende Profil selbst** leeren: RechnungsFee beenden und im Profil-Ordner folgende Dateien und Ordner löschen:
 
 | Was | Inhalt |
 |-----|--------|
@@ -120,10 +122,10 @@ RechnungsFee beendet und dann folgende Dateien und Ordner löschen:
 | `uploads/` | Hochgeladene Belege und PDF-Anhänge |
 | `backups/` | Lokale DB-Snapshots (optional) |
 
-Die Dateien liegen im Datenordner der App:
-- **Windows:** `%APPDATA%\RechnungsFee\` (in Explorer eingeben)
-- **Linux:** `~/.local/share/RechnungsFee/`
-- **macOS:** `~/Library/Application Support/RechnungsFee/`
+Der Profil-Ordner liegt hier (`<Name>` durch dein aktives Profil ersetzen, siehe [Profile](Profile#speicherort)):
+- **Windows:** `%APPDATA%\RechnungsFee\profile\<Name>\` (in Explorer eingeben)
+- **Linux:** `~/.local/share/RechnungsFee/profile/<Name>/`
+- **macOS:** `~/Library/Application Support/RechnungsFee/profile/<Name>/`
 
 Nach dem Löschen startet RechnungsFee beim nächsten Start automatisch den **Setup-Assistenten**.
 

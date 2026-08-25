@@ -47,6 +47,10 @@
   - [Manuelles ZIP-Backup](Backup#ebene-2--manuelles-zip-backup)
   - [Externes Backup (NAS/USB)](Backup#ebene-3--externes-automatisches-backup)
   - [Wiederherstellen](Backup#backup-wiederherstellen)
+- [Profile](Profile)
+  - [Profil wechseln](Profile#zu-einem-profil-wechseln)
+  - [Neues Profil anlegen](Profile#neues-profil-anlegen)
+  - [Was ist getrennt?](Profile#was-ist-pro-profil-getrennt)
 
 **Buchhaltung**
 - [Journal & Buchungen](Journal-und-Buchungen)

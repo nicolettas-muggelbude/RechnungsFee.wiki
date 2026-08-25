@@ -77,11 +77,13 @@ Alle Einstellungen werden gespeichert. Die App öffnet sich mit dem Dashboard.
 
 ## Wo werden die Daten gespeichert?
 
+Innerhalb des Ordners deines aktiven [Profils](Profile#speicherort):
+
 | Betriebssystem | Pfad |
 |----------------|------|
-| Windows | `%APPDATA%\RechnungsFee\` |
-| Linux | `~/.local/share/RechnungsFee/` |
-| macOS | `~/Library/Application Support/RechnungsFee/` |
+| Windows | `%APPDATA%\RechnungsFee\profile\<Name>\` |
+| Linux | `~/.local/share/RechnungsFee/profile/<Name>/` |
+| macOS | `~/Library/Application Support/RechnungsFee/profile/<Name>/` |
 
 Die Datenbank (`rechnungsfee.db`) und Uploads liegen dort. **Regelmäßig sichern!**
 

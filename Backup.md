@@ -24,13 +24,13 @@ Beim jedem normalen Beenden der App und direkt vor Datenbank-Migrationen (App-Up
 
 **Aufbewahrung:** Maximal 5 Snapshots. Die älteste Kopie wird automatisch gelöscht, sobald eine sechste entsteht.
 
-**Speicherort:**
+**Speicherort:** innerhalb des Ordners deines aktiven [Profils](Profile#speicherort):
 
 | Betriebssystem | Pfad |
 |----------------|------|
-| Windows | `%APPDATA%\RechnungsFee\backups\` |
-| Linux | `~/.local/share/RechnungsFee/backups/` |
-| macOS | `~/Library/Application Support/RechnungsFee/backups/` |
+| Windows | `%APPDATA%\RechnungsFee\profile\<Name>\backups\` |
+| Linux | `~/.local/share/RechnungsFee/profile/<Name>/backups/` |
+| macOS | `~/Library/Application Support/RechnungsFee/profile/<Name>/backups/` |
 
 **Dateiname:** `rechnungsfee_YYYYMMDD_HHMMSS.db`
 
@@ -212,14 +212,18 @@ Falls die App nicht startet:
 
 ## Datenpfade
 
+Seit Einführung der [Profile](Profile) liegen die eigentlichen Daten eine Ebene tiefer, innerhalb des Ordners deines jeweils aktiven Profils:
+
 | Betriebssystem | Datenordner |
 |----------------|-------------|
-| Windows | `%APPDATA%\RechnungsFee\` |
-| Linux | `~/.local/share/RechnungsFee/` |
-| macOS | `~/Library/Application Support/RechnungsFee/` |
+| Windows | `%APPDATA%\RechnungsFee\profile\<Name>\` |
+| Linux | `~/.local/share/RechnungsFee/profile/<Name>/` |
+| macOS | `~/Library/Application Support/RechnungsFee/profile/<Name>/` |
 
 | Datei / Ordner | Inhalt |
 |----------------|--------|
 | `rechnungsfee.db` | Hauptdatenbank (SQLite) |
 | `uploads/` | Hochgeladene Belegdateien (PDF, JPG, PNG) |
 | `backups/` | Lokale automatische Snapshots (max. 5, nur DB) |
+
+Welches Profil gerade aktiv ist, steht in `profile.json` eine Ebene darüber (direkt im Datenordner, nicht im Profil-Unterordner).
