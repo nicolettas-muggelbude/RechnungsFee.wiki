@@ -4,6 +4,16 @@ Mit Profilen führst du **mehrere Firmen oder Tätigkeiten getrennt in derselben
 
 ---
 
+## Aktivieren
+
+Der Menüpunkt „Profile" ist standardmäßig ausgeblendet – die meisten Installationen brauchen nur ein einziges Profil. Aktivieren unter **Einstellungen → Unternehmen → Funktionen → „Profile aktivieren"**.
+
+> Sobald mehr als ein Profil existiert, bleibt der Menüpunkt unabhängig von diesem Schalter sichtbar, damit du jederzeit zurückwechseln kannst.
+
+Genau dann – sobald mehr als ein Profil existiert – erscheint zusätzlich der Name des **aktiven Profils** klein und anklickbar direkt unter der Versionsnummer im Sidebar-Header (führt ebenfalls zu „Profile"). Bei nur einem Profil bleibt diese Anzeige ausgeblendet.
+
+---
+
 ## Zu einem Profil wechseln
 
 1. Seitenleiste → **Profile** (neben Backup)
