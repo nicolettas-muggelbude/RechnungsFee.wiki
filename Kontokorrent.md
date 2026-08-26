@@ -6,6 +6,18 @@ Mahnwesen, DATEV-Übergabe und Kontoauszüge.
 
 ---
 
+## Kontokorrent-Übersicht
+
+**Seitenleiste → Kontokorrent**
+
+Zeigt **alle** Kunden und Lieferanten mit offenem Saldo auf einen Blick, statt jeden Partner einzeln öffnen zu müssen – sortiert nach Betrag, größter offener Posten zuerst. Zwei Kopfkacheln fassen zusammen: **Offene Salden gesamt** (was Kunden schulden bzw. was an Lieferanten zu zahlen ist) und **Guthaben gesamt** (Überzahlungen).
+
+Über die Filterbuttons **Alle / Offen / Guthaben** lässt sich die Liste eingrenzen. Ein Klick auf einen Partner öffnet direkt dessen Detailansicht mit bereits geöffnetem Tab „Kontokorrent".
+
+> Partner mit ausgeglichenem Saldo (0,00 €) erscheinen hier bewusst nicht – die Übersicht ist gedacht für „wo muss ich noch handeln", nicht als vollständige Partnerliste.
+
+---
+
 ## Debitor- und Kreditorennummern
 
 Jedem Kunden wird beim Anlegen automatisch eine **Debitorennummer** zugeteilt
@@ -53,6 +65,19 @@ Fehlermeldung – z. B. **„Debitorennummer '10001' ist bereits vergeben."**
 
 Der Saldo am Ende der Liste zeigt den aktuell offenen Posten.
 Grün = ausgeglichen oder Guthaben.
+
+---
+
+## Guthaben verrechnen
+
+Hat ein Kunde zu viel bezahlt (Überzahlung) oder besteht ein Guthaben bei einem Lieferanten, erscheint direkt über der Bewegungsliste ein grüner Hinweisblock **„Guthaben verfügbar: X €"** mit einer Auswahl aller offenen Rechnungen dieses Partners.
+
+1. Zielrechnung aus der Liste auswählen
+2. **„Verrechnen"** klicken
+
+Das Guthaben wird als Zahlung auf die gewählte Rechnung gebucht (Journal-Verrechnungsbuchung), der Zahlungsstatus der Rechnung aktualisiert sich sofort. Reicht das Guthaben nicht für den vollen Rechnungsbetrag, bleibt die Rechnung mit dem Rest offen. Gibt es mehrere offene Guthaben desselben Partners, erscheint für jedes ein eigener Hinweisblock.
+
+> Dieselbe Verrechnung lässt sich alternativ auch direkt im Rechnungsformular der Zielrechnung anstoßen – der Weg über das Kontokorrent ist praktisch, wenn man vom Partner statt von der Rechnung ausgehend arbeitet.
 
 ---
 
