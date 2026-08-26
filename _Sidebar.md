@@ -28,7 +28,7 @@
   - [Sammelrechnung](Lieferscheine#sammelrechnung)
 - [Rechnungen](Rechnungen)
   - [Rabatt](Rechnungen#rabatt)
-  - [Einleitungstext](Rechnungen#einleitungstext)
+  - [Einleitungs-/Schlusstext](Rechnungen#einleitungs--und-schlusstext)
   - [Gutschriften](Rechnungen#gutschriften)
   - [Zahlung korrigieren](Rechnungen#zahlung-korrigieren-datum--betrag)
   - [Tastaturkürzel](Tastaturkuerzel)
@@ -52,6 +52,10 @@
   - [Profil wechseln](Profile#zu-einem-profil-wechseln)
   - [Neues Profil anlegen](Profile#neues-profil-anlegen)
   - [Was ist getrennt?](Profile#was-ist-pro-profil-getrennt)
+  - [Umbenennen](Profile#profil-umbenennen)
+  - [Archivieren](Profile#profil-archivieren)
+  - [Wiederherstellen](Profile#archiviertes-profil-wiederherstellen)
+  - [Endgültig löschen](Profile#profil-endgültig-löschen)
 
 **Buchhaltung**
 - [Journal & Buchungen](Journal-und-Buchungen)

@@ -20,6 +20,7 @@ Aufträge sind verbindliche Auftragsbestätigungen an Kunden. Sie entstehen entw
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
 | Rabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag); Funktionsweise identisch zum Rechnungsrabatt → [Details](Rechnungen#rabatt) |
+| Einleitungstext / Schlusstext | Optional – überschreiben den für Aufträge hinterlegten Standardtext für genau diesen Auftrag → [Details](Rechnungen#einleitungs--und-schlusstext) |
 | Notizen | Erscheinen auf der Auftragsbestätigung |
 
 3. **„Speichern"** – der Auftrag erhält sofort seine Nummer und den Status **Offen**.

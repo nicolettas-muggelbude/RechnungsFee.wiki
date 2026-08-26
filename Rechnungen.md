@@ -458,25 +458,27 @@ Gesamtbetrag    750,00 €
 
 ---
 
-## Einleitungstext
+## Einleitungs- und Schlusstext
 
-Ausgangsrechnungen, Angebote, Aufträge und Proforma-Rechnungen können einen **Einleitungstext** enthalten – einen freien Text, der **vor der Positionstabelle** erscheint. Typische Verwendung: Anrede, Bezug auf ein Angebot oder eine Leistungsbeschreibung.
+Rechnungen, Angebote, Aufträge, Proforma-Rechnungen und Lieferscheine können einen **Einleitungstext** (vor der Positionstabelle) und einen **Schlusstext** (nach Summenblock/Zahlungshinweis, vor den Notizen) enthalten. Typische Verwendung Einleitung: Anrede, Bezug auf ein Angebot. Typische Verwendung Schluss: Verabschiedung, Hinweis auf Anhänge, Dank.
 
-### Globaler Standard (für alle Rechnungen)
+### Eigener Standardtext je Dokumenttyp
 
-**Einstellungen → Unternehmen → Tab „Rechnungen" → „Einleitungstext auf Rechnungen"**
+**Einstellungen → Unternehmen → Tab „Funktionen"**
 
-Dieser Text wird auf jeder Ausgangsrechnung ausgegeben, sofern er nicht pro Rechnung überschrieben wird. Leer lassen, wenn kein Standardtext gewünscht ist.
+Direkt unter dem Skonto-Block liegen „Einleitungstext für Rechnung" und „Schlusstext für Rechnung" – das ist der Basistyp, immer sichtbar. Sobald eine der Optionen Lieferscheine, Angebote, Aufträge oder Proforma aktiviert ist, erscheint darunter ein eigenes Textfeld-Paar für genau diesen Dokumenttyp.
 
-### Pro Rechnung überschreiben
+> **Kein Durchreichen zwischen Typen.** Ein leeres Angebots-Feld übernimmt *nicht* den Rechnungstext – jeder Dokumenttyp hat seinen eigenen, unabhängigen Standard. Bleibt er leer, erscheint auf diesem Dokumenttyp einfach kein Standardtext (außer dem eingebauten Vorlage-1-Satz, siehe unten).
 
-Im Rechnungsformular gibt es das Feld **„Einleitungstext"** (unter den Positionen, über den Notizen). Ein dort eingetragener Text ersetzt den globalen Standard für genau diese Rechnung.
+### Pro Dokument überschreiben
 
-> **Leer lassen = globaler Standard gilt.** Ein leeres Feld überschreibt den Standard *nicht* – der globale Text bleibt aktiv.
+Im jeweiligen Formular (Rechnung, Angebot, Auftrag, Proforma) gibt es die Felder **„Einleitungstext"** und **„Schlusstext"**. Ein dort eingetragener Text ersetzt den Standard für genau dieses eine Dokument.
+
+> **Leer lassen = Standard des Dokumenttyps gilt.** Ein leeres Feld überschreibt den Standard *nicht* – der hinterlegte Standardtext bleibt aktiv.
 
 ### Markdown-Formatierung
 
-Der Einleitungstext unterstützt einfache Textformatierung:
+Beide Textfelder unterstützen einfache Textformatierung:
 
 | Syntax | Ergebnis |
 |--------|----------|
@@ -484,7 +486,7 @@ Der Einleitungstext unterstützt einfache Textformatierung:
 | `*vielen Dank*` | *Kursivschrift* |
 | Zeilenumbruch mit Enter | Neuer Absatz im PDF |
 
-**Beispiel:**
+**Beispiel Einleitungstext:**
 
 ```
 **Liebe Frau Muster,**
@@ -495,7 +497,7 @@ stellen wir Ihnen folgende Leistungen in Rechnung:
 
 ### Vorlage 1 (Grün)
 
-In der grünen Vorlage (Vorlage 1) ersetzt der Einleitungstext den Standardsatz „Vielen Dank für Dein Vertrauen…". Die persönliche Anrede (z. B. „Hallo Max,") bleibt immer erhalten.
+In der grünen Vorlage (Vorlage 1) ersetzt der Einleitungstext den eingebauten Standardsatz „Vielen Dank für Dein Vertrauen…" – dieser eingebaute Satz erscheint **nur noch auf Rechnungen**, nicht mehr auf Angeboten, Aufträgen oder Proforma-Rechnungen ohne eigenen Text. Die persönliche Anrede (z. B. „Hallo Max,") bleibt bei allen Dokumenttypen immer erhalten. Der Schlusstext hat in Vorlage 1 keinen eigenen eingebauten Satz.
 
 ---
 

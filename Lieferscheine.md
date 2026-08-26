@@ -20,6 +20,7 @@ Ein Lieferschein dokumentiert die Übergabe von Waren oder die Erbringung einer 
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
 | Lieferadresse | Optionale separate Lieferadresse aus dem Kundenstamm |
 | Positionen | Beschreibung, Menge, Einheit – **keine Preise auf dem PDF** |
+| Einleitungstext / Schlusstext | Optional – überschreiben den für Lieferscheine hinterlegten Standardtext für genau diesen Lieferschein → [Details](Rechnungen#einleitungs--und-schlusstext) |
 | Notizen | Erscheinen auf dem PDF |
 
 3. **„Entwurf speichern"** oder **„Lieferschein erstellen"**

@@ -30,6 +30,7 @@ Eine Proforma kann auch **ohne Angebot** direkt neu erstellt werden.
 | Zahlungsziel | Aus Unternehmenseinstellung vorausgefüllt, überschreibbar |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
 | Rabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag); Funktionsweise identisch zum Rechnungsrabatt → [Details](Rechnungen#rabatt) |
+| Einleitungstext / Schlusstext | Optional – überschreiben den für Proforma-Rechnungen hinterlegten Standardtext für genau diese Proforma → [Details](Rechnungen#einleitungs--und-schlusstext) |
 | Notizen | Erscheinen als Fußtext auf dem PDF |
 
 3. **„Entwurf speichern"** oder **„Proforma erstellen"**

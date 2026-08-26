@@ -20,6 +20,7 @@ Angebote sind unverbindliche Preisangebote an Kunden. Aus einem bestätigten Ang
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
 | Rabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag); Funktionsweise identisch zum Rechnungsrabatt → [Details](Rechnungen#rabatt) |
 | Dokumentenpaket | Optional – Anhänge wie AGB, DSE, LV beifügen (→ [Dokumentenpakete](#dokumentenpakete)) |
+| Einleitungstext / Schlusstext | Optional – überschreiben den für Angebote hinterlegten Standardtext für genau dieses Angebot → [Details](Rechnungen#einleitungs--und-schlusstext) |
 | Notizen | Erscheinen auf dem PDF |
 
 3. **„Entwurf speichern"** oder **„Angebot erstellen"**
