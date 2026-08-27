@@ -306,6 +306,27 @@ Fehlt Tesseract, erscheint im Import-Dialog ein Hinweis mit dem passenden Instal
 
 ---
 
+## Offene Verbindlichkeiten
+
+**Seitenleiste → Verbindlichkeiten**
+
+Zeigt alle unbezahlten Eingangsrechnungen auf einen Blick, sortiert nach Fälligkeitsdatum (früheste zuerst) – mit Lieferant, Rechnungsdatum, Fälligkeit, Skonto-Frist und Restbetrag.
+
+Zwei Kopfkacheln fassen zusammen: **Offene Verbindlichkeiten gesamt** und **Diese Woche fällig** (Anzahl + Summe der Rechnungen, deren Fälligkeitsdatum in den nächsten 7 Tagen liegt – der Zahlungsvorschlag für die nahe Zukunft).
+
+Über die Filterbuttons lässt sich die Liste eingrenzen:
+
+| Filter | Zeigt |
+|--------|-------|
+| **Alle** | Alle offenen Eingangsrechnungen |
+| **Überfällig** | Fälligkeitsdatum liegt in der Vergangenheit (rot markiert) |
+| **Diese Woche fällig** | Fälligkeitsdatum in den nächsten 7 Tagen |
+| **Skonto noch möglich** | Skonto-Frist ist noch nicht abgelaufen (grün markiert) |
+
+Ein Klick auf eine Zeile öffnet die jeweilige Eingangsrechnung direkt zum Buchen der Zahlung.
+
+---
+
 ## Zahlung buchen
 
 1. Rechnung öffnen → **„Zahlung buchen"**

@@ -29,6 +29,7 @@
 - [Rechnungen](Rechnungen)
   - [Rabatt](Rechnungen#rabatt)
   - [Einleitungs-/Schlusstext](Rechnungen#einleitungs--und-schlusstext)
+  - [Offene Verbindlichkeiten](Rechnungen#offene-verbindlichkeiten)
   - [Gutschriften](Rechnungen#gutschriften)
   - [Zahlung korrigieren](Rechnungen#zahlung-korrigieren-datum--betrag)
   - [Tastaturkürzel](Tastaturkuerzel)
