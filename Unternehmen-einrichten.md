@@ -264,9 +264,9 @@ Ist SMTP **nicht** aktiv, öffnet der Button stattdessen das OS-Mailprogramm (ma
 
 ## Transferleistungen & Zufluss-Monitor
 
-Sichtbar wenn du Bürgergeld oder ALG II beziehst.
+Sichtbar wenn du Grundsicherung (früher Bürgergeld) oder ALG II beziehst.
 
-**„Bürgergeld / ALG II beziehen"** aktivieren → der **Zufluss-Monitor** erscheint im Dashboard und zeigt die §11b-Berechnung in Echtzeit.
+**„Transferleistungen (ALG II / Grundsicherung)"** aktivieren → der **Zufluss-Monitor** erscheint im Dashboard und zeigt die §11b-Berechnung in Echtzeit.
 
 ### Abrechnungszeitraum Beginn
 

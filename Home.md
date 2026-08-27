@@ -40,7 +40,7 @@ RechnungsFee ist eine GoBD-konforme Buchhaltungssoftware für Freiberufler, Klei
 - **Bank CSV-Import** – Kontoauszüge von Sparkasse, DKB, ING, Volksbank, Commerzbank, PayPal und Vivid importieren; automatische Duplikat-Erkennung; Mischkonto-Klassifizierung
 - **Buchungsvorlagen** – Fixkosten und monatliche Eingangsrechnungen automatisieren; OCR-Import kombiniert Vorlage + PDF-Analyse
 - **Mahnwesen** – konfigurierbare Mahnstufen mit Mahngebühren und Verzugszinsen, Kundensperrung, Halb-/Vollautomatik, Inkasso-Paket als ZIP
-- **Anlage EKS** – Einkommenserklärung für Bürgergeld/Jobcenter direkt als PDF
+- **Anlage EKS** – Einkommenserklärung für Grundsicherung (früher Bürgergeld)/Jobcenter direkt als PDF
 
 ---
 

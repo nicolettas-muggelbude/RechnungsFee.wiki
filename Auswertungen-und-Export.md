@@ -29,9 +29,9 @@ Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalend
 
 ## Zufluss-Monitor (§ 11b SGB II)
 
-Sichtbar im **Dashboard** wenn unter **Einstellungen → Unternehmen → Transferleistungen** die Option **„Bürgergeld / ALG II"** aktiviert ist.
+Sichtbar im **Dashboard** wenn unter **Einstellungen → Unternehmen → Transferleistungen** die Option **„Grundsicherung / ALG II"** (früher: Bürgergeld) aktiviert ist.
 
-Der Zufluss-Monitor zeigt in Echtzeit wie viel des selbstständigen Einkommens auf das Bürgergeld angerechnet wird – auf Basis des **§ 11b SGB II Stufenfreibetrags**.
+Der Zufluss-Monitor zeigt in Echtzeit wie viel des selbstständigen Einkommens auf die Grundsicherung angerechnet wird – auf Basis des **§ 11b SGB II Stufenfreibetrags**.
 
 ### Anzeige
 
@@ -39,7 +39,7 @@ Der Zufluss-Monitor zeigt in Echtzeit wie viel des selbstständigen Einkommens a
 |------|-----------|
 | **Zufluss** | Betriebseinnahmen − Betriebsausgaben (Brutto, Zuflussprinzip) |
 | **Freibetrag** | Stufenfreibetrag nach §11b: 100% bis 100 €, 20% von 100–1.000 €, 10% von 1.000–1.200 € |
-| **Anrechenbar** | Zufluss − Freibetrag = Betrag der auf das Bürgergeld angerechnet wird |
+| **Anrechenbar** | Zufluss − Freibetrag = Betrag der auf die Grundsicherung angerechnet wird |
 
 Die Farbe des Monitors wechselt je nach Einkommenshöhe: grün (unter 100 €), amber (100–1.200 €), rot (über 1.200 €).
 
@@ -83,7 +83,7 @@ Die **Anlage EKS** ist das offizielle Dokument für das Jobcenter – maßgeblic
 
 Erreichbar über **Auswertungen → Anlage EKS**.
 
-Für Selbstständige die Bürgergeld oder ALG II beziehen und dem Jobcenter monatlich Einnahmen und Ausgaben nachweisen müssen.
+Für Selbstständige die Grundsicherung (früher Bürgergeld) oder ALG II beziehen und dem Jobcenter monatlich Einnahmen und Ausgaben nachweisen müssen.
 
 ### Abschließend (monatlich)
 Summiert alle Buchungen des gewählten Zeitraums aus dem Journal nach EKS-Kategorien. Ergebnis: Anlage A (Einnahmen), B (Ausgaben), C (Ergebnis).
