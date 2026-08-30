@@ -51,7 +51,12 @@ chmod +x RechnungsFee_*.AppImage
 
 ## Setup-Wizard
 
-Beim ersten Start öffnet sich der Setup-Wizard (4 Schritte):
+Beim ersten Start öffnet sich der Setup-Wizard mit zwei Optionen:
+
+- **Neu einrichten** – in 4 Schritten zur Ersteinrichtung (siehe unten)
+- **Aus Backup wiederherstellen** – hast du bereits eine ZIP-Sicherung (z. B. nach einem Festplattendefekt oder Rechnerwechsel), lässt sie sich hier direkt einspielen. Damit entfällt die komplette Ersteinrichtung, da alle Daten (inkl. Belege) aus dem Backup kommen. Siehe [Backup#aus-manuellem-zip-backup](Backup#aus-manuellem-zip-backup) für Details zum Ablauf.
+
+Für die Neueinrichtung durchläufst du 4 Schritte:
 
 <!-- screenshot: Setup-Wizard Schritt 1 (Unternehmensdaten) -->
 

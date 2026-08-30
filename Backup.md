@@ -175,6 +175,8 @@ Für die vollständige Wiederherstellung inkl. Belege nach einem Hardware-Wechse
 3. **„Backup hochladen und vorbereiten"** klicken
 4. **„Jetzt neu starten"** klicken – Datenbank und Belege werden vollständig wiederhergestellt
 
+> Bei einer **frischen Installation** (z. B. nach einem Festplattendefekt) steht derselbe Ablauf schon im [Setup-Wizard](Erste-Schritte#setup-wizard) unter „Aus Backup wiederherstellen" zur Verfügung – die Ersteinrichtung entfällt dann komplett.
+
 ### Aus verschlüsseltem externem Backup
 
 1. **Tab „Wiederherstellung"** → **„Backup-Datei wählen"**
