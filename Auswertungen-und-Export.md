@@ -363,6 +363,20 @@ Wie im Journal-Filter: **Jahr**, **Monat** oder frei wählbarer **Zeitraum** (z.
 
 ---
 
+## Inventurliste
+
+Erreichbar über **Auswertung → Inventurliste** – erscheint nur wenn die Lagerführung aktiviert ist (→ **Einstellungen → Unternehmen → Artikel** → Checkbox **„Lagerführung aktivieren"**).
+
+Zeigt **Bestand und Wert aller Artikel mit aktiver Lagerführung** zu einem gewählten Stichtag – als Nachweis für die jährliche körperliche Inventur (§ 240 HGB). Der Wert je Artikel ergibt sich aus **Bestand × hinterlegtem EK-Preis (netto)**; ist kein EK-Preis hinterlegt, bleibt die Wertspalte leer.
+
+Die Liste zeigt immer den **aktuellen** Bestand – RechnungsFee führt keine Bestandshistorie, der Stichtag dient nur der Beschriftung des exportierten Dokuments (z. B. der 31.12. zum Jahresabschluss). Weicht eine körperliche Zählung vom angezeigten Bestand ab, wird die Korrektur wie gewohnt über eine manuelle Bestandsänderung am Artikel erfasst.
+
+### Export
+
+**„📄 PDF"** oder **„CSV"** oben rechts → Tabelle mit Firmenkopf, allen Lagerartikeln (Artikelnummer, Bezeichnung, Bestand, EK-Preis, Wert) und Gesamtwert.
+
+---
+
 ## UStVA (Umsatzsteuer-Voranmeldung)
 
 Erreichbar über **Auswertung → UStVA**.

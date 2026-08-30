@@ -119,6 +119,7 @@
   - [EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
   - [GuV (§141 AO)](Auswertungen-und-Export#guv--gewinn--und-verlustrechnung)
   - [Kontenübersicht](Auswertungen-und-Export#kontenübersicht)
+  - [Inventurliste](Auswertungen-und-Export#inventurliste)
   - [Anlage S](Auswertungen-und-Export#anlage-s--einkünfte-aus-selbstständiger-arbeit)
   - [UStVA](Auswertungen-und-Export#ustva-umsatzsteuer-voranmeldung)
   - [Jahresumsatzsteuererklärung](Auswertungen-und-Export#jahresumsatzsteuererklärung-ust-2a)
