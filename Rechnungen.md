@@ -257,13 +257,13 @@ Sitzt der Lieferant außerhalb der EU und ist noch eine der unspezifischen Waren
 
 Kaufst du eine Dienstleistung von einem ausländischen Anbieter (z. B. Google Ads, AWS, Beratung, aber auch Software-Abos wie Anthropic/Claude oder OpenAI), verlagert sich die Steuerschuld nach §13b UStG zu dir: Die Rechnung kommt **ohne USt**, du schuldest sie selbst und ziehst sie gleichzeitig als Vorsteuer ab (Rechnungsbetrag = Nettobetrag, USt wird von RechnungsFee automatisch draufgerechnet).
 
-| Kategorie | Wann? |
-|---|---|
-| **EU-Dienstleistungen (§13b Abs. 1)** | Anbieter in einem anderen EU-Land ansässig |
-| **Drittland-Dienstleistungen (§13b Abs. 1)** | Anbieter außerhalb der EU ansässig (z. B. USA) |
-| **Bauleistungen / §13b Abs. 2** | Bauleistungen, Gebäudereinigung, Sicherheitsdienste, Metalllieferungen – auch von inländischen Anbietern |
+| Kategorie | Wann? | UStVA |
+|---|---|---|
+| **EU-Dienstleistungen (§13b Abs. 1)** | Anbieter in einem anderen EU-Land ansässig | KZ 46/47, Vorsteuer 67 |
+| **Drittland-Dienstleistungen (§13b Abs. 2)** | Anbieter außerhalb der EU ansässig (z. B. USA) | KZ 84/85, Vorsteuer 67 |
+| **Bauleistungen / §13b Abs. 2** | Bauleistungen, Gebäudereinigung, Sicherheitsdienste, Metalllieferungen – auch von inländischen Anbietern | KZ 84/85, Vorsteuer 67 |
 
-Die drei Kategorien unterscheiden sich nur im hinterlegten DATEV-Sachkonto (für den Export) – die UStVA-Kennziffern (46/47 bzw. 84/85, Vorsteuer 67) und der Rechenweg sind identisch. Bei „EU-Dienstleistungen" und „Drittland-Dienstleistungen" entscheidet also nur der Sitz des Anbieters, welche der beiden Kategorien richtig ist.
+§13b Abs. 1 gilt gesetzlich nur für Anbieter aus dem übrigen Gemeinschaftsgebiet (EU) – ein Drittland-Anbieter (USA etc.) fällt stattdessen unter Abs. 2, genau wie Bauleistungen. Der Rechenweg (Rechnungsbetrag = Netto, USt wird aufgeschlagen und gleichzeitig als Vorsteuer abgezogen) ist bei allen drei Kategorien identisch, nur die gemeldete Kennziffer unterscheidet sich zwischen EU (46/47) und den beiden Abs.-2-Fällen (84/85). Bei „EU-Dienstleistungen" und „Drittland-Dienstleistungen" entscheidet der Sitz des Anbieters, welche der beiden Kategorien richtig ist.
 
 ---
 
