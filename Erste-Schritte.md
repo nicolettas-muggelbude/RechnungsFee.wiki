@@ -61,7 +61,9 @@ Für die Neueinrichtung durchläufst du 4 Schritte:
 <!-- screenshot: Setup-Wizard Schritt 1 (Unternehmensdaten) -->
 
 ### Schritt 1 – Unternehmensdaten
-Name, Adresse, Steuernummer/USt-ID. Pflichtfelder für die Rechnung.
+Name, Adresse, Steuernummer/USt-ID.
+
+**Steuernummer noch nicht zugeteilt?** Das Feld ist bewusst kein Pflichtfeld – bei einer Neugründung kann die Vergabe durch das Finanzamt einige Wochen dauern. Du kannst es leer lassen und später unter **Einstellungen → Unternehmen** nachtragen. Versuchst du danach eine Ausgangsrechnung zu finalisieren, ohne dass Steuernummer *oder* USt-IdNr. hinterlegt ist, weist dich RechnungsFee einmalig darauf hin (§14 Abs. 4 UStG verlangt eine von beiden als Pflichtangabe) – du kannst trotzdem bewusst fortfahren und die Rechnung später berichtigen.
 
 **Berufsauswahl:** Wähle deine Tätigkeitsart aus den Kacheln – die Berufsbezeichnung wird automatisch vorausgefüllt. Bei **Handwerk / Gewerbe** erscheint zusätzlich das Feld **„Bezeichnung des Gewerbes"** (z. B. „Tischlerei") – wird in der Anlage G Z. 4 übernommen.
 
