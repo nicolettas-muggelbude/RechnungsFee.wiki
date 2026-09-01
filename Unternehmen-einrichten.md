@@ -201,6 +201,12 @@ Aktiviere den Toggle **„SMTP-Versand aktivieren"** und fülle die Felder aus:
 
 ---
 
+### Thunderbird statt SMTP (nur Rechnungen)
+
+Toggle **„Thunderbird für den Versand von Rechnungen nutzen"** – Alternative ohne SMTP-Zugangsdaten, hat Vorrang vor SMTP sobald aktiviert. Details: [Dokumente per E-Mail senden → Thunderbird als Alternative](E-Mail-Versand#thunderbird-als-alternative-nur-rechnungen)
+
+---
+
 ### Mail-Vorlagen
 
 Für jeden Dokumenttyp kannst du eine eigene Betreff- und Textvorlage hinterlegen. Wähle oben den Typ:

@@ -4,6 +4,14 @@ RechnungsFee kann Rechnungen, Angebote, Proforma-Rechnungen und Auftragsbestäti
 
 ---
 
+## Drei Versandwege
+
+RechnungsFee wählt automatisch einen von drei Wegen, in dieser Reihenfolge:
+
+1. **Thunderbird** (nur Rechnungen, wenn aktiviert) – siehe unten
+2. **SMTP** (wenn eingerichtet) – direkter Versand mit PDF und Dokumentenpaketen als Anhang
+3. **Standard-Mailprogramm** (`mailto:`) – Fallback ohne weitere Einrichtung, aber ohne automatischen Anhang
+
 ## Voraussetzung: SMTP einrichten
 
 Damit der direkte Versand funktioniert, muss SMTP konfiguriert sein:
@@ -12,7 +20,7 @@ Damit der direkte Versand funktioniert, muss SMTP konfiguriert sein:
 
 → Schritt-für-Schritt-Anleitung: [Unternehmen einrichten → E-Mail-Versand](Unternehmen-einrichten#e-mail-versand)
 
-Ohne SMTP öffnet der **„✉️ Mail senden"**-Button dein OS-Mailprogramm (mailto:) mit vorausgefülltem Empfänger, Betreff und Text. Dabei erscheint ein Hinweis-Toast der dich direkt zur Einrichtung führt.
+Ohne SMTP (und ohne aktivierten Thunderbird-Versand) öffnet der **„✉️ Mail senden"**-Button dein OS-Mailprogramm (mailto:) mit vorausgefülltem Empfänger, Betreff und Text. Dabei erscheint ein Hinweis-Toast der dich direkt zur SMTP-Einrichtung führt.
 
 **Wichtig:** Der `mailto:`-Standard kennt keine Dateianhänge – das gilt für jedes Mailprogramm, nicht nur für RechnungsFee. Deshalb läuft der Klick auf „Mail senden" ohne SMTP in zwei Schritten ab:
 
@@ -22,6 +30,20 @@ Ohne SMTP öffnet der **„✉️ Mail senden"**-Button dein OS-Mailprogramm (ma
 Dieser automatische Download zählt als **erste echte Ausgabe** des Dokuments: Das Original wird dabei genauso archiviert und `ausgegeben` genauso gesetzt wie beim Drucken oder beim tatsächlichen SMTP-Versand (→ [Finalisierte Rechnung](Rechnungen#finalisierte-rechnung)). Ein zweiter Klick auf „Mail senden" (jetzt „Kopie senden") lädt entsprechend eine Kopie mit KOPIE-Wasserzeichen herunter.
 
 Dokumentenpakete (AGB, DSE, Leistungsverzeichnis) lassen sich über diesen Weg gar nicht mitschicken – die müssten bei Bedarf zusätzlich manuell angehängt werden.
+
+---
+
+## Thunderbird als Alternative (nur Rechnungen)
+
+**Einstellungen → Unternehmen → E-Mail → Thunderbird für den Versand von Rechnungen nutzen**
+
+Wer keine SMTP-Zugangsdaten in RechnungsFee hinterlegen möchte, kann stattdessen Thunderbird direkt ansteuern – die Gründe dafür sind vielfältig: eigene, bereits in Thunderbird konfigurierte Signatur/Regeln/Identitäten, ein vertrauter Sent-Ordner, allgemeines Unbehagen gegenüber in einer Drittanwendung hinterlegten SMTP-Zugangsdaten, oder – als ein Beispiel unter mehreren – bereits eingerichtete GPG/PGP-Verschlüsselung.
+
+RechnungsFee öffnet dabei ein vorausgefülltes Thunderbird-Compose-Fenster (Empfänger, Betreff, Text und PDF als Anhang) – **anders als beim mailto-Fallback ist der Anhang schon dabei**, kein manuelles Anhängen nötig. Den eigentlichen Versand übernimmt Thunderbird danach ganz normal: Signatur, Filter/Regeln und eine falls eingerichtete Verschlüsselung laufen unverändert wie bei jeder anderen Mail, die du selbst in Thunderbird schreibst – RechnungsFee bekommt davon nichts mit und muss auch nichts davon wissen.
+
+**Ist aktiviert, hat aber Vorrang vor SMTP** – ist der Schalter an, wird für Rechnungen immer Thunderbird angesteuert, unabhängig davon ob SMTP zusätzlich eingerichtet ist. Andere Dokumenttypen (Angebote, Proforma, Aufträge, Mahnungen) sind davon nicht betroffen und laufen weiterhin über SMTP bzw. mailto.
+
+**Unterstützte Installationsarten:** natives Paket, Snap (Linux), Flatpak (Best-Effort), sowie die üblichen Installationspfade unter macOS und Windows. Wird Thunderbird auf keinem bekannten Weg gefunden, erscheint ein Hinweis mit Installationsvorschlägen statt eines stillen Fehlschlags.
 
 ---
 
