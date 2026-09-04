@@ -141,7 +141,11 @@ Das Journal lässt sich filtern nach:
 
 ### Sortierung
 
-Ein Klick auf die Spaltenüberschrift **„Datum"** wechselt zwischen absteigend (↓, Standard – neueste Buchung oben) und aufsteigend (↑ – älteste oben, wie auf einem Kontoauszug). Praktisch beim Abgleich mit Bankunterlagen, die meist chronologisch aufsteigend sortiert sind.
+Ein Klick auf die Spaltenüberschrift **„Datum"** oder **„Belegdatum"** wechselt zwischen absteigend (↓, Standard – neueste Buchung oben) und aufsteigend (↑ – älteste oben, wie auf einem Kontoauszug). Praktisch beim Abgleich mit Bankunterlagen, die meist chronologisch aufsteigend sortiert sind. Es ist immer nur eine der beiden Spalten aktiv sortiert.
+
+### Belegdatum
+
+Neben dem Buchungsdatum (Zahlungs-/Erfassungsdatum) zeigt die Spalte **„Belegdatum"** bei rechnungsverknüpften Buchungen das Rechnungsdatum der zugehörigen Rechnung. Bei freien Buchungen ohne Rechnungsbezug bleibt sie leer (–). Hilfreich, um bei rückwirkend erfassten Zahlungen zwischen dem tatsächlichen Buchungsdatum und dem ursprünglichen Rechnungsdatum zu unterscheiden.
 
 ### Nachbuchungen zum Jahreswechsel
 
