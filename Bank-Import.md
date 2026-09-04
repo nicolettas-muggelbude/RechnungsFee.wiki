@@ -103,7 +103,7 @@ Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Konto
 | Datum | Buchungsdatum der Transaktion |
 | Bankbetrag | Grün = Eingang, Rot = Ausgang |
 | Partner / Verwendungszweck | Angaben aus dem CSV |
-| Art | Klassifizierungs-Badge (Geschäftlich / Privat / Privatentnahme / Einlage) |
+| Art | Klassifizierungs-Badge (Geschäftlich / Privat / Privatentnahme / Einlage / Ignoriert) |
 | Buchung / Zuordnung | Status und Aktionen |
 
 ### Status-Badges
@@ -125,7 +125,7 @@ Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Konto
 |--------|-------------|
 | **Suche** | Freitext – durchsucht Partner und Verwendungszweck |
 | **Zeitraum** | Modus **Alle · Jahr · Monat · Tag · Zeitraum** (wie im [Journal](Journal-und-Buchungen#filter--suche)) – fragt direkt beim Server ab, findet also auch ältere Transaktionen jenseits der aktuell geladenen Liste |
-| **Status** | Alle · Offen · Gebucht · Privat |
+| **Status** | Alle · Offen · Gebucht · Privat · Ignoriert |
 
 Der gewählte Zeitraum bleibt beim Wechsel zu einer anderen Seite und zurück erhalten – nur ein Neustart der App setzt ihn auf „Alle" zurück.
 
@@ -224,8 +224,16 @@ Wenn das Konto als **Mischkonto** (privat & geschäftlich) eingerichtet ist, ers
 | Privat | Private Transaktion, wird nicht gebucht |
 | Privatentnahme | Geldentnahme aus dem Betrieb |
 | Einlage | Geldeinlage in den Betrieb |
+| Ignoriert | Wird bei „Automatisch buchen" übersprungen und taucht nicht mehr als „Zuordnung nötig" auf |
 
-Die Klassifizierung lässt sich jederzeit in der Liste nachträglich ändern.
+Bei noch nicht gebuchten Transaktionen erscheinen unter dem Badge zwei kleine Aktionen:
+
+| Aktion | Wirkung |
+|--------|---------|
+| **Privat** | Markiert die Transaktion als privat (wie oben) |
+| **Ignorieren** | Blendet die Transaktion aus dem Abgleich aus, ohne sie einer Kategorie zuzuordnen – z. B. für interne Umbuchungen zwischen eigenen Konten |
+
+Ist eine Transaktion bereits als Privat oder Ignoriert markiert, erscheint stattdessen **„Zurücksetzen"**, um sie wieder als offene, geschäftliche Buchung zu behandeln.
 
 > Kontotyp einstellen: Einstellungen → Konten → Konto bearbeiten → **Kontotyp**
 
