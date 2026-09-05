@@ -104,6 +104,9 @@
   - [Aktivieren / Deaktivieren](Kategorien#kategorie-aktivieren--deaktivieren)
   - [SKR-Konten anpassen](Kategorien#skr-kontonummer-ändern)
   - [Neue Kategorie](Kategorien#neue-kategorie-anlegen)
+- [Steuersätze](Steuersaetze)
+  - [Eigenen Satz anlegen](Steuersaetze#eigenen-steuersatz-anlegen)
+  - [Als Standard festlegen](Steuersaetze#als-standard-festlegen)
 
 **Auswertung**
 - [Unternehmer-Cockpit](Cockpit)
