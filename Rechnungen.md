@@ -19,6 +19,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Fällig bis | Wird aus Datum + Zahlungsziel berechnet |
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (→ [Einmalkunden](#einmalkunden-ohne-stammdaten)) |
+| Bestellnummer des Kunden | Optional – erscheint im PDF (sofern ausgefüllt) und im ZUGFeRD-/XRechnung-XML als BT-13; wandert bei Umwandlung (Angebot → Auftrag/Proforma/Lieferschein → Rechnung) automatisch mit |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
 | Rechnungsrabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag) |
 
