@@ -552,6 +552,14 @@ Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original v
 
 > **Hinweis:** Ob die Mail tatsächlich im „Gesendet"-Ordner des Mailprogramms landet, hängt vom Anbieter ab. Gmail und Outlook speichern gesendete Mails automatisch; bei anderen Anbietern oder eigenen Servern ist das nicht garantiert. Der Zeitstempel in RechnungsFee ist der zuverlässige Nachweis.
 
+### ZUGFeRD-Anhänge (rechnungsbegleitende Dokumente)
+
+Optionales Feature, aktivierbar unter **Einstellungen → Unternehmen → Funktionen** („ZUGFeRD-Anhänge aktivieren"). Damit lassen sich rechnungsbegleitende Dokumente – z. B. ein Stundennachweis oder ein Vertrag – direkt an eine Ausgangsrechnung anhängen. Beim ZUGFeRD-Export werden sie automatisch mit in die PDF/A-3 eingebettet (als `AdditionalReferencedDocument`), statt separat verschickt werden zu müssen.
+
+- Anhänge lassen sich nur bei **Entwürfen** hinzufügen oder entfernen – nach dem Finalisieren bleibt die Rechnung wie jedes andere versendete Dokument unveränderlich.
+- Erlaubte Dateitypen: PDF, JPEG, PNG, TIFF (dieselben wie beim Eingangsrechnungs-Beleg).
+- Ohne ZUGFeRD-Kunden (siehe [Stammdaten](Stammdaten)) hat das Feature keine sichtbare Wirkung, da nur ZUGFeRD-Rechnungen ein eingebettetes XML besitzen, in das sich Anhänge einbetten lassen.
+
 → SMTP einrichten und Vorlagen konfigurieren: [Dokumente per E-Mail senden](E-Mail-Versand)
 
 ---
