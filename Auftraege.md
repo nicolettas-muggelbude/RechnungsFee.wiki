@@ -15,7 +15,7 @@ Aufträge sind verbindliche Auftragsbestätigungen an Kunden. Sie entstehen entw
 
 | Feld | Hinweis |
 |------|---------|
-| Auftragsnummer | Wird automatisch vergeben (`AU-JJNNNN`) |
+| Auftragsnummer | Wird automatisch vergeben (`AU-YY####`) |
 | Datum | Auftragsdatum |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |

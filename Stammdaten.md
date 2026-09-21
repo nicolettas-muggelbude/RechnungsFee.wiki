@@ -316,19 +316,32 @@ Kategorien die in Buchungen verwendet werden, können nicht gelöscht werden.
 
 Erreichbar über **Einstellungen → Nummernkreise**.
 
-Steuert Präfixe und Zähler für automatisch vergebene Nummern:
+Steuert Format und Zähler für automatisch vergebene Nummern. Das Format bestimmt die Nummer
+vollständig, inklusive eines eventuellen Präfixes – im Code gibt es keinen zusätzlichen,
+versteckten Präfix mehr davor (z. B. war „Ausgangsrechnung" früher intern immer mit „RE-"
+vorangestellt, unabhängig vom eingestellten Format; das ist jetzt Teil des Formats selbst).
+
+Platzhalter im Format: `YYYY`/`JJJJ` = Jahr 4-stellig, `YY`/`JJ` = Jahr 2-stellig, `MM` = Monat,
+`TT` = Tag, `#` (Anzahl bestimmt die Stellenzahl) bzw. `NN` = laufende Nummer. Groß-/Kleinschreibung
+spielt dabei keine Rolle.
 
 | Typ | Standard-Format | Beispiel |
 |-----|----------------|---------|
-| Ausgangsrechnung | `YY####` | 260001 |
-| Eingangsrechnung | `YY####` | 260001 |
+| Ausgangsrechnung | `RE-YY####` | RE-260001 |
+| Eingangsrechnung | `ER-YY####` | ER-260001 |
+| Wiederkehrende Rechnungen (optional) | `DA-YY####` | DA-260001 |
 | Gutschrift | `GS-YY####` | GS-260001 |
-| Angebot | `ANG-JJNNNN` | ANG-260001 |
+| Angebot | `ANG-YY####` | ANG-260001 |
 | Lieferschein | `LS-YY####` | LS-260001 |
-| Proforma | `PRF-JJNNNN` | PRF-260001 |
-| Auftrag | `AU-JJNNNN` | AU-260001 |
-| Stornorechnung | `STORNO-JJNNNN` | STORNO-260001 |
+| Proforma | `PRF-YY####` | PRF-260001 |
+| Auftrag | `AU-YY####` | AU-260001 |
+| Stornorechnung | `STORNO-YY####` | STORNO-260001 |
 | Journal | `YY####` | 260001 |
 | Kundennummern | `KD-####` | KD-0001 |
 | Lieferantennummern | `LI-####` | LI-0001 |
 | Artikelnummern | `ART-####` | ART-0001 |
+
+Der Nummernkreis für wiederkehrende Rechnungen ist erst sichtbar, wenn wiederkehrende Rechnungen
+aktiviert sind, und standardmäßig deaktiviert – wiederkehrende Rechnungen zählen dann ganz normal
+im Nummernkreis der Ausgangsrechnungen mit. Einmal aktiviert und für mindestens eine Rechnung
+genutzt, lässt er sich nicht mehr zurückschalten (verhindert doppelt vergebene Rechnungsnummern).

@@ -153,4 +153,4 @@ Beim Löschen wird die Verlinkung zum Angebot automatisch zurückgesetzt – der
 
 - **Kein Buchhaltungsdokument** – Proformas erscheinen nicht in EÜR, UStVA oder Journal; nur die daraus erzeugte Rechnung wird steuerlich relevant
 - **Kein ZUGFeRD** – Proformas werden nie als ZUGFeRD/XRechnung ausgeliefert; die erzeugte Rechnung bekommt ZUGFeRD automatisch wenn der Kunde `ZUGFeRD aktiv` hat
-- **Nummernkreis** `PRF-JJNNNN` – konfigurierbar unter **Einstellungen → Nummernkreise**
+- **Nummernkreis** `PRF-YY####` – konfigurierbar unter **Einstellungen → Nummernkreise**

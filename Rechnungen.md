@@ -581,7 +581,7 @@ Optionales Feature, aktivierbar unter **Einstellungen → Unternehmen → Funkti
 **Was passiert im Hintergrund:**
 - Die Rechnung wird als `Storniert` markiert und ist nicht mehr bearbeitbar
 - Hat die Rechnung bereits gebuchte Zahlungen, werden automatisch **GoBD-konforme Gegenbuchungen** im Journal erstellt
-- Eine eigene **Stornorechnung-Nummer** wird aus dem Nummernkreis `STORNO-JJNNNN` vergeben (z. B. `STORNO-260001`)
+- Eine eigene **Stornorechnung-Nummer** wird aus dem Nummernkreis `STORNO-YY####` vergeben (z. B. `STORNO-260001`)
 - Im Detail-Panel erscheinen **Storniert am**, **Stornorechnung-Nr.** und die **Stornobegründung**; „Fällig bis" wird ausgeblendet
 
 > **Hinweis:** Ein Storno ist **irreversibel**. Die ursprüngliche Rechnung bleibt im System erhalten (GoBD-Anforderung).
@@ -606,7 +606,7 @@ Das **Stornorechnung-PDF** enthält:
 
 ### Nummernkreis anpassen
 
-Das Format der Stornorechnung-Nummern lässt sich unter **Einstellungen → Nummernkreise → Stornorechnungen** anpassen. Standardformat: `STORNO-JJNNNN` → `STORNO-260001`.
+Das Format der Stornorechnung-Nummern lässt sich unter **Einstellungen → Nummernkreise → Stornorechnungen** anpassen. Standardformat: `STORNO-YY####` → `STORNO-260001`.
 
 → Formatoptionen für alle Nummernkreise: [Stammdaten → Nummernkreise](Stammdaten#nummernkreise)
 
