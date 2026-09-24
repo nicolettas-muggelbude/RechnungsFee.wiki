@@ -60,6 +60,8 @@ Aktiviert erscheint ein Auswahlfeld **„Beginn Wirtschaftsjahr"** (Monat). Dana
 
 > **Bekannte Einschränkung:** Die AfA-Zuordnung im Anlagenverzeichnis (Anlage AVEÜR) ist weiterhin kalenderjahrbasiert. Die Gesamtabschreibung über die Nutzungsdauer eines Wirtschaftsguts ist davon nicht betroffen, nur die Zuordnung zu „Jahr X" kann bei abweichendem Wirtschaftsjahr um einige Monate danebenliegen.
 
+> **Wieder deaktivieren:** Die Einstellung lässt sich jederzeit zurücknehmen (z. B. bei einem tatsächlichen Wechsel des Wirtschaftsjahres nach §4a EStG) – RechnungsFee fragt vorher aber ausdrücklich nach, weil die Auswertungen den Zeitraum live berechnen statt ihn dauerhaft zu speichern. Nach dem Deaktivieren rechnen EÜR, Anlage S, Anlage G und GuV für **jede** Jahreszahl wieder mit dem Kalenderjahr – auch rückwirkend für Jahre, die du unter dem abweichenden Wirtschaftsjahr bereits angesehen oder als PDF exportiert hattest. Bereits erzeugte PDF-Dateien selbst bleiben davon unberührt, nur ein erneuter Aufruf derselben Jahreszahl in der App zeigt danach andere Werte.
+
 → Mehr zur Jahresauswahl in den Auswertungen: [Auswertungen → EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
 
 ---
