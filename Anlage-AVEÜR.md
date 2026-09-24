@@ -38,6 +38,8 @@ Statt Löschen: Gut auf **„inaktiv"** setzen – der Abschreibungsplan bleibt 
 
 ## AfA-Berechnung (linear, Monatsprinzip)
 
+> **Bei abweichendem Wirtschaftsjahr:** Die AfA-Jahresaufteilung auf dieser Seite ist immer kalenderjahrbasiert, auch wenn unter [Einstellungen → Unternehmen ein abweichendes Wirtschaftsjahr](Unternehmen-einrichten#abweichendes-wirtschaftsjahr) aktiviert ist (z. B. Landwirtschaft: 01.07.–30.06.). Die Gesamt-AfA über die Nutzungsdauer stimmt weiterhin exakt, nur die Zuordnung zu „Jahr X" kann dann um einige Monate danebenliegen.
+
 Standardmäßig verwendet RechnungsFee die **lineare Abschreibung** nach § 7 Abs. 1 EStG:
 
 ```

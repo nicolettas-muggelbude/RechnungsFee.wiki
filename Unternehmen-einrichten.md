@@ -48,6 +48,22 @@ RechnungsFee prüft diese Werte automatisch und aktiviert die GuV-Auswertung sel
 
 ---
 
+## Abweichendes Wirtschaftsjahr
+
+Tab **Steuer & Recht** → Checkbox **„Abweichendes Wirtschaftsjahr"**.
+
+Für die meisten Betriebe unnötig – standardmäßig aus, ohne Aktivierung rechnet RechnungsFee wie gewohnt mit dem Kalenderjahr (01.01.–31.12.). Relevant nur, wenn dein Wirtschaftsjahr nicht dem Kalenderjahr entspricht, z. B. bei landwirtschaftlichen Betrieben (§4a Abs. 1 Nr. 1 EStG: 01.07.–30.06.).
+
+Aktiviert erscheint ein Auswahlfeld **„Beginn Wirtschaftsjahr"** (Monat). Danach rechnen EÜR, Anlage S, Anlage G und die GuV über den verschobenen Zeitraum statt über das Kalenderjahr, und die Jahresauswahl zeigt dort „2025/2026" statt nur „2025".
+
+> **Jahres-USt bleibt Kalenderjahr:** §18 UStG kennt kein abweichendes Wirtschaftsjahr – die Umsatzsteuererklärung läuft immer nach Kalenderjahr, unabhängig von dieser Einstellung.
+
+> **Bekannte Einschränkung:** Die AfA-Zuordnung im Anlagenverzeichnis (Anlage AVEÜR) ist weiterhin kalenderjahrbasiert. Die Gesamtabschreibung über die Nutzungsdauer eines Wirtschaftsguts ist davon nicht betroffen, nur die Zuordnung zu „Jahr X" kann bei abweichendem Wirtschaftsjahr um einige Monate danebenliegen.
+
+→ Mehr zur Jahresauswahl in den Auswertungen: [Auswertungen → EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung)
+
+---
+
 ## Bankverbindung & Giro-Code
 
 | Feld | Hinweis |

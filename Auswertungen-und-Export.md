@@ -110,6 +110,8 @@ Die EÜR basiert auf dem **Ist-Versteuerungsprinzip (Zuflussprinzip)**: Es zähl
 
 Wirtschaftsjahr auswählen → die EÜR wird sofort berechnet. Standard: letztes abgeschlossenes Jahr.
 
+> Bei aktiviertem [abweichendem Wirtschaftsjahr](Unternehmen-einrichten#abweichendes-wirtschaftsjahr) (z. B. Landwirtschaft: 01.07.–30.06.) zeigt die Auswahl „2025/2026" statt nur „2025" und rechnet über den verschobenen Zeitraum.
+
 ### Aufbau
 
 | Abschnitt | Inhalt |
@@ -202,7 +204,7 @@ Anzeigehilfe für die **Einkommensteuererklärung (§18 EStG)** – zeigt welche
 
 ### Jahresauswahl
 
-Wirtschaftsjahr wählen → Werte werden sofort aus der EÜR berechnet. Standard: letztes abgeschlossenes Jahr.
+Wirtschaftsjahr wählen → Werte werden sofort aus der EÜR berechnet. Standard: letztes abgeschlossenes Jahr. Folgt derselben [Wirtschaftsjahr-Logik wie die EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung) – bei abweichendem Wirtschaftsjahr entsprechend verschoben.
 
 ### KFZ Zeile 18
 
@@ -235,6 +237,8 @@ Erreichbar über **Auswertung → Anlage G** – wird nur angezeigt wenn die Tä
 Bei **Gemischt** erscheint ein Hinweis, dass Anlage G nur für den gewerblichen Anteil gilt und zusätzlich die **Anlage S** auszufüllen ist.
 
 Anzeigehilfe für die **Einkommensteuererklärung (§15 EStG)** – analog zur Anlage S, aber für Gewerbetreibende.
+
+Jahresauswahl folgt derselben [Wirtschaftsjahr-Logik wie die EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung) – inklusive der gezahlten Gewerbesteuer (Z. 52), die dann ebenfalls über den verschobenen Zeitraum statt über das Kalenderjahr summiert wird.
 
 ### Angezeigt werden
 
@@ -339,7 +343,7 @@ Für die **§ 141 AO Schwellenwert-Prüfung** verwendet RechnungsFee den EÜR-Ge
 
 ### Jahresauswahl
 
-Wirtschaftsjahr wählen → GuV wird sofort berechnet. Standard: letztes abgeschlossenes Jahr.
+Wirtschaftsjahr wählen → GuV wird sofort berechnet. Standard: letztes abgeschlossenes Jahr. Folgt derselben [Wirtschaftsjahr-Logik wie die EÜR](Auswertungen-und-Export#eür-einnahmen-überschuss-rechnung) – bei abweichendem Wirtschaftsjahr entsprechend verschoben.
 
 ---
 
@@ -441,11 +445,13 @@ Eingangsrechnungen mit Rechnungsdatum **vor** dem 01.10.2026 sind davon nicht be
 
 Erreichbar über **Auswertung → Jahres-USt**.
 
-RechnungsFee berechnet alle Kennziffern der Jahresumsatzsteuererklärung direkt aus den **Journalbuchungen des Wirtschaftsjahres** und stellt sie als **Anzeigehilfe** bereit – zum manuellen Eintragen in [ELSTER](https://www.elster.de) oder zur Weitergabe an den Steuerberater.
+RechnungsFee berechnet alle Kennziffern der Jahresumsatzsteuererklärung direkt aus den **Journalbuchungen des Kalenderjahres** und stellt sie als **Anzeigehilfe** bereit – zum manuellen Eintragen in [ELSTER](https://www.elster.de) oder zur Weitergabe an den Steuerberater.
+
+> **Immer Kalenderjahr:** Anders als EÜR, Anlage S, Anlage G und GuV bleibt die Jahres-USt auch bei aktiviertem [abweichendem Wirtschaftsjahr](Unternehmen-einrichten#abweichendes-wirtschaftsjahr) beim Kalenderjahr – §18 UStG kennt kein abweichendes Wirtschaftsjahr.
 
 ### Jahresauswahl
 
-Wirtschaftsjahr wählen → alle KZ-Werte werden sofort berechnet. Standard: letztes abgeschlossenes Jahr.
+Kalenderjahr wählen → alle KZ-Werte werden sofort berechnet. Standard: letztes abgeschlossenes Jahr.
 
 ### Kleinunternehmer §19 UStG
 
