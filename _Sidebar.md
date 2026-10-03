@@ -89,6 +89,7 @@
 - [Stammdaten](Stammdaten)
   - [Kunden & Lieferadressen](Stammdaten#lieferadressen)
   - [§25a Differenzbesteuerung](Stammdaten#differenzbesteuerung-25a-ustg)
+  - [Kleinunternehmer §19 UStG](Stammdaten#kleinunternehmer-19-ustg)
   - [Lagerführung-Light](Stammdaten#lagerführung-light-bestandsführung)
 - [Datenübernahme](Datenuebernahme)
   - [Feldzuordnung](Datenuebernahme#schritt-2--feldzuordnung)

@@ -36,7 +36,7 @@ Der neue Satz erscheint sofort in der Liste und steht ab sofort überall dort zu
 
 Der mit **★ Standard** markierte Satz wird beim Anlegen einer neuen Rechnungsposition oder Buchung automatisch vorausgefüllt. Nur ein Satz kann gleichzeitig Standard sein – wird ein anderer als Standard gesetzt, verliert der bisherige automatisch diesen Status.
 
-> Kleinunternehmer nach §19 UStG: Ist das in den Unternehmensdaten hinterlegt, wird unabhängig vom hier gesetzten Standard immer 0 % verwendet – siehe [Unternehmen einrichten](Unternehmen-einrichten).
+> Kleinunternehmer nach §19 UStG: Ist das in den Unternehmensdaten hinterlegt, wird auf dem eigenen Verkauf unabhängig vom hier gesetzten Standard immer 0 % verwendet – siehe [Unternehmen einrichten](Unternehmen-einrichten). Ausnahme: der Einkaufspreis bei Artikel/Fremdleistung in den [Artikel-Stammdaten](Stammdaten#kleinunternehmer-19-ustg) – dort bleibt der echte Steuersatz des Lieferanten wählbar.
 
 ---
 

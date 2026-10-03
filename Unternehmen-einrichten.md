@@ -23,9 +23,10 @@ Erreichbar über **Einstellungen → Unternehmen** in der Seitenleiste.
 Checkbox **„Kleinunternehmer §19 UStG"** aktivieren wenn der Jahresumsatz unter dem Freibetrag liegt.
 
 Effekt:
-- Alle USt-Sätze werden auf 0% gesperrt
+- Alle USt-Sätze auf dem eigenen Verkauf werden auf 0% gesperrt
 - Auf Rechnungen erscheint der gesetzliche Hinweis „Gemäß §19 UStG wird keine Umsatzsteuer berechnet"
 - Keine USt-Zeilen in der Summenberechnung
+- Ausnahme: der Einkaufspreis bei Artikel/Fremdleistung in den [Artikel-Stammdaten](Stammdaten#kleinunternehmer-19-ustg) – dort bleibt ein echtes Steuersatz-Feld für den Lieferanten-Satz sichtbar, da der Lieferant unabhängig vom eigenen §19-Status normal USt berechnet
 
 ---
 

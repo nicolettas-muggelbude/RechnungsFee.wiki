@@ -133,6 +133,17 @@ Artikel für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen un
 | Beschreibung | Langer Freitext – erscheint nicht automatisch auf der Rechnung |
 | Warengruppe / Servicegruppe / Fremdleistungsgruppe | Zuordnung zu einer Gruppe – siehe unten |
 
+### Kleinunternehmer §19 UStG
+
+Ist in den Unternehmensdaten **„Kleinunternehmer §19 UStG"** aktiviert (siehe [Unternehmen einrichten](Unternehmen-einrichten#19-ustg--kleinunternehmer)), ändern sich die Steuer-/Preisfelder je Artikel-Typ:
+
+| Typ | USt-Satz-Feld | Verkaufspreis |
+|-----|---------------|----------------|
+| Dienstleistung | Entfällt komplett – Hinweis „§19 – keine USt" statt Auswahl | Nur noch Brutto (Netto = Brutto) |
+| Artikel / Fremdleistung | Bleibt sichtbar als **„Einkaufs-USt"** – wirkt nur noch auf den Einkaufspreis | Nur noch Brutto (Netto = Brutto) |
+
+Hintergrund: Als Kleinunternehmer wird auf dem eigenen Verkauf nie USt ausgewiesen, unabhängig vom hinterlegten Steuersatz. Der Lieferant, bei dem eingekauft wird, berechnet aber unabhängig vom eigenen §19-Status ganz normal USt – deshalb bleibt bei Artikel/Fremdleistung ein echtes Steuersatz-Feld für den Einkaufspreis nötig und sichtbar.
+
 ### Gruppen (Warengruppe, Servicegruppe, Fremdleistungsgruppe)
 
 Artikel können Gruppen zugeordnet werden. Gruppen sind je Typ getrennt:
