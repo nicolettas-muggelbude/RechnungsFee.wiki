@@ -108,7 +108,7 @@ Sobald der Kunde gezahlt hat:
 2. **„✓ Zahlung eingegangen"** klicken
 3. Im grünen Formular wählen:
    - **Zahlungsart:** Bank · PayPal · Karte · Bar
-   - **Zahlungsdatum** (Standard: heute)
+   - **Zahlungsdatum** – per Schnellauswahl-Knopf (**Heute** / **Proforma-Datum** / **Leistungsdatum**, letzterer nur wenn ein Leistungszeitraum hinterlegt ist) oder manuell; Standard richtet sich nach der zuletzt genutzten Auswahl
 4. **„✓ Zahlung buchen & Rechnung erstellen"** klicken
 
 RechnungsFee erledigt automatisch:
