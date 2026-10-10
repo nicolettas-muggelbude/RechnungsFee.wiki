@@ -133,6 +133,8 @@ Artikel für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen un
 | Beschreibung | Langer Freitext – erscheint nicht automatisch auf der Rechnung |
 | Warengruppe / Servicegruppe / Fremdleistungsgruppe | Zuordnung zu einer Gruppe – siehe unten |
 
+> **Warum zeigt VK-Netto/VK-Brutto manchmal 4 statt 2 Nachkommastellen?** Nur der Preis, den man tatsächlich eingegeben hat, ist auf den Cent gerundet – der jeweils andere, daraus abgeleitete Preis wird intern mit 4 Nachkommastellen geführt, nicht gerundet. Würde man beide Preise auf 2 Nachkommastellen runden, könnten Netto- und Brutto-Rechnung mit demselben Artikel bei größeren Mengen um 1–2 Cent voneinander abweichen, weil sich der Rundungsfehler mit der Menge vervielfacht. Die 4-Nachkommastellen-Anzeige ist also bewusst – kein Rundungsfehler, sondern die Rohdaten für eine exakte Berechnung.
+
 ### Kleinunternehmer §19 UStG
 
 Ist in den Unternehmensdaten **„Kleinunternehmer §19 UStG"** aktiviert (siehe [Unternehmen einrichten](Unternehmen-einrichten#19-ustg--kleinunternehmer)), ändern sich die Steuer-/Preisfelder je Artikel-Typ:
