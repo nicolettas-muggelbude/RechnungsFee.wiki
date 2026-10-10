@@ -33,9 +33,9 @@ Der Abschnittstitel zeigt dir direkt den Status: **aktiv** (grün) wenn ein Bund
 | **Vierteljährlich** | 10. des auf das Quartal folgenden Monats (z. B. Q1 → 10. April) |
 | **Mit Dauerfristverlängerung** | Jeweils einen Monat später |
 
-Den UStVA-Rhythmus stellst du ebenfalls unter **Stammdaten → Unternehmen → Steuer & Recht → Voranmeldungsrhythmus** ein.
+Den UStVA-Rhythmus stellst du ebenfalls unter **Stammdaten → Unternehmen → Steuer & Recht → Voranmeldungsrhythmus** ein. Monatlich gilt ab einer Vorjahres-Zahllast über 9.000 € (§18 Abs. 2 UStG), sonst reicht vierteljährlich.
 
-Kleinunternehmer (§19 UStG) sind von der UStVA befreit – für sie erscheinen keine UStVA-Fristen.
+Kleinunternehmer (§19 UStG) sind von der UStVA befreit – für sie erscheinen keine UStVA-Fristen. Das Gleiche gilt, wenn das Finanzamt dich nach §18 Abs. 2 Satz 3 UStG (Vorjahres-Zahllast ≤ 2.000 €) ausdrücklich von der Abgabepflicht befreit hat: Wähle dafür im Voranmeldungsrhythmus die Option **„Keine USt-VA"** – aktivierst du die Kleinunternehmerregelung, wird diese Option automatisch vorausgewählt.
 
 ### ESt-Vorauszahlungen – Einkommensteuer
 
