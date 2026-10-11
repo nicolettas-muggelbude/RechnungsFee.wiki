@@ -72,6 +72,8 @@ Name, Adresse, Steuernummer/USt-ID.
 ### Schritt 2 – Konten
 Bankkonto mit IBAN und BIC hinterlegen. Wird auf Ausgangsrechnungen für die Überweisung gedruckt.
 
+Über den Button **„Bankname und BIC aus IBAN per Web"** lassen sich beide Felder automatisch befüllen – die IBAN wird dafür an den Fremdanbieter openiban.com gesendet (Hinweis wird im Formular angezeigt).
+
 **Giro-Code (QR-Zahlung):** Optional aktivieren → QR-Code erscheint auf der Rechnung, Kunde kann per Banking-App zahlen.
 
 ### Schritt 3 – Kassenbestand

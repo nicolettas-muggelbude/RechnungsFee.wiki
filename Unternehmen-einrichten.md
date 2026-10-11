@@ -78,6 +78,8 @@ Aktiviert erscheint ein Auswahlfeld **„Beginn Wirtschaftsjahr"** (Monat). Dana
 
 Mit aktivem Giro-Code erscheint auf offenen Ausgangsrechnungen ein EPC-QR-Code (GiroCode). Wenn Skonto gesetzt ist, werden automatisch **zwei QR-Codes** nebeneinander gedruckt – links der Skonto-Betrag mit Frist, rechts der Vollbetrag.
 
+**Bankname und BIC automatisch ermitteln:** Button neben dem IBAN-Feld fragt openiban.com (Fremdanbieter) ab und füllt Bank und BIC aus der eingegebenen IBAN. Schlägt die Abfrage fehl (z. B. keine Internetverbindung), bleiben beide Felder zur manuellen Eingabe offen.
+
 ---
 
 ## Standard-Zahlungsziel & Skonto
