@@ -79,8 +79,10 @@ Das Dokument kann jederzeit ersetzt oder entfernt werden. Es wird mit der Vorlag
 Beim App-Start prüft RechnungsFee alle aktiven, nicht beendeten Vorlagen. Ist das **„Nächster Entwurf"**-Datum erreicht oder überschritten, wird automatisch:
 
 1. Ein Entwurf (ohne Rechnungsnummer) im Bereich **Rechnungen → Ausgang** erstellt
-2. Das nächste Datum um das eingestellte Intervall vorgerückt
+2. Das nächste Datum bis zur nächsten **zukünftigen** Periode vorgerückt
 3. Ein grünes Banner in der Vorlage-Übersicht angezeigt
+
+> War die App länger nicht offen und sind dadurch mehrere Perioden überfällig (z. B. 3 Monate bei einer monatlichen Vorlage), landen alle verpassten Perioden in **einem einzigen** Entwurf statt in mehreren einzelnen – mit je einem Positionsblock pro Periode, ab der zweiten Periode mit Zeitraum-Hinweis in der Beschreibung (z. B. „Wartung (Periode 11.07.2026)"). So musst du die App nicht mehrfach neu starten, um alle Rückstände einzeln nachzuholen.
 
 > Die Entwürfe müssen manuell **finalisiert** werden (Rechnungen → Entwurf öffnen → „Finalisieren"). Dabei wird die Rechnungsnummer vergeben.
 
@@ -91,7 +93,7 @@ Beim App-Start prüft RechnungsFee alle aktiven, nicht beendeten Vorlagen. Ist d
 Um einen Entwurf außerhalb des Zeitplans zu erstellen:
 
 1. Vorlage in der Übersicht anklicken → Detail-Panel öffnet sich → **„RE-Entwurf jetzt erstellen"**
-2. Das nächste Datum rückt dabei um ein Intervall vor
+2. Das nächste Datum rückt dabei bis zur nächsten zukünftigen Periode vor (sind mehrere Perioden überfällig, werden sie wie beim automatischen Check in einem Entwurf gebündelt)
 
 > Der Button ist bei beendeten Vorlagen deaktiviert.
 
@@ -168,5 +170,6 @@ Sind diese Bedingungen nicht erfüllt, muss stattdessen **„Beenden"** verwende
 
 - Wiederkehrende Rechnungen erzeugen nur **Ausgangsrechnungen**
 - Der Entwurf wird **einmal pro Fälligkeitstag** erstellt – auch wenn die App mehrfach gestartet wird
-- Ist die App am Fälligkeitstag nicht gestartet, wird der Entwurf beim nächsten Start nachgeholt
+- Ist die App am Fälligkeitstag nicht gestartet, werden alle inzwischen verpassten Perioden beim nächsten Start **gebündelt in einem Entwurf** nachgeholt (nicht nacheinander über mehrere App-Starts)
+- Das Rechnungsdatum eines Entwurfs ist immer der tatsächliche Erstellungstag, nicht der (ggf. vergangene) Periodentermin der Vorlage (§14 Abs. 4 UStG)
 - Für wiederkehrende **Ausgaben** (Fixkosten, Miete): → [Journal & Buchungen](Journal-und-Buchungen)
