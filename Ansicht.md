@@ -43,3 +43,14 @@ Legt fest ob die App hell oder dunkel dargestellt wird, unabhängig von der Syst
 | **Dunkel** | Immer dunkles Design, unabhängig davon ob das Betriebssystem gerade hell ist. |
 
 > Die Einstellung wird sofort übernommen – kein Neustart nötig.
+
+---
+
+## Menü-Akzentfarben
+
+Färbt den linken Rand der Menübereiche in der Seitenleiste ein, zur schnelleren Orientierung.
+
+| Option | Verhalten |
+|--------|-----------|
+| **Aus** (Standard) | Alle Menübereiche sind einheitlich grau. |
+| **An** | Jeder Bereich bekommt einen eigenen farbigen Rand: Fakturierung (Blau), Buchhaltung (Violett), Auswertung (Türkis), Stammdaten (Fuchsia), Einstellungen (Grau). |
