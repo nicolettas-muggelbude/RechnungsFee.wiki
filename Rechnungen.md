@@ -488,7 +488,7 @@ Rechnungen, Angebote, Aufträge, Proforma-Rechnungen und Lieferscheine können e
 
 **Einstellungen → Unternehmen → Tab „Funktionen"**
 
-Direkt unter dem Skonto-Block liegen „Einleitungstext für Rechnung" und „Schlusstext für Rechnung" – das ist der Basistyp, immer sichtbar. Sobald eine der Optionen Lieferscheine, Angebote, Aufträge oder Proforma aktiviert ist, erscheint darunter ein eigenes Textfeld-Paar für genau diesen Dokumenttyp.
+Unter dem Skonto-Block und dem [eigenen Zahlungshinweis](Unternehmen-einrichten#zahlungshinweis) liegen „Einleitungstext für Rechnung" und „Schlusstext für Rechnung" – das ist der Basistyp, immer sichtbar. Sobald eine der Optionen Lieferscheine, Angebote, Aufträge oder Proforma aktiviert ist, erscheint darunter ein eigenes Textfeld-Paar für genau diesen Dokumenttyp.
 
 > **Kein Durchreichen zwischen Typen.** Ein leeres Angebots-Feld übernimmt *nicht* den Rechnungstext – jeder Dokumenttyp hat seinen eigenen, unabhängigen Standard. Bleibt er leer, erscheint auf diesem Dokumenttyp einfach kein Standardtext (außer dem eingebauten Vorlage-1-Satz, siehe unten).
 

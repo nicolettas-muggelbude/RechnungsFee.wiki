@@ -94,6 +94,43 @@ Diese Werte werden als Vorschlag in neue Rechnungen übernommen. Pro Kunde und p
 
 ---
 
+## Zahlungshinweis
+
+**Einstellungen → Unternehmen → Tab „Funktionen" → Rechnungs-PDF**
+
+Mit **„Zahlungshinweis anzeigen"** erscheint auf offenen Ausgangsrechnungen unter dem Rechnungsbetrag ein Satz mit Betrag, Fälligkeit und Bankverbindung. Voraussetzung ist eine hinterlegte IBAN. Ist die Option aus, erscheint gar kein Zahlungshinweis.
+
+### Eigener Zahlungshinweis
+
+Im Feld **„Eigener Zahlungshinweis (optional)"** (unter Zahlungsziel und Skonto) kannst du den Satz selbst formulieren. Diese Platzhalter werden beim Erstellen der Rechnung durch die echten Werte ersetzt:
+
+| Platzhalter | Wird ersetzt durch |
+|-------------|--------------------|
+| `{rechnungsnummer}` | Rechnungsnummer |
+| `{betrag}` | Rechnungsbetrag (brutto), z. B. `1.280,00 €` |
+| `{faellig_am}` | Fälligkeitsdatum (ohne Fälligkeit: „sofort") |
+| `{iban}` | deine IBAN |
+| `{bic}` | deine BIC |
+| `{kunde}` | Name des Kunden (Firma, sonst Vor- und Nachname) |
+| `{firmenname}` | dein Firmenname (sonst Vor- und Nachname) |
+
+Beispiel:
+
+```
+Bitte begleiche den Betrag von {betrag} bis spätestens {faellig_am} unter Angabe von {rechnungsnummer}.
+```
+
+- **Feld leer = Standardsatz.** Der Standardsatz steht grau im leeren Feld und wird gedruckt, solange du nichts einträgst:
+  `Bitte überweisen Sie {betrag} bis {faellig_am} unter Angabe der Rechnungsnummer {rechnungsnummer} auf IBAN {iban} · BIC {bic}.`
+- **„Standardsatz als Vorlage übernehmen"** kopiert diesen Satz ins Feld, damit du ihn abändern kannst statt von vorn zu tippen.
+- **Unbekannte Platzhalter** (z. B. Tippfehler wie `{betrg}`) bleiben unverändert im Text stehen – prüfe deinen Satz am besten einmal in der Vorschau.
+- **Keine BIC hinterlegt?** Beim Standardsatz lässt RechnungsFee den BIC-Teil automatisch weg. In deinem eigenen Text musst du `{bic}` dann selbst entfernen.
+- **Finalisierte Rechnungen bleiben unverändert.** Der Satz wird beim Finalisieren zusammen mit deinen Absenderdaten eingefroren (GoBD); eine spätere Änderung wirkt nur auf neue Rechnungen.
+
+> **Nur Vorlage 0 (Fließtext).** Die tabellarische Vorlage 1 zeigt Bankdaten und Zahlungsziel als feste Zeilen im Bezahldaten-Block statt als Satz – dort wird der eigene Text nicht verwendet.
+
+---
+
 ## PDF-Vorlage
 
 | Vorlage | Design |
