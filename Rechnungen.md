@@ -519,7 +519,7 @@ stellen wir Ihnen folgende Leistungen in Rechnung:
 
 ### Vorlage 1 (Grün)
 
-In der grünen Vorlage (Vorlage 1) ersetzt der Einleitungstext den eingebauten Standardsatz „Vielen Dank für Dein Vertrauen…" – dieser eingebaute Satz erscheint **nur noch auf Rechnungen**, nicht mehr auf Angeboten, Aufträgen oder Proforma-Rechnungen ohne eigenen Text. Die persönliche Anrede (Standard „Hallo Vorname Nachname,") steht bei allen Dokumenttypen immer davor – Wortlaut einstellbar, siehe [Anrede](Unternehmen-einrichten#anrede). In Vorlage 0 erscheint eine Anrede nur, wenn du dort einen Satz einträgst. Der Schlusstext hat in Vorlage 1 keinen eigenen eingebauten Satz.
+In der grünen Vorlage (Vorlage 1) ersetzt der Einleitungstext den eingebauten Standardsatz „Vielen Dank für Dein Vertrauen…" – dieser eingebaute Satz erscheint **nur noch auf Rechnungen**, nicht mehr auf Angeboten, Aufträgen oder Proforma-Rechnungen ohne eigenen Text. Die persönliche Anrede (Standard „Hallo Vorname Nachname,") steht bei allen Dokumenttypen immer davor – Wortlaut einstellbar, siehe [Anrede](Unternehmen-einrichten#anrede). In Vorlage 0 erscheint eine Anrede nur, wenn du dort einen Satz einträgst. Der Schlusstext hat in Vorlage 1 keinen eigenen eingebauten Satz; er steht mit einer Leerzeile Abstand bündig unter dem Bank-Block (gleiche Breite und Position wie die Box).
 
 ---
 
