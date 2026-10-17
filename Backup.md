@@ -80,8 +80,19 @@ Das ist die wichtigste Schutzebene. Konfiguriert einmalig unter **Backup → Tab
 2. Vollständiges ZIP wird aus Datenbank + Belegen gepackt
 3. ZIP wird mit **AES-256-GCM** verschlüsselt (PBKDF2, 100.000 Iterationen)
 4. Verschlüsselte Datei wird auf alle konfigurierten Ziele kopiert
+5. Pro Ziel werden ältere RechnungsFee-Backups über der eingestellten Anzahl gelöscht (siehe unten)
 
-**Dateiname auf dem Ziel:** `RechnungsFee-Backup-JJJJ-MM-TT.zip.enc`
+**Dateiname auf dem Ziel:** `rechnungsfee_JJJJMMTT_HHMMSS.zip.enc` (z. B. `rechnungsfee_20261017_183012.zip.enc`)
+
+### Anzahl externer Backups
+
+Feld **„Backups behalten … je Ziel"** (Standard **5**, 1–999). Nach jedem **erfolgreichen** Backup bleiben in jedem Zielordner nur die neuesten Backups in dieser Anzahl erhalten, die ältesten werden gelöscht – auf USB, eingebundenem NAS und direkt per SMB gleichermaßen.
+
+- Gelöscht werden **nur** Dateien nach dem Muster `rechnungsfee_JJJJMMTT_HHMMSS.zip.enc`. Andere Dateien im selben Ordner (auch selbst umbenannte Backups) bleiben unberührt.
+- Schlägt das Backup auf ein Ziel fehl, wird dort auch nichts gelöscht.
+- Die lokalen Snapshots (Ebene 1) sind davon unabhängig und fest auf 5 begrenzt.
+
+> **Nach dem Update:** Hattest du bisher schon mehr als 5 externe Backups im Ordner, werden beim nächsten Beenden die ältesten bis auf die eingestellte Anzahl entfernt. Willst du mehr behalten, stelle die Anzahl vorher hoch.
 
 ### Warum immer verschlüsselt?
 
@@ -99,6 +110,7 @@ Unter **Backup → „Automatisches Backup beim Beenden"**:
   - USB: z. B. `/media/usb/backup` (Linux), `E:\backup` (Windows)
   - Netzlaufwerk: beliebiger Pfad, der vom OS eingebunden ist
 - **Passwort:** Pflichtfeld wenn mindestens ein Ziel gesetzt ist; mindestens 12 Zeichen empfohlen
+- **Backups behalten:** wie viele Backups je Ziel aufbewahrt werden (Standard 5)
 - **Einstellungen speichern** klicken
 
 Beide Ziele werden parallel befüllt. Ein zweites Ziel bietet Redundanz (z. B. NAS + USB).
