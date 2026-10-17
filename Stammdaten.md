@@ -10,6 +10,8 @@ Erreichbar über **Stammdaten → Kunden**.
 |------|---------|
 | Kundennummer | Wird automatisch vergeben (überschreibbar) |
 | Firmenname / Name | Erscheint auf Rechnungen |
+| Anrede | Frau / Herr / divers / keine Angabe – für die Platzhalter `{anrede}` und `{sehr_geehrte}` im [Anrede-Satz](Unternehmen-einrichten#anrede) (z. B. „Sehr geehrte Frau Grün,") |
+| Eigene Anrede auf Dokumenten | Optional, z. B. „Liebe {vorname}," – ersetzt für diesen Kunden den Anrede-Satz aus den Unternehmenseinstellungen; dieselben Platzhalter möglich |
 | Adresse | Für Rechnungsanschrift |
 | E-Mail | Für E-Mail-Versand |
 | USt-IdNr. / Steuernummer | Aktiviert automatisch ZUGFeRD (B2B), sobald Firmenname + Kennung ausgefüllt sind. Bei Kunden in Deutschland und im Drittland akzeptiert das Feld sowohl USt-IdNr. als auch Steuernummer. Bei EU-Kunden (außer Deutschland) ist zwingend eine gültige USt-IdNr. nötig – der Wert fließt unverändert in die Zusammenfassende Meldung für innergemeinschaftliche Lieferungen ein, eine Steuernummer wäre dort ungültig. RechnungsFee warnt bei EU-Kunden/Lieferanten, wenn das eingetragene Format nicht zum gewählten Land passt (z. B. Niederlande: NL + 9 Ziffern + B + 2 Ziffern); Link „Bei BZSt online prüfen (eVatR)" führt direkt zur amtlichen Online-Abfrage. Checkbox „Über BZSt bestätigt" hält mit Datum fest, dass die Nummer verifiziert wurde |

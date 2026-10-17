@@ -2,6 +2,8 @@
 
 Erreichbar über **Einstellungen → Unternehmen** in der Seitenleiste.
 
+> **Speichern pro Tab:** Jeder Tab prüft beim Speichern nur seine eigenen Pflichtfelder – „Firma" z. B. Anschrift und IBAN, „Steuer & Recht" Steuernummer bzw. USt-IdNr. Eine Einstellung unter „Funktionen" lässt sich also auch speichern, wenn im Tab „Firma" noch etwas unvollständig ist. Ausnahme: Hast du in einem anderen Tab etwas geändert, aber noch nicht gespeichert, wird dieser mitgeprüft; die Meldung nennt dann Tab und Feld (z. B. „Tab „Firma" – IBAN: Zu wenig Zeichen").
+
 ---
 
 ## Stammdaten
@@ -71,7 +73,7 @@ Aktiviert erscheint ein Auswahlfeld **„Beginn Wirtschaftsjahr"** (Monat). Dana
 
 | Feld | Hinweis |
 |------|---------|
-| IBAN | Pflicht für Zahlungshinweis auf der Rechnung |
+| IBAN | Pflicht für Zahlungshinweis auf der Rechnung. Wird beim Speichern geprüft: deutsche IBAN genau 22 Zeichen, bei allen Ländern zusätzlich die Prüfziffer |
 | BIC | Optional, empfohlen für internationale Überweisungen |
 | Bank | Name der Bank (erscheint auf Rechnung) |
 | **Giro-Code aktiv** | QR-Code auf Ausgangsrechnungen einblenden |
@@ -128,6 +130,41 @@ Bitte begleiche den Betrag von {betrag} bis spätestens {faellig_am} unter Angab
 - **Finalisierte Rechnungen bleiben unverändert.** Der Satz wird beim Finalisieren zusammen mit deinen Absenderdaten eingefroren (GoBD); eine spätere Änderung wirkt nur auf neue Rechnungen.
 
 > **Nur Vorlage 0 (Fließtext).** Die tabellarische Vorlage 1 zeigt Bankdaten und Zahlungsziel als feste Zeilen im Bezahldaten-Block statt als Satz – dort wird der eigene Text nicht verwendet.
+
+---
+
+## Anrede
+
+**Einstellungen → Unternehmen → Tab „Funktionen" → Rechnungs-PDF**, direkt über dem Einleitungstext.
+
+Im Feld **„Anrede (optional)"** legst du fest, mit welchem Satz Rechnungen, Gutschriften, Angebote, Aufträge und Proforma-Rechnungen den Kunden ansprechen. Die Anrede steht zwischen Dokumenttitel und Einleitungstext. Diese Platzhalter werden durch die Daten des Kunden ersetzt:
+
+| Platzhalter | Wird ersetzt durch |
+|-------------|--------------------|
+| `{vorname}` | Vorname des Kunden |
+| `{nachname}` | Nachname des Kunden |
+| `{firma}` | Firmenname des Kunden (bei Einmalkunden der eingetragene Name) |
+| `{anrede}` | „Herr" oder „Frau" – je nach Anrede im [Kundenstamm](Stammdaten#kunden) |
+| `{sehr_geehrte}` | „Sehr geehrter Herr" / „Sehr geehrte Frau"; bei „divers" oder ohne Angabe geschlechtsneutral „Guten Tag" + Vorname |
+
+Beispiele:
+
+| Eingabe | Ergebnis |
+|---------|----------|
+| *(leer – Standard)* | Hallo Sandra Grün, |
+| `{sehr_geehrte} {nachname},` | Sehr geehrte Frau Grün, · bei divers: Guten Tag Sandra Grün, |
+| `Hallo {anrede} {nachname},` | Hallo Frau Grün, |
+| `Hallo Team {firma},` | Hallo Team Grün GmbH, |
+
+- **Feld leer = Standard** `Hallo {vorname} {nachname},` (grau im Feld). Fehlt beim Kunden der Nachname, wird daraus einfach „Hallo Sandra,".
+- **Ersatzanrede:** Fehlt beim Kunden ein Wert, den dein Satz braucht – kein Vor- und Nachname, bei `{anrede}` keine Angabe Herr/Frau, bei `{firma}` kein Firmenname –, wird stattdessen die **Ersatzanrede** gedruckt. Leer = „Hallo,". Sinnvoll für förmliche Sätze z. B. „Sehr geehrte Damen und Herren,".
+- **Für `{anrede}` und `{sehr_geehrte}`** muss beim Kunden die Anrede (Frau/Herr/divers) hinterlegt sein. Wer `{sehr_geehrte}` nutzt, ist auch ohne diese Angabe abgesichert (neutrale Form).
+- **Pro Kunde überschreibbar:** Im Kundenstamm gibt es zusätzlich das Feld **„Eigene Anrede auf Dokumenten"** (z. B. „Liebe Sandra,"). Ist es gefüllt, ersetzt es für diesen Kunden den Satz von hier – mit denselben Platzhaltern.
+- **Unbekannte Platzhalter** (Tippfehler wie `{vornahme}`) bleiben unverändert im Text stehen.
+
+> **Vorlage 0 und Vorlage 1:** Die grüne Vorlage 1 zeigt die Anrede immer (ohne eigenen Satz mit dem Standard). Die Standardvorlage 0 zeigt sie **nur**, wenn du hier einen Satz einträgst oder beim Kunden eine eigene Anrede hinterlegt ist – ohne Eintrag bleibt Vorlage 0 wie bisher ohne Anrede.
+
+> **Bereits finalisierte Dokumente:** Der Anrede-Satz wird beim Finalisieren zusammen mit deinen Absenderdaten eingefroren. Dokumente, die vor Einführung dieser Einstellung (v0.7.3) finalisiert wurden, behalten ihre bisherige Anrede „Hallo Vorname,".
 
 ---
 
