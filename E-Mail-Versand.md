@@ -2,6 +2,8 @@
 
 RechnungsFee kann Rechnungen, Angebote, Proforma-Rechnungen und Auftragsbestätigungen direkt per E-Mail versenden – **PDF und Dokumentenpakete inklusive**.
 
+> **Eingehende Rechnungen per Mail?** Die holt das **Rechnungspostfach** (IMAP) im selben Tab – siehe [Rechnungen aus dem Mailpostfach übernehmen](Rechnungen#rechnungen-aus-dem-mailpostfach-übernehmen).
+
 ---
 
 ## Drei Versandwege

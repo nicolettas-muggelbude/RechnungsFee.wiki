@@ -307,6 +307,46 @@ Fehlt Tesseract, erscheint im Import-Dialog ein Hinweis mit dem passenden Instal
 
 ---
 
+## Rechnungen aus dem Mailpostfach übernehmen
+
+Kommen deine Eingangsrechnungen per Mail, kann RechnungsFee die Anhänge direkt aus dem Postfach holen – kein Speichern und erneutes Hochladen mehr. Ab v0.7.4.
+
+### Einrichten
+
+**Einstellungen → Unternehmen → Tab „E-Mail" → Rechnungspostfach (IMAP)**
+
+| Feld | Hinweis |
+|------|---------|
+| Rechnungspostfach aktivieren | Blendet unter Eingangsrechnungen den Knopf „📬 Postfach" ein |
+| IMAP-Server, Port | z. B. `imap.example.de`, Port **993** (SSL/TLS) oder **143** (STARTTLS) |
+| Benutzername, Passwort | Zugangsdaten des Postfachs; bei Gmail ein **App-Passwort** |
+| Ordner | Aus welchem Ordner abgerufen wird – Standard `INBOX` (Posteingang) |
+| Beim Start automatisch abrufen | Ruft das Postfach einmal bei jedem Start von RechnungsFee ab (Standard aus) |
+| Selbstsigniertes Zertifikat akzeptieren | Nur für einen vertrauenswürdigen eigenen Mailserver; Zertifikat wird beim ersten Abruf gemerkt, wie beim [SMTP-Versand](E-Mail-Versand) |
+
+Nach dem Speichern prüft **„Verbindung testen"** Anmeldung und Ordner – ohne etwas im Postfach zu verändern.
+
+> **Tipp:** Am besten ein eigenes Postfach oder einen eigenen Ordner nur für Eingangsrechnungen verwenden (z. B. per Weiterleitung oder Filterregel im Mailprogramm). Dann landen dort keine privaten Mails.
+
+> **Microsoft-Konten** (Outlook.com, Microsoft 365) werden noch nicht unterstützt – dort ist eine OAuth-Anmeldung vorgeschrieben. Eine Lösung über ein Thunderbird-Add-on ist geplant.
+
+### Abrufen und übernehmen
+
+1. **Rechnungen → Eingang → „📬 Postfach"** öffnen (die Zahl zeigt offene Einträge)
+2. **„Postfach abrufen"**:
+   - PDF- und XML-Anhänge (auch ZUGFeRD/XRechnung) landen in der **Importliste**
+   - die verarbeitete Mail wird im Postfach in den Unterordner **„RechnungsFee/verarbeitet"** verschoben
+   - Mails **ohne** Rechnungsanhang bleiben unverändert liegen (auch ihr Gelesen-Status)
+   - bereits bekannte Anhänge (schon in der Liste oder schon als Beleg vorhanden) werden nicht doppelt angeboten
+3. Pro Eintrag:
+   - **„Ansehen"** – Datei öffnen
+   - **„Übernehmen"** – startet den gewohnten [Import](#rechnung-importieren-pdf--zugferd--xrechnung--scan): Daten prüfen, speichern, die Datei wird als Beleg angehängt. Erst danach verschwindet der Eintrag aus der Liste.
+   - **„Verwerfen"** – für Anhänge, die keine Rechnung sind (AGB, Werbung). Sie werden beim nächsten Abruf nicht erneut angeboten.
+
+**Automatisch gebucht oder angelegt wird nichts** – jede Rechnung prüfst du selbst, genau wie beim Einzelimport. Pro Abruf werden bis zu 50 Mails verarbeitet; liegen mehr im Ordner, einfach erneut abrufen.
+
+---
+
 ## Offene Verbindlichkeiten
 
 **Seitenleiste → Verbindlichkeiten**
