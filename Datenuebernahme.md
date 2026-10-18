@@ -154,3 +154,40 @@ Die Übersicht der gespeicherten Mappings ist auf der Datenübernahme-Seite am u
 ---
 
 > **Hinweis:** Die Datenübernahme legt Nummernkreise (Kundennummer, Lieferantennummer, Artikelnummer) automatisch korrekt fort – auch wenn importierte Nummern höher sind als der aktuelle Zähler.
+
+---
+
+## Rechnungen & Belege aus dem Altsystem
+
+Ab v0.7.4 lässt sich neben den Stammdaten auch die **Rechnungs- und Beleghistorie** übernehmen – getestet mit den Papierkram-Exporten (`Einstellungen → Export`): `rechnungen.csv` für Ausgangsrechnungen und `belege.csv` für Eingangsrechnungen/Belege.
+
+**Datenübernahme → Tab „Rechnungen & Belege"**
+
+1. **CSV-Typ** wählen: *Ausgangsrechnungen* oder *Eingangsrechnungen & Belege*. Über **„Muster-CSV herunterladen"** siehst du das erwartete Format.
+2. Datei wählen → **„Vorschau laden"**. Die Vorschau prüft jede Zeile (Nummer, Datum, Partner, Brutto) und zeigt Fehler und Hinweise, ohne etwas zu speichern.
+3. Bei Belegen: **Kategorien ausdrücklich zuordnen.** Jede Kategorie aus der CSV braucht eine RechnungsFee-Kategorie – sie steuert Konten und Vorsteuer, deshalb wird nichts automatisch geraten. Danach **„Vorschau mit Zuordnung aktualisieren"**.
+4. Importieren → **Import-Ergebnis** mit Status je Zeile.
+
+### Was übernommen wird
+
+- **Original-Rechnungsnummern**, Rechnungs- und Fälligkeitsdaten
+- **Zahlungen** mit ihrem ursprünglichen Zahlungsdatum – gebucht wie bei manueller Erfassung (Journal, Signatur, Zuflussprinzip)
+- Kunden/Lieferanten werden über die Stammdaten zugeordnet (vorher die [Stammdaten importieren](#ablauf-5-schritte)); unbekannte Partner werden als Freitext übernommen
+- Offene Rechnungen erscheinen in offenen Posten und im Kontokorrent
+
+### Was bewusst abgewiesen wird
+
+| Fall | Grund |
+|------|-------|
+| Gemischte oder ungewöhnliche Steuersätze (nur 0, 7 und 19 % werden akzeptiert) | Die CSV enthält nur Summen je Rechnung – die Aufteilung auf die Sätze ist nicht rekonstruierbar, die UStVA wäre falsch |
+| Belege aus dem EU-Ausland/Drittland | Reverse Charge (§13b) lässt sich aus der CSV nicht sicher ableiten |
+| Teilzahlungen | Die CSV enthält nur das letzte Zahlungsdatum – frühere Raten würden falsch datiert |
+| Bereits vorhandene Nummern, Zukunftsdaten, inkonsistente Beträge | Schutz vor Doppelten und Fehlbuchungen |
+
+Diese Rechnungen bitte manuell erfassen.
+
+### Importierte Rechnungen
+
+Importierte Ausgangsrechnungen sind als **„importiert"** gekennzeichnet: Das Original wurde im Altsystem ausgestellt. Deshalb erzeugt RechnungsFee daraus **keine neuen PDFs, keine E-Mails und keine Mahnungen** – sonst entstünde eine zweite Rechnung über dieselbe Leistung. Das Original-PDF aus dem Altsystem kannst du als Beleg anhängen.
+
+> **Tipp:** Erst die Stammdaten (Kunden, Lieferanten) importieren, dann Rechnungen und Belege – dann werden Partner zugeordnet statt als Freitext übernommen.
