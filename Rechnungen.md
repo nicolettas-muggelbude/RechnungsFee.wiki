@@ -334,16 +334,26 @@ Nach dem Speichern prüft **„Verbindung testen"** Anmeldung und Ordner – ohn
 
 1. **Rechnungen → Eingang → „📬 Postfach"** öffnen (die Zahl zeigt offene Einträge)
 2. **„Postfach abrufen"**:
-   - PDF- und XML-Anhänge (auch ZUGFeRD/XRechnung) landen in der **Importliste**
-   - die verarbeitete Mail wird im Postfach in den Unterordner **„RechnungsFee/verarbeitet"** verschoben
-   - Mails **ohne** Rechnungsanhang bleiben unverändert liegen (auch ihr Gelesen-Status)
+   - PDF- und XML-Anhänge (auch ZUGFeRD/XRechnung) **neuer** Mails landen in der **Importliste** – geprüft werden nur Mails, die seit dem letzten Abruf eingegangen sind
+   - im Postfach ändert sich beim Abruf **nichts** (auch nicht der Gelesen-Status)
    - bereits bekannte Anhänge (schon in der Liste oder schon als Beleg vorhanden) werden nicht doppelt angeboten
 3. Pro Eintrag:
    - **„Ansehen"** – Datei öffnen
-   - **„Übernehmen"** – startet den gewohnten [Import](#rechnung-importieren-pdf--zugferd--xrechnung--scan): Daten prüfen, speichern, die Datei wird als Beleg angehängt. Erst danach verschwindet der Eintrag aus der Liste.
+   - **„Übernehmen"** – startet den gewohnten [Import](#rechnung-importieren-pdf--zugferd--xrechnung--scan): Daten prüfen, speichern, die Datei wird als Beleg angehängt. Danach öffnet sich das Postfach automatisch wieder für die nächste Rechnung.
    - **„Verwerfen"** – für Anhänge, die keine Rechnung sind (AGB, Werbung). Sie werden beim nächsten Abruf nicht erneut angeboten.
 
-**Automatisch gebucht oder angelegt wird nichts** – jede Rechnung prüfst du selbst, genau wie beim Einzelimport. Pro Abruf werden bis zu 50 Mails verarbeitet; liegen mehr im Ordner, einfach erneut abrufen.
+### Was passiert mit den Mails?
+
+| Aktion | Mail im Postfach |
+|--------|------------------|
+| Abrufen | bleibt unverändert im Posteingang bzw. im eingestellten Ordner |
+| Übernehmen | wandert in den Unterordner **„RechnungsFee → verarbeitet"** (wird beim ersten Mal angelegt, z. B. als `INBOX.RechnungsFee.verarbeitet`). Hat eine Mail mehrere Anhänge, wird sie verschoben, sobald keiner mehr offen ist. |
+| Verwerfen | bleibt im Posteingang |
+| kein PDF/XML-Anhang | bleibt unberührt im Posteingang |
+
+Der Ordner liegt **auf dem Mailserver** – du siehst ihn in jedem Mailprogramm und Webmail und kannst Mails jederzeit zurückverschieben.
+
+**Automatisch gebucht oder angelegt wird nichts** – jede Rechnung prüfst du selbst, genau wie beim Einzelimport.
 
 ---
 
