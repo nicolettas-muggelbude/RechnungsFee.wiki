@@ -317,7 +317,7 @@ Kommen deine Eingangsrechnungen per Mail, kann RechnungsFee die Anhänge direkt 
 
 | Feld | Hinweis |
 |------|---------|
-| Rechnungspostfach aktivieren | Blendet unter Eingangsrechnungen den Knopf „📬 Postfach" ein |
+| Rechnungspostfach aktivieren | Blendet unter Eingangsrechnungen den Button „📬 Postfach" ein |
 | IMAP-Server, Port | z. B. `imap.example.de`, Port **993** (SSL/TLS) oder **143** (STARTTLS) |
 | Benutzername, Passwort | Zugangsdaten des Postfachs; bei Gmail ein **App-Passwort** |
 | Ordner | Aus welchem Ordner abgerufen wird – Standard `INBOX` (Posteingang) |
@@ -352,6 +352,8 @@ Nach dem Speichern prüft **„Verbindung testen"** Anmeldung und Ordner – ohn
 | kein PDF/XML-Anhang | bleibt unberührt im Posteingang |
 
 Der Ordner liegt **auf dem Mailserver** – du siehst ihn in jedem Mailprogramm und Webmail und kannst Mails jederzeit zurückverschieben.
+
+> **Ordner nicht zu sehen?** Manche Mailprogramme lesen die Ordnerliste nur beim Start ein. Dann erscheint „RechnungsFee → verarbeitet" erst nach einem **Neustart des Mailprogramms** (oder nach „Ordnerliste aktualisieren"/„Abonnieren", je nach Programm).
 
 **Automatisch gebucht oder angelegt wird nichts** – jede Rechnung prüfst du selbst, genau wie beim Einzelimport.
 
