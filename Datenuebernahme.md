@@ -184,10 +184,22 @@ Ab v0.7.4 lässt sich neben den Stammdaten auch die **Rechnungs- und Beleghistor
 | Teilzahlungen | Die CSV enthält nur das letzte Zahlungsdatum – frühere Raten würden falsch datiert |
 | Bereits vorhandene Nummern, Zukunftsdaten, inkonsistente Beträge | Schutz vor Doppelten und Fehlbuchungen |
 
-Diese Rechnungen bitte manuell erfassen.
+Diese Rechnungen bitte manuell erfassen – Ausgangsrechnungen als [extern erstellte Rechnung](#extern-erstellte-rechnungen-manuell-erfassen).
 
 ### Importierte Rechnungen
 
-Importierte Ausgangsrechnungen sind als **„importiert"** gekennzeichnet: Das Original wurde im Altsystem ausgestellt. Deshalb erzeugt RechnungsFee daraus **keine neuen PDFs, keine E-Mails und keine Mahnungen** – sonst entstünde eine zweite Rechnung über dieselbe Leistung. Das Original-PDF aus dem Altsystem kannst du als Beleg anhängen.
+Importierte Ausgangsrechnungen sind als **„importiert"** gekennzeichnet: Das Original wurde im Altsystem ausgestellt. Deshalb erzeugt RechnungsFee daraus **keine neuen PDFs, keine E-Mails und keine Mahnungen** – sonst entstünde eine zweite Rechnung über dieselbe Leistung. Das Original-PDF aus dem Altsystem kannst du im Detailbereich der Rechnung unter **Beleg** anhängen.
+
+### Extern erstellte Rechnungen manuell erfassen
+
+Für Ausgangsrechnungen, die du außerhalb von RechnungsFee geschrieben und verschickt hast und die der CSV-Import nicht abbildet (z. B. Teilzahlungen, Rechnungsberichtigungen nach §31 Abs. 5 UStDV, oder du hast gar keine CSV):
+
+1. **Rechnungen → Neue Ausgangsrechnung**
+2. Originalnummer ins Feld **Rechnungsnummer** eintragen, Originaldatum als **Rechnungsdatum**, Positionen mit den Originalbeträgen
+3. Haken bei **„Extern erstellte Rechnung (Altbestand)"** setzen – die Option erscheint nur bei aktiver Datenübernahme und nur beim Neuanlegen
+4. Speichern, dann Zahlungen (auch Teilzahlungen) mit ihrem tatsächlichen Datum erfassen
+5. Original (und ggf. Berichtigung, am besten zusammen in einer PDF) unter **Beleg** anhängen
+
+Die Sperre (kein eigenes PDF, kein Versand, keine Mahnung) hängt **allein an der Kennzeichnung**, nicht am angehängten Beleg. Zahlungen, Umsatzsteuer (bei Ist-Versteuerung anteilig je Zahlung im Zahlungsmonat), offene Posten und Kontokorrent laufen ganz normal.
 
 > **Tipp:** Erst die Stammdaten (Kunden, Lieferanten) importieren, dann Rechnungen und Belege – dann werden Partner zugeordnet statt als Freitext übernommen.
