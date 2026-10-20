@@ -531,7 +531,9 @@ RechnungsFee zeigt automatisch einen **Hinweis im Dashboard**, sobald eine Meldu
 | Kennzeichen | Bedeutung |
 |-------------|-----------|
 | **L** | Innergemeinschaftliche Lieferung (steuerfreie Warenlieferung an EU-Unternehmer mit gültiger USt-IdNr.) |
-| **D** | Innergemeinschaftliche Dienstleistung nach §13b Abs. 1 UStG – sowohl **eingekaufte** Dienstleistungen aus dem EU-Ausland (z. B. Google Ads, AWS) als auch **eigene, verkaufte** Dienstleistungen an EU-Geschäftskunden (→ [Reverse Charge bei Ausgangsrechnungen](Rechnungen#reverse-charge--innergemeinschaftliche-dienstleistungen-13b-ustg)) |
+| **S** | Sonstige Leistung (Dienstleistung) an EU-Geschäftskunden nach §3a Abs. 2 UStG – der Kunde schuldet die Steuer (→ [Reverse Charge bei Ausgangsrechnungen](Rechnungen#reverse-charge--innergemeinschaftliche-dienstleistungen-13b-ustg)). Dieselben Beträge erscheinen in der UStVA in Kennzahl 21. |
+
+**Nicht** in die ZM gehören **eingekaufte** Dienstleistungen aus dem EU-Ausland (z. B. Google Ads, AWS) – dort bist du Leistungsempfänger, gemeldet wird nur in der UStVA (§13b, Kennzahl 46/47). Die ZM meldet ausschließlich, was du selbst an EU-Unternehmer lieferst oder leistest.
 
 RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land**.
 
