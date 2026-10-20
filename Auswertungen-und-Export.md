@@ -357,6 +357,17 @@ Zeigt auf einen Blick **alle im gewählten Zeitraum gebuchten Kategorien** mit K
 
 Die Kontonummer wird automatisch aus dem unter **Einstellungen → Unternehmen** hinterlegten Kontenrahmen (SKR03/SKR04) gezogen – dieselbe Nummer, die auch im DATEV-Export verwendet wird. Ändert sich künftig der Kontenrahmen, zeigt die Kontenübersicht automatisch die passende Spalte.
 
+### UStVA für Kleinunternehmer (§13b / ig. Erwerb)
+
+Als Kleinunternehmer (§19 UStG) gibst du normalerweise keine Voranmeldung ab. **Ausnahme:** Du beziehst Leistungen, für die du als Empfänger selbst die Umsatzsteuer schuldest – typisch sind Provisionen ausländischer Plattformen (z. B. Airbnb, Booking.com) oder Software-Abos von EU-Anbietern (§13b UStG), seltener ein innergemeinschaftlicher Erwerb. Für die Zeiträume, in denen das vorkommt, musst du eine Voranmeldung abgeben (§18 Abs. 4a UStG).
+
+- Der Menüpunkt **UStVA** erscheint für Kleinunternehmer automatisch, sobald es solche Buchungen gibt.
+- Gezeigt werden nur die Kennzahlen 46/47 (§13b Abs. 1), 84/85 (§13b Abs. 2) und ggf. 89–98 (ig. Erwerb). Deine eigenen Umsätze gehören nicht hinein.
+- Einen **Vorsteuerabzug gibt es nicht** – die Steuer ist voll zu zahlen. Die Zahlung ans Finanzamt buchst du auf die Kategorie „Umsatzsteuer-Zahlung FA“ (EÜR-Zeile 58).
+- Zeiträume ohne solche Buchungen bleiben wie gewohnt befreit.
+
+**So erfasst du die Rechnung:** Eingangsrechnung auf der Kategorie „EU-Dienstleistungen (§13b Abs. 1)“ anlegen, Betrag wie auf der Rechnung (ohne USt). Hat die Position 0 %, setzt RechnungsFee den Steuersatz der Kategorie (19 %) an. Der offene Posten bleibt der Rechnungsbetrag – die 19 % laufen nur für die UStVA mit, und zwar im Monat der Rechnung, unabhängig davon, wann du zahlst.
+
 ### Zeitraum wählen
 
 Wie im Journal-Filter: **Jahr**, **Monat** oder frei wählbarer **Zeitraum** (z. B. für ein Quartal).
@@ -464,7 +475,9 @@ Kalenderjahr wählen → alle KZ-Werte werden sofort berechnet. Standard: letzte
 |----|--------------|
 | **48** | Gesamtumsatz des Jahres – Betriebseinnahmen ohne Privateinlagen (§19 Abs. 1 UStG) |
 
-Das Finanzamt prüft anhand von KZ 48, ob du die §19-Freigrenze eingehalten hast. Du schuldest keine USt, trägst aber den Gesamtumsatz in der Erklärung ein (USt 2A, Zeile 23).
+Das Finanzamt prüft anhand von KZ 48, ob du die §19-Freigrenze eingehalten hast. Du schuldest keine USt auf deine eigenen Umsätze, trägst aber den Gesamtumsatz in der Erklärung ein (USt 2A, Zeile 23).
+
+Hast du im Jahr **§13b-Leistungen** bezogen oder einen **innergemeinschaftlichen Erwerb** gehabt, zeigt die Jahres-USt diese Steuer zusätzlich an – siehe [UStVA für Kleinunternehmer](#ustva-für-kleinunternehmer-13b--ig-erwerb).
 
 ### Reguläre Steuerpflichtige
 
