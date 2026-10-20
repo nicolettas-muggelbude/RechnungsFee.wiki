@@ -399,13 +399,18 @@ Monatlich oder quartalsweise – abhängig vom Voranmeldungsrhythmus, den du unt
 | **83** | Umsatzsteuer 19 % | Auto aus KZ 81 |
 | **86** | Umsätze 7 % | Journal: `netto_betrag` bei 7 % |
 | **88** | Umsatzsteuer 7 % | Auto aus KZ 86 |
-| **41** | Innergemeinschaftliche Lieferungen (0 %) | Kategorie „Innergemeinschaftliche Lieferung" |
+| **87** | Umsätze zum Steuersatz von 0 % (§12 Abs. 3 UStG, z. B. Photovoltaik) | **Manuell** (aufklappbarer Bereich „Manuelle Felder“) – solange ein manuelles Feld belegt ist, gibt es keinen ELSTER-XML-Export |
+| **41** | Innergemeinschaftliche Lieferungen (§4 Nr. 1b UStG) | Ausgangsrechnung mit Haken „ig. Lieferung“ oder freie Buchung auf Kategorie „Innergemeinschaftliche Lieferungen“ |
+| **43** | Weitere steuerfreie Umsätze mit Vorsteuerabzug, z. B. **Ausfuhrlieferungen** (§4 Nr. 1a i. V. m. §6 UStG) | Ausgangsrechnung mit Haken „Ausfuhrlieferung“ |
+| **21** | Nicht steuerbare sonstige Leistungen an EU-Unternehmer (§3a Abs. 2 UStG) | Ausgangsrechnung mit Haken „Reverse Charge“ |
+| **45** | Übrige nicht steuerbare Umsätze (u. a. Dienstleistungen ins Drittland) | Ausgangsrechnung mit Haken „Drittland-Dienstleistung“ |
 | **89** | Innergemeinschaftlicher Erwerb | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = ig_erwerb` |
 | **93** | USt aus ig. Erwerb | Auto aus KZ 89 |
 | **61** | Vorsteuer aus ig. Erwerb | = KZ 93 (selbst liquidierend) |
 | **62** | Einfuhrumsatzsteuer (Zoll/DHL) | Journal: `ust_sonderfall = einfuhr_ust` – voller Buchungsbetrag = Vorsteuer |
-| **35** | §13b Bauleistungen (Leistungsempfänger) | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = 13b_abs1` |
-| **36** | §13b EU-Dienstleistungen | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = 13b_abs2` |
+| **46 / 47** | §13b Abs. 1: Dienstleistungen von EU-Unternehmern (Bemessungsgrundlage / Steuer) | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = 13b_abs1` |
+| **84 / 85** | §13b Abs. 2: z. B. Bauleistungen, Dienstleistungen aus dem Drittland (Bemessungsgrundlage / Steuer) | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = 13b_abs2` |
+| **67** | Vorsteuer aus §13b-Leistungen | = KZ 47 + KZ 85 |
 | **66** | Vorsteuer Inland | Journal: `vorsteuer_betrag` (Ausgaben) – bei Eingangsrechnungen mit Rechnungsdatum ab 01.10.2026 stattdessen aus dem bei Finalisierung eingefrorenen Vorsteuer-Anspruch |
 
 ### Einzelposten ansehen
