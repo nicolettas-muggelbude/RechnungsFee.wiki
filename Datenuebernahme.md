@@ -200,6 +200,8 @@ Für Ausgangsrechnungen, die du außerhalb von RechnungsFee geschrieben und vers
 4. Speichern, dann Zahlungen (auch Teilzahlungen) mit ihrem tatsächlichen Datum erfassen
 5. Original (und ggf. Berichtigung, am besten zusammen in einer PDF) unter **Beleg** anhängen
 
+**Haken vergessen?** Solange RechnungsFee die Rechnung noch nicht gedruckt oder versendet hat (Ansehen zählt nicht), findest du im Detailbereich der Rechnung den Link **„Als extern erstellte Rechnung kennzeichnen (Altbestand)"** – und umgekehrt „Kennzeichnung entfernen". Nach dem ersten Druck oder Versand, nach einem Storno und bei per CSV importierten Rechnungen lässt sich die Kennzeichnung nicht mehr ändern.
+
 Die Sperre (kein eigenes PDF, kein Versand, keine Mahnung) hängt **allein an der Kennzeichnung**, nicht am angehängten Beleg. Zahlungen, Umsatzsteuer (bei Ist-Versteuerung anteilig je Zahlung im Zahlungsmonat), offene Posten und Kontokorrent laufen ganz normal.
 
 > **Tipp:** Erst die Stammdaten (Kunden, Lieferanten) importieren, dann Rechnungen und Belege – dann werden Partner zugeordnet statt als Freitext übernommen.
