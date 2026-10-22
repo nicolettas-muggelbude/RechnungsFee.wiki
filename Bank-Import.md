@@ -23,6 +23,8 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | Postbank | Standard CSV |
 | PayPal | Standard CSV |
 | Vivid | Standard CSV |
+| Finom | CSV-Export (nicht MT940) |
+| bunq | CSV-Export „Umsätze“ (nicht MT940) |
 
 Alle aufgeführten Banken werden automatisch erkannt – das passende Template wird beim Import selbstständig ausgewählt.
 
