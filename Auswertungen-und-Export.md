@@ -118,9 +118,21 @@ Wirtschaftsjahr auswählen → die EÜR wird sofort berechnet. Standard: letztes
 |-----------|--------|
 | **A – Betriebseinnahmen** | Z.12 Kleinunternehmer §19 · Z.15 umsatzsteuerpflichtige BE (7 % + 19 %) · Z.16 steuerfreie BE §4 · Z.17 vereinnahmte USt · Z.18 FA-erstattete USt |
 | **B – Betriebsausgaben** | Zeile 27 ff. · Wareneinkauf, Löhne, Miete, Telefon, Kfz-Kosten, Vorsteuer (Z.57) u.a. |
-| **Gewinn / Verlust (Z.75)** | Summe A − Summe B |
+| **Gewinn / Verlust** | Summe A − Summe B |
 
 Nur Zeilen mit Betrag ≠ 0 werden angezeigt.
+
+### Zeilennummern je Jahr (Anlage EÜR 2025 / 2026)
+
+Die Zeilennummern in dieser Hilfe und in der Kategorienverwaltung folgen dem Vordruck **2025**. Die EÜR-Auswertung (Seite und PDF) rechnet automatisch auf den Vordruck des gewählten Wirtschaftsjahres um.
+
+Im Vordruck **2026** (BMF-Schreiben vom 01.09.2026) ist Zeile 27 neu („Bildung Rücklage Tierbewertung“ für Land- und Forstwirte). Dadurch:
+- **Waren, Rohstoffe, Hilfsstoffe:** Zeile 27 → **29**
+- **alle übrigen Betriebsausgaben** rücken um eins: z. B. Telekommunikation 43 → 44, Vorsteuer 57 → 58, übrige Fahrtkosten 70 → 71, Summe Betriebsausgaben 75 → 76
+- **Entnahmen / Einlagen:** 106/107 → 107/108
+- **Betriebseinnahmen** (Zeilen 12–23) bleiben unverändert
+
+Für die Abgabe in ELSTER kannst du die Zeilennummern aus der EÜR-Auswertung des jeweiligen Jahres also direkt übernehmen.
 
 ### Besonderheiten
 
@@ -140,7 +152,11 @@ Fahrtkosten Privat-PKW (0,30 €/km) sind direkt in den betreffenden Journal-Buc
 
 **7%-Umsätze (v0.3.10+):** In älteren Installationen (Erststart vor v0.3.7) fehlte der Kategorie „Betriebseinnahmen (7%)" die EÜR-Zeile. Beim Update auf v0.3.10 wird das automatisch korrigiert – danach erscheinen auch 7%-Rechnungserlöse korrekt in Zeile 15 der EÜR.
 
-**Stornobuchungen:** Einnahme-Storni werden in der EÜR korrekt als negative Erlöse verrechnet; Vorsteuer-Storni reduzieren den abziehbaren Vorsteuerbetrag in Zeile 48.
+**Stornobuchungen:** Einnahme-Storni werden in der EÜR korrekt als negative Erlöse verrechnet; Vorsteuer-Storni reduzieren den abziehbaren Vorsteuerbetrag in Zeile 57.
+
+**Homeoffice-Tagespauschale:** Für die Tagespauschale (6 € je Tag in der häuslichen Wohnung, höchstens 1.260 € im Jahr) gibt es die Kategorie „Homeoffice-Tagespauschale“ (Zeile 66, ab 2026 Zeile 67; Konto SKR03 4287 / SKR04 6347). Es fließt kein Geld – die Pauschale wird als Buchung ohne Beleg erfasst.
+
+**Verpflegungsmehraufwand** steht in einer eigenen Zeile 64 (ab 2026: 65), nicht bei den Übernachtungs- und Reisenebenkosten.
 
 ---
 
