@@ -20,6 +20,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (→ [Einmalkunden](#einmalkunden-ohne-stammdaten)) |
 | Bestellnummer des Kunden | Optional – erscheint im PDF (sofern ausgefüllt) und im ZUGFeRD-/XRechnung-XML als BT-13; wandert bei Umwandlung (Angebot → Auftrag/Proforma/Lieferschein → Rechnung) automatisch mit |
+| Notizen | Optional – erscheint als Fußtext auf dem PDF und im ZUGFeRD-/XRechnung-XML als Bemerkung BT-22 |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
 | Rechnungsrabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag) |
 
@@ -36,6 +37,12 @@ In der Beschreibungsspalte kann über die Suche ein Artikel ausgewählt werden �
 Wenn der ausgewählte Artikel einen **Artikelcode** (SKU / EAN) hinterlegt hat, erscheint dieser im Detail-Panel unter der Positionsbeschreibung. Auf dem **PDF** blendet RechnungsFee automatisch eine eigene **„Art.-Nr."**-Spalte ganz links in der Positionstabelle ein – aber nur, wenn mindestens eine Position einen Artikelcode trägt. Positionen ohne Artikelcode zeigen in dieser Spalte eine leere Zelle.
 
 > **Tipp:** Den Artikelcode pflegst du unter **Stammdaten → Artikel → Hersteller / Artikelcode** (Feld nur beim Typ „Artikel" sichtbar).
+
+### Positionsnummern (Spalte „Pos.")
+Unter **Einstellungen → Rechnungsvorlagen** kannst du für die Standard-Vorlage **„Positionsnummern anzeigen"** einschalten. Das PDF bekommt dann ganz links eine Spalte „Pos." mit 1, 2, 3 … – praktisch, wenn du mit deinem Kunden über einzelne Positionen sprichst. Die Nummern gelten für Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Lieferscheine und Gutschriften.
+
+- Standardmäßig aus; die Vorlage „Sandra grün" zeigt die Spalte immer.
+- Die Einstellung wird beim Finalisieren mit eingefroren – bereits finalisierte Dokumente sehen danach genauso aus wie vorher.
 
 ### Menge anpassen
 
