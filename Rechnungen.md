@@ -20,7 +20,8 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (→ [Einmalkunden](#einmalkunden-ohne-stammdaten)) |
 | Bestellnummer des Kunden | Optional – erscheint im PDF (sofern ausgefüllt) und im ZUGFeRD-/XRechnung-XML als BT-13; wandert bei Umwandlung (Angebot → Auftrag/Proforma/Lieferschein → Rechnung) automatisch mit |
-| Notizen | Optional – erscheint als Fußtext auf dem PDF und im ZUGFeRD-/XRechnung-XML als Bemerkung BT-22 |
+| Notizen | Optional – erscheint als Fußtext auf dem PDF und im ZUGFeRD-/XRechnung-XML als Bemerkung BT-22 (außer die eigene Bemerkung für die E-Rechnung ist ausgefüllt, dann nur im PDF) |
+| Bemerkung für die E-Rechnung (BT-22) | Nur sichtbar, wenn unter **Einstellungen → Unternehmen → Funktionen** „Eigene Bemerkung für die E-Rechnung (BT-22)“ eingeschaltet ist. Für Kunden, die für BT-22 eine feste Schreibweise verlangen: Der Text steht dann allein in BT-22 und zusätzlich im PDF unter dem Einleitungstext. Leer = die Notizen gehen wie bisher in BT-22. Wandert bei Umwandlungen mit |
 | Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
 | Rechnungsrabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag) |
 
