@@ -180,6 +180,8 @@ Hat ein Folgedokument dieses Angebot als Quelle, wird das in der jeweiligen List
 
 Dokumentenpakete bündeln wiederkehrende Anhänge (z. B. AGB, Datenschutzerklärung, Leistungsverzeichnis) die Angeboten beigelegt werden. Genauso lassen sie sich bei Aufträgen, Rechnungen und Proforma-Rechnungen auswählen. Im Formular von Rechnung und Proforma erscheint das Feld nur, wenn mindestens ein aktives Paket angelegt ist.
 
+Beim Umwandeln (z. B. Angebot → Auftrag oder → Rechnung) geht das Paket **nicht** auf das Folgedokument über, denn AGB & Co. bekommt der Kunde in der Regel nur einmal. Bei Bedarf wählst du im Folgedokument einfach selbst ein Paket.
+
 ### Dokumentenpaket anlegen
 
 1. **Stammdaten → Dokumentenpakete → „+ Neues Paket"**
