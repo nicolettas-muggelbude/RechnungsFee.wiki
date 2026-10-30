@@ -194,7 +194,17 @@ Dokumentenpakete bündeln wiederkehrende Anhänge (z. B. AGB, Datenschutzerklär
 
 Im Angebots-Formular: Feld **„Dokumentenpaket"** → Paket aus der Dropdown-Liste wählen.
 
-Beim **E-Mail-Versand** werden alle Dateien des Pakets automatisch als zusätzliche Anhänge angehängt (neben dem Angebots-PDF).
+Beim **E-Mail-Versand** über SMTP oder Thunderbird werden alle Dateien des Pakets automatisch als zusätzliche Anhänge angehängt (neben dem Angebots-PDF). Über das Standard-Mailprogramm (`mailto:`) geht das technisch nicht → [E-Mail-Versand](E-Mail-Versand#drei-versandwege).
+
+### Paket ansehen
+
+Mit **„📎 Paket ansehen“** fügt RechnungsFee alle Dokumente des Pakets (PDFs und Bilder) in der festgelegten Reihenfolge zu **einem PDF** zusammen. So siehst du vor dem Versand, was genau mitgeht, und kannst das Paket auch ausdrucken, z. B. für die Übergabe auf Papier.
+
+Den Button gibt es an zwei Stellen:
+- **Stammdaten → Dokumentenpakete**: bei jedem Paket mit mindestens einem Dokument
+- **Angebot bzw. Auftrag**: in der Detailansicht, sobald dort ein Paket gewählt ist
+
+Das Angebot oder der Auftrag selbst ist nicht enthalten, dafür gibt es weiterhin den PDF-Button.
 
 ### Pakete verwalten
 
