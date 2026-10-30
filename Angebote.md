@@ -178,7 +178,7 @@ Hat ein Folgedokument dieses Angebot als Quelle, wird das in der jeweiligen List
 
 ## Dokumentenpakete
 
-Dokumentenpakete bündeln wiederkehrende Anhänge (z. B. AGB, Datenschutzerklärung, Leistungsverzeichnis) die Angeboten beigelegt werden.
+Dokumentenpakete bündeln wiederkehrende Anhänge (z. B. AGB, Datenschutzerklärung, Leistungsverzeichnis) die Angeboten beigelegt werden. Genauso lassen sie sich bei Aufträgen, Rechnungen und Proforma-Rechnungen auswählen. Im Formular von Rechnung und Proforma erscheint das Feld nur, wenn mindestens ein aktives Paket angelegt ist.
 
 ### Dokumentenpaket anlegen
 
@@ -202,9 +202,9 @@ Mit **„📎 Paket ansehen“** fügt RechnungsFee alle Dokumente des Pakets (P
 
 Den Button gibt es an zwei Stellen:
 - **Stammdaten → Dokumentenpakete**: bei jedem Paket mit mindestens einem Dokument
-- **Angebot bzw. Auftrag**: in der Detailansicht, sobald dort ein Paket gewählt ist
+- **Angebot, Auftrag, Rechnung bzw. Proforma**: in der Detailansicht, sobald dort ein Paket gewählt ist
 
-Das Angebot oder der Auftrag selbst ist nicht enthalten, dafür gibt es weiterhin den PDF-Button.
+Das Dokument selbst ist nicht enthalten, dafür gibt es weiterhin den PDF-Button.
 
 ### Pakete verwalten
 
