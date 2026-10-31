@@ -38,7 +38,7 @@ Nicht benötigte Kategorien lassen sich ausblenden, damit das Buchungsformular �
 | Feld | Wie |
 |------|-----|
 | **SKR03/04-Konto** | Kleines Eingabefeld direkt in der Spalte; geänderte Werte erscheinen orange; ↩ setzt auf Standardwert zurück |
-| **EÜR-Zeile** | Zahlenfeld in der Spalte; leer lassen = kein EÜR-Eintrag |
+| **EÜR-Zeile** | Auswahlliste in der Spalte; „—“ = kein EÜR-Eintrag |
 | **Verwendungsbeispiele** | 💬-Button am Anfang der Zeile öffnet einen Texteditor darunter |
 
 Was gesperrt bleibt: Name, Kontenart, USt-Satz, Vorsteuer % – diese Felder sind strukturell und nur bei eigenen Kategorien über den „Bearbeiten"-Button änderbar.
@@ -60,7 +60,7 @@ Für Ausgaben oder Einnahmen ohne passende Standardkategorie kann eine eigene an
 | USt-Satz Standard | – | Wird im Journal-Formular vorgeschlagen |
 | SKR03-Konto | – | DATEV-Kontonummer SKR03 |
 | SKR04-Konto | – | DATEV-Kontonummer SKR04 |
-| EÜR-Zeile | – | Zeile der Anlage EÜR 2025 (leer = nicht ausgewertet) |
+| EÜR-Zeile | – | Auswahl aus den Zeilen, die RechnungsFee auswertet, nummeriert nach Anlage EÜR 2025 („keine“ = nicht ausgewertet) |
 | EKS-Feld | – | Nur sichtbar wenn EKS-Modus aktiv (z. B. `B13`) |
 | Vorsteuer % | – | Abzugsfähiger Anteil der Vorsteuer (Standard: 100 %) |
 | Verwendungsbeispiele | – | Freitext-Hinweis im Buchungsformular |
@@ -96,6 +96,6 @@ Diese Einstellung gilt im Journal-Buchungsformular, in Zahlungsdialogen und im R
 
 ## Zusammenspiel mit EÜR und EKS
 
-- **EÜR-Zeile:** Buchungen fließen automatisch in die angegebene Zeile der Anlage EÜR 2025
+- **EÜR-Zeile:** Buchungen fließen automatisch in die angegebene Zeile der Anlage EÜR 2025. Für spätere Jahre rechnet die Auswertung selbst auf den jeweiligen Vordruck um (2026: Ausgaben ab Zeile 29 eine Zeile weiter). Zur Auswahl stehen nur Zeilen, die RechnungsFee auswertet, damit kein Betrag aus der Summe fällt.
 - **EKS-Feld:** Bei aktiviertem EKS-Modus (Einkommenserklärung für Selbstständige) wird die Buchung dem entsprechenden Abschnitt der Anlage EKS zugeordnet
 - Kategorien ohne EÜR-Zeile erscheinen in keiner Auswertungszeile – prüfe beim Anlegen ob eine Zeile vergeben werden sollte

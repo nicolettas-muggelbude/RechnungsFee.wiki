@@ -145,8 +145,15 @@ Wird automatisch aus dem `ust_betrag` aller Einnahmen-Buchungen summiert. Für K
 **Zeile 57 – Abziehbare Vorsteuer**  
 Wird automatisch aus dem `vorsteuer_betrag` aller Ausgaben-Buchungen summiert. Die Vorsteuer auf Bewirtungskosten ist umsatzsteuerlich zu 100 % abzugsfähig (§ 15 UStG) – der 70 %-Abzug nach § 4 Abs. 5 Nr. 2 EStG betrifft nur den ertragsteuerlichen Betriebsausgabenabzug, nicht die Vorsteuer.
 
-**km-Pauschale (Zeile 70)**  
-Fahrtkosten Privat-PKW (0,30 €/km) sind direkt in den betreffenden Journal-Buchungen enthalten und fließen automatisch in Zeile 70 ein.
+**Fahrzeuge außerhalb des Betriebsvermögens (Zeile 71, ab 2026 Zeile 72, Kz 147)**  
+Ein privates Fahrzeug, das du betrieblich nutzt, gehört nicht in Zeile 70, sondern in die eigene Zeile „Fahrtkosten für nicht zum Betriebsvermögen gehörende Fahrzeuge (Nutzungseinlage)“. Dorthin fließen:
+- die km-Pauschale der Kategorie „Fahrtkosten Privat-PKW“ (0,30 €/km, direkt in der Journal-Buchung enthalten),
+- tatsächliche Kosten über die Kategorie „Fahrtkosten nicht betriebliche Fahrzeuge (Nutzungseinlage)“, z. B. der betriebliche Anteil an der Reparatur des privaten Fahrrads.
+
+Bis v0.7.5 lief die km-Pauschale über Zeile 70. Am Gewinn ändert die Verschiebung nichts.
+
+**Warnung „Nicht in der Summe enthalten“**  
+Trägt eine Kategorie eine EÜR-Zeile, die RechnungsFee nicht auswertet, zeigt die EÜR (und das PDF) einen roten Hinweis mit Betrag und Kategorie. Diese Beträge sind in keiner Summe enthalten, der Gewinn stimmt dann nicht. Ordne der Kategorie unter **Stammdaten → Kategorien** eine Zeile aus der Liste zu. Neue Kategorien lassen sich seit v0.7.6 nur noch mit einer gültigen Zeile speichern.
 
 ### Bekannte Einschränkungen / Hinweise
 
