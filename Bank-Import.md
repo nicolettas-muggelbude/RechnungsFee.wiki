@@ -25,6 +25,7 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | Vivid | Standard CSV |
 | Finom | CSV-Export (nicht MT940) |
 | bunq | CSV-Export „Umsätze“ (nicht MT940) |
+| N26 | CSV-Export mit englischen Spalten (Booking Date, Amount (EUR) …) – gebucht wird der Euro-Betrag, Fremdwährungsangaben bleiben unberücksichtigt |
 
 Alle aufgeführten Banken werden automatisch erkannt – das passende Template wird beim Import selbstständig ausgewählt.
 
