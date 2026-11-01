@@ -136,8 +136,16 @@ Für die Abgabe in ELSTER kannst du die Zeilennummern aus der EÜR-Auswertung de
 
 ### Besonderheiten
 
+**Zeile 12 – Betriebseinnahmen als Kleinunternehmer (§ 19 UStG)**  
+Alle Betriebseinnahmen eines Kleinunternehmers – auch nicht steuerbare wie Mahngebühren oder Entschädigungen. Ausgenommen sind nur die Zeilen 18 bis 22 (z. B. Eigenverbrauch). Maßgeblich ist der Status **zum Zeitpunkt der Buchung**: Wechselst du im Laufe des Jahres zur Regelbesteuerung, stehen die Einnahmen davor in Zeile 12, die danach in Zeile 15/16. Zahlungen auf Rechnungen buchen als Kleinunternehmer auf die Kategorie „Betriebseinnahmen (Kleinunternehmer)“ (DATEV SKR03 8192 / SKR04 4184).
+
 **Zeile 15 – Umsatzsteuerpflichtige Betriebseinnahmen (7 % und 19 %)**  
 Alle Erlöse aus Buchungen mit USt-Satz 7 % oder 19 % fließen hier ein. Für Kleinunternehmer §19 immer 0 (deren Einnahmen gehen in Zeile 12).
+
+**Zeile 16 – Steuerfreie / nicht steuerbare Betriebseinnahmen**  
+Bei Regelbesteuerung: Einnahmen ohne Umsatzsteuer, z. B. „Betriebseinnahmen (0%)“ (steuerfreie Umsätze § 4 UStG, 0 % nach § 12 Abs. 3 UStG, Reverse Charge), innergemeinschaftliche Lieferungen, „Sonstige Einnahmen“ (Entschädigungen, Schadensersatz), Mahngebühren, Verzugszinsen und betriebliche Zuschüsse („Zuwendungen von Dritten“). Steuerfreie Zuschüsse wie der Gründungszuschuss (§ 93 SGB III) sind keine Betriebseinnahme – als **Privateinlage** buchen.
+
+> Die nachrichtliche Zeile 13 (Kz 119, „davon nicht steuerbare Umsätze“) füllt RechnungsFee noch nicht aus.
 
 **Zeile 17 – Vereinnahmte Umsatzsteuer**  
 Wird automatisch aus dem `ust_betrag` aller Einnahmen-Buchungen summiert. Für Kleinunternehmer §19 immer 0.
