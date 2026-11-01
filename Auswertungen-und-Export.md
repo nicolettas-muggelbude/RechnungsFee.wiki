@@ -183,6 +183,12 @@ Trägt eine Kategorie eine EÜR-Zeile, die RechnungsFee nicht auswertet, zeigt d
 
 Nützlich um zu prüfen welche Kategorien hinter einer EÜR-Zeile stecken – z. B. zur Weitergabe an den Steuerberater oder zur Plausibilitätsprüfung vor ELSTER.
 
+Unter jeder Kategorie stehen die **einzelnen Buchungen** mit Datum, Beschreibung und Betrag:
+
+- **🧾 Rechnungsnummer ↗** springt zur verknüpften Rechnung
+- **💳 Belegnummer ↗** öffnet den Zahlungsbeleg der Journalbuchung
+- **Stornierte Buchungen** sind durchgestrichen und mit „storniert ↯ Belegnr.“ markiert, ihre Gegenbuchung steht eingerückt direkt darunter. Mit **„Stornierte ausblenden“** verschwinden beide zusammen – die Liste ergibt weiterhin die Kategorie-Summe.
+
 ---
 
 ### Anlage AVEÜR (Abschreibungen)
@@ -449,7 +455,7 @@ Monatlich oder quartalsweise – abhängig vom Voranmeldungsrhythmus, den du unt
 
 ### Einzelposten ansehen
 
-Jede Kennziffer mit einem Wert lässt sich aufklappen (▸-Pfeil neben der Bezeichnung) – darunter erscheinen die einzelnen Journaleinträge bzw. Vorsteuer-Ansprüche, aus denen sich die Summe zusammensetzt (Datum, Beschreibung, Betrag). Bei verknüpften Rechnungen führt ein Klick auf „↗" direkt zur Rechnung. Praktisch zum Abstimmen und um Fehlbuchungen schnell zu finden, ohne das Journal separat durchsuchen zu müssen.
+Jede Kennziffer mit einem Wert lässt sich aufklappen (▸-Pfeil neben der Bezeichnung) – darunter erscheinen die einzelnen Journaleinträge bzw. Vorsteuer-Ansprüche, aus denen sich die Summe zusammensetzt (Datum, Beschreibung, Betrag). **🧾 Rechnungsnummer ↗** führt zur verknüpften Rechnung, **💳 Belegnummer ↗** öffnet den Zahlungsbeleg. Stornierte Buchungen erscheinen wie in der EÜR-Aufschlüsselung zusammen mit ihrer Gegenbuchung und lassen sich über **„Stornierte ausblenden“** ausblenden. Praktisch zum Abstimmen und um Fehlbuchungen schnell zu finden, ohne das Journal separat durchsuchen zu müssen.
 
 ### §25a Differenzbesteuerung
 
