@@ -14,7 +14,7 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 | Feld | Hinweis |
 |------|---------|
 | Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) – Feld frei überschreibbar, z. B. um eine bereits vor RechnungsFee vergebene Nummer zu übernehmen |
-| Datum | Rechnungsdatum – im Entwurf frei wählbar (auch Zukunftsdatum, z. B. Rechnung heute vorbereiten, Versand erst in einigen Tagen). Beim **Finalisieren** wird ein Datum in der Zukunft abgelehnt (§ 14 Abs. 4 UStG: das Ausstellungsdatum muss dem tatsächlichen Tag der Rechnungsstellung entsprechen). |
+| Datum | Rechnungsdatum – im Entwurf frei wählbar (auch Zukunftsdatum, z. B. Rechnung heute vorbereiten, Versand erst in einigen Tagen). Beim **Finalisieren** wird ein Datum in der Zukunft abgelehnt (§ 14 Abs. 4 UStG: das Ausstellungsdatum muss dem tatsächlichen Tag der Rechnungsstellung entsprechen). Liegt das Datum einer Ausgangsrechnung in der Vergangenheit (z. B. Entwurf über Wochen fortgeschrieben), fragt RechnungsFee beim Finalisieren, ob es auf **heute** gesetzt werden soll – die Fälligkeit verschiebt sich dann um dieselbe Anzahl Tage. „Abbrechen“ behält das Datum (z. B. beim bewussten Nacherfassen). Endet der Leistungszeitraum nach dem Rechnungsdatum, weist die Nachfrage darauf hin. Nach dem Finalisieren lässt sich das Datum nicht mehr ändern – dann **Stornieren → Ersatzrechnung erstellen** (übernimmt Positionen und Texte, Datum heute). |
 | Leistungszeitraum | Optional: Von–Bis statt Einzeldatum (z. B. „Mai 2026") |
 | Fällig bis | Wird aus Datum + Zahlungsziel berechnet |
 | Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
