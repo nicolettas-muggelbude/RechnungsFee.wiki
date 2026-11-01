@@ -82,6 +82,8 @@ Startbestand der Kasse eingeben (kann 0,00 € sein).
 ### Schritt 4 – Abschließen
 Alle Einstellungen werden gespeichert. Die App öffnet sich mit dem Dashboard.
 
+> **Start mitten im Jahr?** Siehe [Unterjähriger Start](Unterjaehriger-Start) – dort steht, was du bei einem Umstieg aus einem anderen Programm zusätzlich erledigen solltest.
+
 ---
 
 ## Wo werden die Daten gespeichert?

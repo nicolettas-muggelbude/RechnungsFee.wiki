@@ -11,6 +11,7 @@
 **Einstieg**
 - [Erste Schritte](Erste-Schritte)
 - [Unternehmen einrichten](Unternehmen-einrichten)
+- [Unterjähriger Start](Unterjaehriger-Start)
 - [Dashboard](Dashboard)
   - [Konfigurieren](Dashboard#dashboard-konfigurieren)
   - [Schnellzugriff-Links](Dashboard#schnellzugriff-links)
