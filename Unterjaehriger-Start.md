@@ -62,6 +62,20 @@ Ausgangsrechnungen, die am Stichtag noch nicht (vollständig) bezahlt sind, mit 
 
 Sie stehen dann in den offenen Posten und im [Kontokorrent](Kontokorrent). Gemahnt werden kann aus RechnungsFee nicht, weil das Original im Altsystem entstanden ist. Bucht erst die Zahlung, zählt der Betrag in EÜR und UStVA – also im richtigen Zeitraum.
 
+> **Bereits geschriebene Rechnungen erfassen, ohne eine neue Rechnung zu erzeugen**
+>
+> Eine Rechnung, die du schon im Altsystem, in Word/Excel oder von Hand geschrieben und verschickt hast, darf nicht noch einmal aus RechnungsFee ausgestellt werden – sonst gibt es zwei Rechnungen über dieselbe Leistung. So erfasst du sie nur als Datensatz:
+>
+> 1. **Einstellungen → Unternehmen → Funktionen → „Datenübernahme aktivieren“** (ohne diesen Schalter gibt es die Option nicht).
+> 2. **Rechnungen → Neue Ausgangsrechnung**, Haken bei **„Extern erstellte Rechnung (Altbestand)“** setzen.
+> 3. **Originalnummer**, **Originaldatum** und die Positionen mit den Originalbeträgen eintragen.
+> 4. Speichern, dann Zahlungen (auch Teilzahlungen) mit ihrem tatsächlichen Datum erfassen.
+> 5. Das Original-PDF im Detailbereich unter **Beleg** anhängen.
+>
+> RechnungsFee erzeugt für so gekennzeichnete Rechnungen **kein eigenes PDF, keine E-Mail und keine Mahnung**. Zahlungen, Umsatzsteuer, offene Posten und Kontokorrent laufen ganz normal. Den Haken vergessen? Solange die Rechnung aus RechnungsFee noch nicht gedruckt oder versendet wurde, lässt sich die Kennzeichnung im Detailbereich nachträglich setzen. Viele Rechnungen auf einmal gehen per CSV über **Datenübernahme → Rechnungen & Belege** – mehr dazu unter [Datenübernahme](Datenuebernahme#extern-erstellte-rechnungen-manuell-erfassen).
+>
+> Bereits **bezahlte** Rechnungen aus der Zeit vor dem Stichtag nur so erfassen, wenn du Weg A (unten) gehst. Bei Weg B stecken ihre Zahlungen schon in den Monatssummen und würden sonst doppelt zählen.
+
 Offene **Eingangsrechnungen** genauso erfassen. Beachte: Bei Eingangsrechnungen mit Rechnungsdatum ab dem 01.10.2026 zählt die Vorsteuer schon bei der Finalisierung (§ 15 UStG). Liegt das Rechnungsdatum vor deinem Stichtag, hast du diese Vorsteuer meist bereits im Altsystem angemeldet.
 
 ### 6. Anlagevermögen
