@@ -145,7 +145,8 @@ Alle Erlöse aus Buchungen mit USt-Satz 7 % oder 19 % fließen hier ein. Für Kl
 **Zeile 16 – Steuerfreie / nicht steuerbare Betriebseinnahmen**  
 Bei Regelbesteuerung: Einnahmen ohne Umsatzsteuer, z. B. „Betriebseinnahmen (0%)“ (steuerfreie Umsätze § 4 UStG, 0 % nach § 12 Abs. 3 UStG, Reverse Charge), innergemeinschaftliche Lieferungen, „Sonstige Einnahmen“ (Entschädigungen, Schadensersatz), Mahngebühren, Verzugszinsen und betriebliche Zuschüsse („Zuwendungen von Dritten“). Steuerfreie Zuschüsse wie der Gründungszuschuss (§ 93 SGB III) sind keine Betriebseinnahme – als **Privateinlage** buchen.
 
-> Die nachrichtliche Zeile 13 (Kz 119, „davon nicht steuerbare Umsätze“) füllt RechnungsFee noch nicht aus.
+**Zeile 13 – davon nicht steuerbare Umsätze (Kz 119, nur Kleinunternehmer)**  
+Nachrichtlicher Teil von Zeile 12, fließt nicht in die Summe ein. RechnungsFee trägt hier die Einnahmen ein, deren Kategorie bei Regelbesteuerung in Zeile 16 stünde – also z. B. Mahngebühren, Verzugszinsen, Entschädigungen („Sonstige Einnahmen“) und Zuschüsse. Steuerfreie Umsätze nach § 4 Nr. 14 UStG (Heilberufe) gehören ebenfalls hierher, werden aber noch nicht automatisch erkannt – bitte bei Bedarf in ELSTER ergänzen.
 
 **Zeile 17 – Vereinnahmte Umsatzsteuer**  
 Wird automatisch aus dem `ust_betrag` aller Einnahmen-Buchungen summiert. Für Kleinunternehmer §19 immer 0.
