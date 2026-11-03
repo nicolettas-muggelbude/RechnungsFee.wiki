@@ -409,6 +409,8 @@ Passiert bei der Zahlungsbuchung ein Tippfehler oder Zahlendreher (falsches Datu
 
 Anders als bei normalen Journalbuchungen ([5-Minuten-Fenster](Journal-und-Buchungen#buchung-bearbeiten-5-minuten-fenster)) gibt es hier **kein** Korrekturfenster – Rechnungs-Zahlungen sind von der ersten Sekunde an unveränderlich (GoBD). Jede Korrektur läuft daher immer über eine automatische Storno- und Neubuchung im Journal, unabhängig davon wie kurz die Buchung zurückliegt. Beide Buchungen bleiben sichtbar – das ist gewollt und GoBD-konform (Nachvollziehbarkeit).
 
+Die Stornobuchung erhält das **Datum der Originalzahlung**, nicht das heutige Datum – korrigiert wird eine fehlerhafte Erfassung, heute ist kein Geld geflossen. Die Neubuchung erhält das Datum aus dem Dialog. Liegt die Originalzahlung in einem bereits gemeldeten UStVA-Zeitraum, ändert sich dadurch dieser Zeitraum; die UStVA dafür muss dann berichtigt werden. Echte Rückzahlungen bitte nicht hierüber, sondern als eigene Buchung mit dem tatsächlichen Datum erfassen.
+
 **Einschränkungen:**
 - Bereits stornierte oder korrigierte Zahlungen lassen sich kein zweites Mal korrigieren (dafür jeweils eine neue Zahlung buchen)
 - Der neue Betrag darf den Restbetrag der Rechnung nicht übersteigen
