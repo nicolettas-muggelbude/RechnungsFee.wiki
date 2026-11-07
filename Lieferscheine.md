@@ -29,7 +29,8 @@ Ein Lieferschein dokumentiert die Übergabe von Waren oder die Erbringung einer 
 
 1. Angebot öffnen → Status auf **„Akzeptiert"** setzen
 2. **„→ Lieferschein"** klicken
-3. RechnungsFee legt einen Lieferschein mit allen Positionen des Angebots an
+3. RechnungsFee legt einen Lieferschein **als Entwurf** mit allen Positionen des Angebots an – die Standard-Lieferadresse des Kunden ist vorausgewählt
+4. Bei Bedarf **„Bearbeiten“** → andere Lieferadresse wählen (z. B. den Standort eines Filialkunden) → **finalisieren**
 
 Nach der Erstellung zeigt das Angebot die **Lieferscheinnummer** als Link. Ein Klick öffnet den Lieferschein.
 
@@ -41,7 +42,7 @@ Nach der Erstellung zeigt das Angebot die **Lieferscheinnummer** als Link. Ein K
 
 1. Auftrag öffnen
 2. **„→ Lieferschein"** klicken
-3. RechnungsFee legt einen Lieferschein mit allen Positionen des Auftrags an
+3. RechnungsFee legt einen Lieferschein **als Entwurf** mit allen Positionen des Auftrags an – Lieferadresse wie beim Angebot prüfen, dann finalisieren
 
 Aus dem Lieferschein heraus wird dann die Rechnung erstellt.
 
@@ -65,7 +66,8 @@ Beim Vorkasse-Workflow wird die Rechnung **zuerst** ausgestellt – der Liefersc
 Wenn ein Kunde mehrere Lieferadressen hat, kann beim Lieferschein eine separate Lieferadresse gewählt werden:
 
 - Im Lieferschein-Formular: Feld **„Lieferadresse"** (erscheint wenn der Kunde Lieferadressen gespeichert hat)
-- Die gewählte Adresse erscheint auf dem Lieferschein-PDF statt der Standard-Rechnungsadresse
+- Die gewählte Adresse erscheint auf dem Lieferschein-PDF als eigene Zeile bei den Dokumentdaten, beschriftet mit ihrer Bezeichnung (z. B. „Standort 47: Straße, PLZ Ort“) – im Adressfeld bleibt der Kunde
+- Bei Lieferscheinen aus einem Angebot oder Auftrag ist die Standard-Lieferadresse vorausgewählt; im Entwurf lässt sie sich noch ändern oder entfernen
 
 Lieferadressen verwalten: **Stammdaten → Kunden → Kunde öffnen → Lieferadressen** (→ [Stammdaten](Stammdaten#lieferadressen))
 
