@@ -211,6 +211,8 @@ Klick auf **„Als bezahlt markieren"** bucht die Transaktion gegen die gewählt
 
 Im Abgleich-Dialog gibt es unten **„Ohne Rechnungsbezug buchen"** – für Transaktionen die keiner Rechnung entsprechen (Gehalt, Miete, Versicherungen …).
 
+Fasst die Bank mehrere Vorgänge in einer Abbuchung zusammen (z. B. Darlehenszinsen und Tilgung), lässt sich die Buchung im Formular als **Splitbuchung** auf mehrere Kategorien aufteilen. Die Transaktion gilt danach wie jede andere als gebucht.
+
 ### Zahlung auf eine Mahnung
 
 Steht im Verwendungszweck eine Mahnungsnummer (Format `MHN-YY####`), wird das automatisch erkannt – auch wenn die Mahnung mehrere Rechnungen zusammenfasst. Details dazu unter [Mahnwesen → Zahlungseingänge zuordnen](Mahnwesen#zahlungseingänge-zuordnen).
