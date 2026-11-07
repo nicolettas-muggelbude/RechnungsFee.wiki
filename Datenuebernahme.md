@@ -165,7 +165,7 @@ Ab v0.7.4 lässt sich neben den Stammdaten auch die **Rechnungs- und Beleghistor
 
 1. **CSV-Typ** wählen: *Ausgangsrechnungen* oder *Eingangsrechnungen & Belege*. Über **„Muster-CSV herunterladen"** siehst du das erwartete Format.
 2. Datei wählen → **„Vorschau laden"**. Die Vorschau prüft jede Zeile (Nummer, Datum, Partner, Brutto) und zeigt Fehler und Hinweise, ohne etwas zu speichern.
-3. Bei Belegen: **Kategorien ausdrücklich zuordnen.** Jede Kategorie aus der CSV braucht eine RechnungsFee-Kategorie – sie steuert Konten und Vorsteuer, deshalb wird nichts automatisch geraten. Danach **„Vorschau mit Zuordnung aktualisieren"**.
+3. Bei Belegen: **Kategorien ausdrücklich zuordnen.** Jede Kategorie aus der CSV braucht eine RechnungsFee-Kategorie – sie steuert Konten und Vorsteuer, deshalb wird nichts automatisch geraten. Das gilt für bezahlte **und offene** Belege: offene Belege werden mit ihrer Kategorie offen angelegt, die Zahlung buchst du später (z. B. per Bank-Abgleich). Offene Belege ab dem 01.10.2026 brauchen die Kategorie zwingend, weil die Vorsteuer dort bereits mit dem Belegdatum geltend gemacht wird. Danach **„Vorschau mit Zuordnung aktualisieren"**.
 4. Importieren → **Import-Ergebnis** mit Status je Zeile.
 
 ### Was übernommen wird
