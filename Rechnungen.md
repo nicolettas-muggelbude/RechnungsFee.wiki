@@ -546,6 +546,8 @@ Gesamtbetrag    750,00 €
 
 Rechnungen, Angebote, Aufträge, Proforma-Rechnungen und Lieferscheine können einen **Einleitungstext** (vor der Positionstabelle) und einen **Schlusstext** (nach Summenblock/Zahlungshinweis, vor den Notizen) enthalten. Typische Verwendung Einleitung: Anrede, Bezug auf ein Angebot. Typische Verwendung Schluss: Verabschiedung, Hinweis auf Anhänge, Dank.
 
+**Eingangsrechnungen** bekommen weder die Standardtexte noch die Anrede – sie bilden das Dokument deines Lieferanten ab, ein „Vielen Dank für deinen Auftrag“ gehört dort nicht hinein.
+
 ### Eigener Standardtext je Dokumenttyp
 
 **Einstellungen → Unternehmen → Tab „Funktionen"**
