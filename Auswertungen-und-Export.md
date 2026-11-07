@@ -593,6 +593,20 @@ RechnungsFee zeigt automatisch einen **Hinweis im Dashboard**, sobald eine Meldu
 
 RechnungsFee gruppiert automatisch nach **USt-IdNr. des Empfängers** und **Land**.
 
+### In welchem Monat wird gemeldet? (ab 01.01.2027)
+
+ZM und UStVA (Kennzahl 41 und 21) richten sich nach dem Gesetz nicht nach der Zahlung, sondern nach Rechnung bzw. Leistung (§ 18a Abs. 8, § 18b UStG) – auch bei Ist-Versteuerung. Für **Ausgangsrechnungen mit Rechnungsdatum ab dem 01.01.2027** gilt deshalb:
+
+- **L / Kennzahl 41 (ig. Lieferung):** Monat der Rechnung, spätestens der Monat nach der Lieferung
+- **S / Kennzahl 21 (Dienstleistung an EU-Unternehmer):** Monat der Leistung (Ende des Leistungszeitraums, sonst Leistungsdatum, sonst Rechnungsdatum)
+- gemeldet wird auch eine **noch unbezahlte** Rechnung
+- **Korrekturen** (Storno, Gutschrift, Skonto) erscheinen im Monat, in dem sie stattfinden, als eigener Minusbetrag (§ 17 UStG)
+- **Abschlagsrechnungen** werden nicht gemeldet, sondern die volle Leistung mit der Schlussrechnung
+
+Rechnungen mit Rechnungsdatum **vor** dem 01.01.2027 laufen unverändert über das Zahlungsdatum. Bei der UStVA zeigt „Einzelposten“ zu Kennzahl 41/21, aus welcher Rechnung und welchem Ereignis ein Betrag stammt.
+
+Buchst du eine ig. Lieferung ab 2027 **ohne Rechnungsbezug** direkt im Journal oder im Bank-Import, zählt sie weiter nach Buchungsdatum. RechnungsFee weist dann darauf hin, die Zahlung lieber an der Rechnung zu buchen, falls es eine gibt – sonst stünde der Umsatz doppelt in der Meldung.
+
 ### Workflow
 
 1. **Dashboard-Hinweis** anklicken oder **Auswertung → ZM** öffnen
