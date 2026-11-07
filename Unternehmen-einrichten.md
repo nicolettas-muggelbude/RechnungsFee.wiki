@@ -30,6 +30,20 @@ Effekt:
 - Keine USt-Zeilen in der Summenberechnung
 - Ausnahme: der Einkaufspreis bei Artikel/Fremdleistung in den [Artikel-Stammdaten](Stammdaten#kleinunternehmer-19-ustg) – dort bleibt ein echtes Steuersatz-Feld für den Lieferanten-Satz sichtbar, da der Lieferant unabhängig vom eigenen §19-Status normal USt berechnet
 
+### Umsatzgrenzen und Dashboard-Warnung
+
+Seit 2025 gilt (§ 19 UStG): Umsatz im **Vorjahr höchstens 25.000 €** und im **laufenden Jahr höchstens 100.000 €**. Im **Gründungsjahr** gilt **25.000 €** – ohne Hochrechnung auf ein volles Jahr. Wer die Grenze im laufenden Jahr überschreitet, ist ab dem Umsatz, mit dem sie überschritten wird, regelbesteuert.
+
+RechnungsFee warnt im Dashboard ab 80 % der Grenze und deutlich, wenn das Vorjahr über 25.000 € lag. Gezählt wird der Umsatz nach Zahlungseingang aus allen Buchungen – auch Einnahmen direkt im Journal –, ohne Mahngebühren, Zuschüsse, steuerfreie Leistungen nach § 4 und Verkäufe von Anlagevermögen.
+
+Dafür gibt es unter **Steuer & Recht**:
+- **Beginn der Tätigkeit** – daran erkennt RechnungsFee das Gründungsjahr
+- **Umsatz vor RechnungsFee** (nur bei Kleinunternehmern) – wer mitten im Jahr umsteigt, trägt das Startjahr mit RechnungsFee, den Umsatz des Vorjahres und den Umsatz im Startjahr vor dem Umstieg ein. Diese Beträge zählen nur für die Warnung, nicht für die EÜR.
+
+## Steuerfreie Umsätze nach § 4 UStG
+
+Für Heilberufe (§ 4 Nr. 14) oder Unterricht (§ 4 Nr. 21) unter **Steuer & Recht** den Grund wählen – neue Rechnungen werden dann als steuerfrei vorbelegt. Details: [Rechnungen → Steuerfreie Leistungen](Rechnungen#steuerfreie-leistungen-nach--4-ustg-heilberufe-unterricht).
+
 ---
 
 ## GuV-Auswertung (§ 141 AO Buchführungspflicht)

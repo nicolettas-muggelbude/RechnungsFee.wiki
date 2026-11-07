@@ -14,7 +14,7 @@ Wenn dein Unternehmen erst jetzt startet, gibt es nichts nachzuholen:
 2. Privat bezahlte Gründungskosten (z. B. Laptop, Gewerbeanmeldung) mit ihrem tatsächlichen Datum buchen – auch wenn es vor dem Gründungstag liegt.
 3. Anschaffungen über 800 € netto zusätzlich ins [Anlagenverzeichnis](Anlage-AVEÜR) eintragen.
 
-**Kleinunternehmer (§ 19 UStG) im Gründungsjahr:** Im ersten Jahr gilt die Grenze von **25.000 €** Umsatz. Die Dashboard-Warnung rechnet mit der Grenze für das laufende Jahr (100.000 €) und warnt im Gründungsjahr deshalb nicht rechtzeitig. Behalte deinen Umsatz selbst im Blick.
+**Kleinunternehmer (§ 19 UStG) im Gründungsjahr:** Im ersten Jahr gilt die Grenze von **25.000 €** Umsatz. Trag unter **Einstellungen → Unternehmen → Steuer & Recht** den **Beginn der Tätigkeit** ein – dann rechnet die Dashboard-Warnung im Gründungsjahr mit 25.000 €.
 
 ---
 
@@ -113,5 +113,5 @@ Belege und Buchungen aus dem Altsystem musst du weiter aufbewahren (in der Regel
 - **UStVA:** Bereits abgegebene Voranmeldungen nicht erneut aus RechnungsFee übermitteln. Die UStVA aus RechnungsFee erst ab dem Stichtag verwenden.
 - **Jahreserklärung:** Vor der Abgabe die Summen mit deinen abgegebenen Voranmeldungen abgleichen – vor allem die Vorsteuer aus Eingangsrechnungen rund um den Stichtag.
 - **EÜR:** Die Summen vor dem Stichtag einmal mit der Auswertung des Altsystems vergleichen.
-- **Kleinunternehmergrenze:** Die Dashboard-Warnung zählt nur Ausgangsrechnungen, die in RechnungsFee stehen. Sammelbuchungen (Weg B) und Umsätze im Altsystem fehlen darin.
+- **Kleinunternehmergrenze:** Die Dashboard-Warnung zählt alle Einnahmen in RechnungsFee, also auch Sammelbuchungen (Weg B). Umsätze, die nur im Altsystem stehen, trägst du unter **Steuer & Recht → Umsatz vor RechnungsFee** ein (Vorjahr und Startjahr) – sie zählen nur für die Warnung, nicht für die EÜR.
 - **Ab dem Folgejahr** ist nichts mehr zu tun: Kassenbestand, offene Posten und Anlagenverzeichnis laufen weiter, EÜR und UStVA rechnet RechnungsFee jedes Jahr neu aus den Buchungen.

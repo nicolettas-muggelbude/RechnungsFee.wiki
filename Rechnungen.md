@@ -171,6 +171,22 @@ Die Checkbox lässt sich jederzeit manuell an- oder abwählen. Sie schließt sic
 
 Bei einem Drittland-Kunden mit hinterlegter Steuer-/Unternehmens-ID können **beide** Checkboxen (Drittland-Dienstleistung und Ausfuhrlieferung) gleichzeitig zur Auswahl stehen – welche zutrifft, hängt davon ab, ob die Rechnung Ware oder eine Dienstleistung enthält.
 
+## Steuerfreie Leistungen nach § 4 UStG (Heilberufe, Unterricht)
+
+Ärztinnen, Heilpraktiker, Physiotherapeutinnen, Hebammen und andere Heilberufe (§ 4 Nr. 14 UStG) sowie Schulen, Bildungseinrichtungen und freie Lehrkräfte (§ 4 Nr. 21 UStG) erbringen umsatzsteuerfreie Leistungen.
+
+**Einrichten:** Unter **Einstellungen → Unternehmen → Steuer & Recht → „Steuerfreie Umsätze nach § 4 UStG“** den passenden Grund wählen (im Setup-Assistenten belegt die Karte „Arzt / Ärztin“ ihn vor).
+
+**An der Rechnung:** Neue Rechnungen haben dann den Haken **„Steuerfreie Leistung nach § 4 Nr. 14 UStG“** (bzw. Nr. 21) bereits gesetzt.
+- Alle Positionen werden mit **0 % USt** berechnet
+- Auf dem PDF steht der Pflichthinweis „Steuerfreie Leistung nach § 4 Nr. 14 UStG.“ (§ 14 Abs. 4 Nr. 8 UStG) – bei Kleinunternehmern **statt** des § 19-Hinweises
+- In der E-Rechnung: Steuerkategorie **E** mit dem Befreiungsgrund
+- Beim Verbuchen der Zahlung: Kategorie „Betriebseinnahmen (0%)“ – **EÜR Zeile 16** (bei Kleinunternehmern Zeile 12 und nachrichtlich Zeile 13), in der **UStVA Kennzahl 48** (steuerfreie Umsätze ohne Vorsteuerabzug)
+
+**Gemischte Fälle:** Steuerpflichtige Leistungen – z. B. ein Gutachten einer Ärztin – auf einer **eigenen Rechnung ohne den Haken** abrechnen. Der Haken schließt sich mit Reverse Charge, ig. Lieferung, Drittland-Dienstleistung und Ausfuhrlieferung gegenseitig aus.
+
+**Aus anderen Dokumenten:** Rechnungen aus Angebot, Auftrag, Proforma, Lieferschein oder einer wiederkehrenden Vorlage werden automatisch als steuerfrei gekennzeichnet, wenn ein Befreiungsgrund eingestellt ist und alle Positionen 0 % haben. Gutschrift und Ersatzrechnung übernehmen das Kennzeichen der Originalrechnung.
+
 ### Land-Auswahl bei Kunden, Lieferanten und Unternehmen
 
 Das Land-Feld ist bei Kunden, Lieferanten und im eigenen Unternehmensprofil ein Dropdown mit allen EU-Ländern, der Schweiz und dem Vereinigten Königreich (vorher Freitext). Auf Rechnungen und Lieferscheinen erscheint das Land in der Adresse weiterhin nur, wenn es **nicht Deutschland** ist – die Vorauswahl „Deutschland" ändert am gewohnten Rechnungsbild für inländische Kunden nichts.
