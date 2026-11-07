@@ -706,6 +706,7 @@ Ohne die Checkbox wird weiterhin die reine CSV-Datei heruntergeladen (ohne ZIP, 
 - **Eine Kasse / ein Bankkonto:** Mehrere Kassen (z. B. Kaffeekasse, POS) oder mehrere Bankkonten teilen sich je ein Gegenkonto – getrennte Kontonummern pro Kasse sind erst nach dem geplanten `konto_id`-Umbau möglich (→ Issue #162)
 - **PayPal / Klarna / Mollie:** Alle Zahlungsdienste außer PayPal werden aktuell als Bank gebucht; eigene Konten pro Dienst ebenfalls ab Issue #162
 - **Buchungen ohne Sachkonto** (kein SKR-Konto ermittelbar) werden übersprungen – die Exportmeldung zeigt die Anzahl; betrifft z. B. den Kassenanfangsbestand
+- **Verrechnete Guthaben:** Wird ein Kunden- oder Lieferantenguthaben mit einer Rechnung verrechnet, hat diese Buchung noch kein Gegenkonto und fehlt im Buchungsstapel – obwohl sie Aufwand bzw. Erlös samt Steuer enthält. Die Exportmeldung nennt sie mit Belegnummer; bitte dem Steuerbüro mitteilen. Die vollständige Lösung über ein Verrechnungskonto ist für v0.7.9 geplant.
 
 ### Workflow
 
