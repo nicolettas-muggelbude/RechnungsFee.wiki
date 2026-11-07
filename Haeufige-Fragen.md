@@ -43,6 +43,15 @@ Die vollständige Schritt-für-Schritt-Anleitung (Nummernkreise, Anlagevermögen
 
 Ein „automatischer Übertrag ins Folgejahr" ist nicht nötig: Der Kassenbestand läuft über die Tagesabschluss-Kette automatisch weiter (Endbestand Tag N = Anfangsbestand Tag N+1), und EÜR/UStVA/GuV werden ohnehin jedes Jahr frisch aus den Journalbuchungen berechnet.
 
+### Wie buche ich das Hausgeld einer Wohnungseigentümergemeinschaft (WEG)?
+
+Das Hausgeld besteht meist aus laufenden Kosten (Betriebskosten, Verwaltung) und der **Instandhaltungsrücklage**. Die Rücklage ist Vermögen, das bei der WEG liegt – nach gängiger Auffassung wird sie erst dann Betriebsausgabe, wenn die WEG sie laut Jahresabrechnung tatsächlich für Reparaturen verwendet. Im Zweifel mit dem Steuerbüro klären.
+
+1. **Monatliches Hausgeld als Splitbuchung:** den Anteil für laufende Kosten auf die passende Kategorie (z. B. Raumkosten), den Rücklagen-Anteil auf **„Instandhaltungsrücklage (WEG)“**. Diese Kategorie hat keine EÜR-Zeile – die Zahlung ist gebucht und erscheint im DATEV-Export (Konto SKR03 1500 / SKR04 1300 „Sonstige Vermögensgegenstände“), mindert aber nicht den Gewinn. Beim Bank-Import geht das über „Ohne Rechnungsbezug buchen“.
+2. **Jahresabrechnung:** den für Instandhaltung tatsächlich verwendeten Betrag als Ausgabe buchen (z. B. „Instandhaltung betrieblicher Räume“) und dabei **„Keine Geldbewegung“** wählen – das Geld ist ja schon mit dem Hausgeld abgeflossen.
+
+Die Summe der eingezahlten Rücklage siehst du in der Kontenübersicht unter der Kategorie. Einen laufenden Saldo (eingezahlt minus verwendet) führt RechnungsFee nicht.
+
 ---
 
 ## Rechnungen
