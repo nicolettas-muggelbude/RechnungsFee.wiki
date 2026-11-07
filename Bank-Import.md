@@ -253,6 +253,18 @@ Eine Überzahlung entsteht wenn der tatsächlich überwiesene Betrag den Rechnun
 
 RechnungsFee bucht in beiden Fällen nur den exakten Rechnungsbetrag (mit korrekter USt) und legt den Überschuss als offenen Guthaben-Posten vor.
 
+### Rest ist privater Anteil statt Guthaben
+
+Nicht jeder Mehrbetrag ist eine Überzahlung. Zwei typische Fälle vom Geschäftskonto:
+
+- **Anteiliger Beleg (Mischnutzung):** Internet 44,93 € wird abgebucht, betrieblich sind 20 % = 8,99 €, die Eingangsrechnung lautet auf 8,99 €.
+- **Private Artikel auf dem Bon:** Einkauf 20,48 €, davon 16,20 € betrieblich (Eingangsrechnung), 4,28 € privat.
+
+Ist die Abbuchung größer als der offene Betrag einer Eingangsrechnung, fragt der Zahlungsabgleich unter dem Treffer, was der Rest ist:
+
+- **Guthaben beim Lieferanten** – echte Überzahlung, kommt zurück (vorausgewählt, wie bisher)
+- **privater Anteil** – der Rest wird als **Privatentnahme** gebucht, mit dem Datum der Abbuchung und dem Bankkonto der Transaktion. Damit erscheint er im DATEV-Export als Privatentnahme gegen das Bankkonto, und das Bankkonto stimmt mit dem Kontoauszug überein.
+
 ### Dashboard-Widget
 
 Das Dashboard zeigt ein oranges Banner für alle offenen Guthaben (Kunden- und Lieferantenguthaben gemeinsam). Jeder Posten zeigt Betrag, Typ (Kunde / Lieferant) und Ursprungsnotiz.
@@ -321,14 +333,16 @@ Der Lieferant erstattet dir den überzahlten Betrag. Du kannst den Lieferanten b
 
 ---
 
-#### Weg 3 – Forderungsausfall ausbuchen (nur Lieferantenguthaben)
+#### Weg 3 – Ausbuchen (nur Lieferantenguthaben)
 
 Falls ein Lieferant das Guthaben weder zurückzahlt noch verrechnet (z. B. Kleinstbetrag, Lieferant nicht mehr erreichbar), kann es über das Dashboard-Widget ausgebucht werden:
 
 1. Dashboard → oranges Guthaben-Banner → **„Ausbuchen"**
-2. Ausgabe-Kategorie wählen (z. B. „Sonstige Betriebsausgaben")
+2. Kategorie wählen:
+   - **Forderungsausfall:** eine Aufwand-Kategorie (z. B. „Sonstige Betriebsausgaben“) – gebucht mit heutigem Datum
+   - **Privater Anteil:** z. B. „Privatentnahme“ – für Guthaben, die eigentlich ein privater Anteil waren (siehe oben). Gebucht mit Datum und Bankkonto der ursprünglichen Zahlung, damit die Entnahme im richtigen Jahr und im DATEV-Export erscheint
 3. Optional: Notiz eingeben
-4. **„Buchen & schließen"** – legt einen Journal-Eintrag als Forderungsausfall an
+4. **„Buchen & schließen"** – legt den Journal-Eintrag an und schließt das Guthaben
 
 ---
 
