@@ -21,22 +21,32 @@ Erreichbar über **Stammdaten → Kunden**.
 | ZUGFeRD aktiv | Rechnung als strukturierte E-Rechnung (ZUGFeRD) ausgeben |
 | Verein / gemeinnützig | Für Vereins-Rechnungen |
 
-### Lieferadressen
+### Weitere Adressen (Filialen, Lieferadressen)
 
-Jedem Kunden können beliebig viele Lieferadressen hinterlegt werden – getrennt von der Rechnungsadresse.
+Jedem Kunden können beliebig viele weitere Adressen hinterlegt werden – Filialen, Standorte, Lager oder Lieferadressen, getrennt von der Stammanschrift.
 
 **Lieferadresse anlegen:** Kunden öffnen → Tab **„Lieferadressen"** → **„+ Lieferadresse"**
 
 | Feld | Hinweis |
 |------|---------|
 | Bezeichnung | Interne Beschriftung (z. B. „Lager Berlin", „Filiale Nord") |
-| z. Hd. | Ansprechpartner an dieser Lieferadresse |
+| z. Hd. | Ansprechpartner an dieser Adresse |
+| E-Mail | Wird beim Versand vorgeschlagen, wenn die Adresse im Adressfeld des Dokuments steht (ab v0.7.11) |
 | Straße / Nr., PLZ, Ort, Land | Lieferanschrift |
 | Als Standard | Diese Adresse wird beim Lieferschein automatisch vorgeschlagen |
 
 Lieferadressen stehen beim Erstellen eines Lieferscheins als Dropdown zur Auswahl und erscheinen im PDF-Kopf des Lieferscheins.
 
-**Standort als Empfänger (ab v0.7.11):** Bei Angebot, Auftrag, Proforma und Lieferschein lässt sich im Feld **„Empfänger (Adressfeld)“** eine Lieferadresse wählen. Das Dokument ist dann an diesen Standort adressiert (Bezeichnung, z. Hd., Anschrift) statt an die Rechnungsanschrift des Kunden – z. B. ein Einkaufszentrum, das von einer Betreibergesellschaft geführt wird. Die Rechnung geht immer an den Kunden selbst.
+**Adressen im Dokument (ab v0.7.11):**
+
+| Dokument | Adressfeld | Lieferadresse |
+|----------|------------|---------------|
+| Angebot | **Empfänger** – Stammanschrift oder eine Filiale | – |
+| Auftrag, Proforma | **Rechnungsadresse** | **Lieferadresse** |
+| Lieferschein | die **Lieferadresse** | – |
+| Rechnung | **Rechnungsadresse** | **Lieferadresse** als eigene Angabe rechts |
+
+Über der Filiale steht im Adressfeld immer der Firmenname des Kunden (bei Privatkunden der Name), darunter Bezeichnung, z. Hd. und Anschrift der Filiale. Beim Umwandeln wandern die Adressen mit: Die Rechnungsadresse kommt aus dem Auftrag, ohne Auftrag aus dem Angebot – in der Rechnung lässt sie sich noch ändern (z. B. Angebot an ein Einkaufszentrum, Rechnung an die Betreibergesellschaft).
 
 Eine Lieferadresse, die noch in einem Dokument verwendet wird, lässt sich nicht löschen – RechnungsFee nennt dann die betroffenen Belegnummern.
 
