@@ -18,6 +18,7 @@ Ein Lieferschein dokumentiert die Übergabe von Waren oder die Erbringung einer 
 | Lieferscheinnummer | Wird automatisch vergeben (`LS-YY####`) |
 | Datum | Lieferdatum |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (Einmalkunde ohne Stammdaten, optional mit Adresse → [Details](Rechnungen#einmalkunden-ohne-stammdaten)) |
+| Empfänger (Adressfeld) | Optional ein Standort des Kunden statt seiner Rechnungsanschrift (ab v0.7.11) – wird zugleich als Lieferadresse übernommen |
 | Lieferadresse | Optionale separate Lieferadresse aus dem Kundenstamm |
 | Positionen | Beschreibung, Menge, Einheit – **keine Preise auf dem PDF** |
 | Einleitungstext / Schlusstext | Optional – überschreiben den für Lieferscheine hinterlegten Standardtext für genau diesen Lieferschein → [Details](Rechnungen#einleitungs--und-schlusstext) |
@@ -68,6 +69,7 @@ Wenn ein Kunde mehrere Lieferadressen hat, kann beim Lieferschein eine separate 
 - Im Lieferschein-Formular: Feld **„Lieferadresse"** (erscheint wenn der Kunde Lieferadressen gespeichert hat)
 - Die gewählte Adresse erscheint auf dem Lieferschein-PDF als eigene Zeile bei den Dokumentdaten, beschriftet mit ihrer Bezeichnung (z. B. „Standort 47: Straße, PLZ Ort“) – im Adressfeld bleibt der Kunde
 - Bei Lieferscheinen aus einem Angebot oder Auftrag ist die Standard-Lieferadresse vorausgewählt; im Entwurf lässt sie sich noch ändern oder entfernen
+- **Standort als Empfänger (ab v0.7.11):** Wählst du im Feld **„Empfänger (Adressfeld)“** einen Standort, steht er im Adressfeld statt des Kunden. Hatte schon das Angebot oder der Auftrag einen Empfänger, übernimmt der Lieferschein ihn – als Empfänger und als Lieferadresse. Die Rechnung aus dem Lieferschein geht wieder an den Kunden.
 
 Lieferadressen verwalten: **Stammdaten → Kunden → Kunde öffnen → Lieferadressen** (→ [Stammdaten](Stammdaten#lieferadressen))
 

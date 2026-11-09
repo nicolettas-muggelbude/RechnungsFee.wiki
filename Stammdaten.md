@@ -36,6 +36,10 @@ Jedem Kunden können beliebig viele Lieferadressen hinterlegt werden – getrenn
 
 Lieferadressen stehen beim Erstellen eines Lieferscheins als Dropdown zur Auswahl und erscheinen im PDF-Kopf des Lieferscheins.
 
+**Standort als Empfänger (ab v0.7.11):** Bei Angebot, Auftrag, Proforma und Lieferschein lässt sich im Feld **„Empfänger (Adressfeld)“** eine Lieferadresse wählen. Das Dokument ist dann an diesen Standort adressiert (Bezeichnung, z. Hd., Anschrift) statt an die Rechnungsanschrift des Kunden – z. B. ein Einkaufszentrum, das von einer Betreibergesellschaft geführt wird. Die Rechnung geht immer an den Kunden selbst.
+
+Eine Lieferadresse, die noch in einem Dokument verwendet wird, lässt sich nicht löschen – RechnungsFee nennt dann die betroffenen Belegnummern.
+
 ---
 
 ### Dokumente aus dem Kundensatz erstellen
