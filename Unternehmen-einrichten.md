@@ -171,7 +171,7 @@ Beispiele:
 | `Hallo Team {firma},` | Hallo Team Grün GmbH, |
 
 - **Feld leer = Standard** `Hallo {vorname} {nachname},` (grau im Feld). Fehlt beim Kunden der Nachname, wird daraus einfach „Hallo Sandra,".
-- **Ersatzanrede:** Fehlt beim Kunden ein Wert, den dein Satz braucht – kein Vor- und Nachname, bei `{anrede}` keine Angabe Herr/Frau, bei `{firma}` kein Firmenname –, wird stattdessen die **Ersatzanrede** gedruckt. Leer = „Hallo,". Sinnvoll für förmliche Sätze z. B. „Sehr geehrte Damen und Herren,".
+- **Ersatzanrede:** Fehlt beim Kunden ein Wert, den dein Satz braucht – kein Vor- und Nachname, bei `{anrede}` keine Angabe Herr/Frau, bei `{firma}` kein Firmenname –, wird stattdessen die **Ersatzanrede** gedruckt. Leer = „Hallo,". Sinnvoll für förmliche Sätze z. B. „Sehr geehrte Damen und Herren,". Die Ersatzanrede darf selbst Platzhalter enthalten, z. B.  für Firmenkunden ohne Ansprechpartner; fehlt auch dafür ein Wert, erscheint „Hallo,".
 - **Für `{anrede}` und `{sehr_geehrte}`** muss beim Kunden die Anrede (Frau/Herr/divers) hinterlegt sein. Wer `{sehr_geehrte}` nutzt, ist auch ohne diese Angabe abgesichert (neutrale Form).
 - **Pro Kunde überschreibbar:** Im Kundenstamm gibt es zusätzlich das Feld **„Eigene Anrede auf Dokumenten"** (z. B. „Liebe Sandra,"). Ist es gefüllt, ersetzt es für diesen Kunden den Satz von hier – mit denselben Platzhaltern.
 - **Unbekannte Platzhalter** (Tippfehler wie `{vornahme}`) bleiben unverändert im Text stehen.
