@@ -30,6 +30,7 @@ Jedem Kunden können beliebig viele weitere Adressen hinterlegt werden – Filia
 | Feld | Hinweis |
 |------|---------|
 | Bezeichnung | Interne Beschriftung (z. B. „Lager Berlin", „Filiale Nord") |
+| Firma / Name | Optional – erscheint oben im Adressfeld statt Firma/Name aus den Stammdaten (z. B. eigene Gesellschaft einer Filiale); leer = aus den Stammdaten |
 | z. Hd. | Ansprechpartner an dieser Adresse |
 | E-Mail | Wird beim Versand vorgeschlagen, wenn die Adresse im Adressfeld des Dokuments steht (ab v0.7.11) |
 | Straße / Nr., PLZ, Ort, Land | Lieferanschrift |
@@ -46,7 +47,7 @@ Lieferadressen stehen beim Erstellen eines Lieferscheins als Dropdown zur Auswah
 | Lieferschein | die **Lieferadresse** | – |
 | Rechnung | **Rechnungsadresse** | **Lieferadresse** als eigene Angabe rechts |
 
-Über der Filiale steht im Adressfeld immer der Firmenname des Kunden (bei Privatkunden der Name), darunter Bezeichnung, z. Hd. und Anschrift der Filiale. Beim Umwandeln wandern die Adressen mit: Die Rechnungsadresse kommt aus dem Auftrag, ohne Auftrag aus dem Angebot – in der Rechnung lässt sie sich noch ändern (z. B. Angebot an ein Einkaufszentrum, Rechnung an die Betreibergesellschaft).
+Oben im Adressfeld steht der Name/die Firma der Adresse, falls eingetragen – sonst der Firmenname des Kunden (bei Privatkunden der Name) –, darunter Bezeichnung, z. Hd. und Anschrift. Beim Umwandeln wandern die Adressen mit: Die Rechnungsadresse kommt aus dem Auftrag, ohne Auftrag aus dem Angebot – in der Rechnung lässt sie sich noch ändern (z. B. Angebot an ein Einkaufszentrum, Rechnung an die Betreibergesellschaft).
 
 Eine Lieferadresse, die noch in einem Dokument verwendet wird, lässt sich nicht löschen – RechnungsFee nennt dann die betroffenen Belegnummern.
 
