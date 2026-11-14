@@ -106,6 +106,39 @@ Jedem Dokument kann ein individuelles Löschdatum zugewiesen werden – als Erin
 
 ---
 
+### Datenschutz (DSGVO)
+
+Kunden in der Liste anklicken → **„Bearbeiten"** → ganz unten Abschnitt **„Datenschutz (DSGVO)"**. Dieselben Funktionen gibt es bei Lieferanten.
+
+| Button | Wofür | Inhalt |
+|--------|-------|--------|
+| **📄 Datenauskunft (PDF)** | Auskunftsrecht (Art. 15 DSGVO) | Lesbares A4-Dokument: Stammdaten, alle Rechnungen mit Positionen, alle Journalbuchungen (bei Lieferanten ohne Journal) |
+| **📥 Datenauskunft (JSON)** | Datenübertragbarkeit (Art. 20 DSGVO) | Dieselben Daten maschinenlesbar, zur Übernahme in ein anderes Programm |
+| **✉️ Auskunft per Mail** (ab v0.7.11) | Auskunft direkt verschicken | Die PDF als Anhang mit vorformuliertem Text |
+| **🗑 Anonymisieren (Art. 17)** | Recht auf Löschung | Löscht den Stammsatz und entfernt die Verknüpfung in Buchungen und Rechnungen |
+
+#### Auskunft per Mail
+
+Der Versand läuft über denselben Weg wie bei Rechnungen:
+
+| Einstellung | Ablauf |
+|-------------|--------|
+| [SMTP](E-Mail-Versand) eingerichtet | Mail-Dialog mit Empfänger, Betreff und Text – alles änderbar, Versand direkt aus RechnungsFee |
+| Thunderbird aktiviert | Thunderbird öffnet ein neues Mailfenster mit der PDF im Anhang |
+| keins von beiden | Die PDF wird gespeichert und dein Standard-Mailprogramm geöffnet – die PDF dort als Anhang einfügen |
+
+Vorgeschlagen wird die E-Mail-Adresse aus den Stammdaten. Abgeschickt wird bewusst immer von Hand und nie automatisch:
+
+> **Identität prüfen:** Bevor du eine Auskunft verschickst, prüfe, ob die Anfrage wirklich von dieser Person stammt (Art. 12 Abs. 6 DSGVO). Kommt sie z. B. von einer unbekannten Mailadresse, frag lieber nach – sonst gehen die Daten im Zweifel an die Falschen.
+
+Die Auskunft ist innerhalb eines Monats zu erteilen (Art. 12 Abs. 3 DSGVO). Der Standardtext nennt als Zwecke die Abwicklung der Geschäftsbeziehung und die gesetzlichen Aufbewahrungspflichten – ergänze ihn im Dialog, falls du die Daten für weitere Zwecke nutzt oder an Dritte (z. B. Steuerberatung) weitergibst.
+
+#### Anonymisieren
+
+Für Kunden oder Lieferanten, die Rechnungen oder Buchungen haben und deshalb nicht gelöscht werden können. Buchungen nach einem Tagesabschluss bleiben unverändert erhalten – die Aufbewahrungspflicht nach § 147 AO geht der Löschung vor. RechnungsFee zeigt nach dem Anonymisieren an, wie viele Einträge das betrifft.
+
+---
+
 ### Netto- vs. Bruttorechnung
 - Kunden **mit** USt-ID oder aktivem ZUGFeRD → **Nettorechnung** (Einzelpreise netto, USt separat)
 - Kunden **ohne** USt-ID → **Bruttorechnung** (Einzelpreise brutto, enthaltene USt als Info)
@@ -118,6 +151,8 @@ Erreichbar über **Stammdaten → Lieferanten**.
 
 Gleiche Felder wie Kunden, zusätzlich:
 - **Standard-Kategorie** – wird beim Import von Eingangsrechnungen dieses Lieferanten vorgeschlagen
+
+Datenauskunft, Auskunft per Mail und Anonymisieren funktionieren wie bei Kunden – siehe [Datenschutz (DSGVO)](#datenschutz-dsgvo).
 
 ---
 
