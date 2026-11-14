@@ -651,6 +651,37 @@ Die XML verweist per `URIID #ef=<Dateiname>` auf die eingebettete Datei (Factur-
 
 ---
 
+## XRechnung für öffentliche Auftraggeber (ab v0.7.11)
+
+Behörden, Kommunen und andere öffentliche Stellen nehmen Rechnungen meist nur als **XRechnung** an – eine reine XML-Datei, die du in ihr Rechnungsportal hochlädst (z. B. ZRE/OZG-RE des Bundes oder das Portal des Landes). Zugestellt wird sie dort über die **Leitweg-ID** des Auftraggebers.
+
+### Einrichten
+
+1. **Einstellungen → Unternehmen → Funktionen** → „Öffentliche Auftraggeber (XRechnung mit Leitweg-ID)" einschalten. Solange der Schalter aus ist, ändert sich nirgends etwas.
+2. In den Unternehmensdaten müssen **Telefon, E-Mail und IBAN** eingetragen sein – die XRechnung verlangt sie.
+3. Beim Kunden **„Öffentlicher Auftraggeber"** anhaken und die **Leitweg-ID** eintragen (siehe [Stammdaten](Stammdaten#kunden)). Eine E-Mail-Adresse beim Kunden ist ebenfalls Pflicht. ZUGFeRD/E-Rechnung wird dabei automatisch eingeschaltet – eine USt-IdNr. braucht die Behörde nicht.
+
+Die Leitweg-ID teilt dir der Auftraggeber mit, meist in der Bestellung. Sie hat die Form `991-33333TEST-33` (Grobadressierung – optional Feinadressierung – zweistellige Prüfziffer). RechnungsFee prüft Format und Prüfziffer, Tippfehler fallen also sofort auf.
+
+### Rechnung erstellen und ausgeben
+
+Die Rechnung erfasst du wie jede andere. Beim **Finalisieren** prüft RechnungsFee, ob alle Pflichtangaben da sind (Telefon, E-Mail, IBAN, Leitweg-ID, E-Mail des Kunden) und nennt fehlende konkret – sonst würde das Portal die Rechnung später ablehnen.
+
+| Datei | Bedeutung |
+|-------|-----------|
+| **XRechnung (XML)** | Das ist die Rechnung. Button **„⬇ XRechnung (XML)"** in der Detailansicht → im Rechnungsportal hochladen |
+| PDF | Sichtkopie zum Ansehen, Drucken und Mitschicken – ohne eingebettete XML |
+
+- Per **Mail** (SMTP, Thunderbird oder Mailprogramm) gehen beide Dateien mit, die XML zuerst.
+- Die Leitweg-ID steht in der XML als Käuferreferenz (BT-10), statt der sonst verwendeten Kundennummer.
+- Beim ersten Speichern oder Versenden wird die XML als **Original archiviert** (GoBD). Spätere Abrufe liefern genau diese Datei, auch wenn sich Stammdaten danach ändern. Sie ist im GoBD-Export enthalten.
+- [ZUGFeRD-Anhänge](#zugferd-anhänge-rechnungsbegleitende-dokumente) stecken in der XML mit drin.
+- Für alle anderen Firmenkunden bleibt es bei der gewohnten ZUGFeRD-PDF mit eingebetteter XML (eine Datei).
+
+> Der Versand über das Peppol-Netz ist nicht enthalten – das Hochladen ins Portal machst du selbst.
+
+---
+
 ## Storno
 
 1. Rechnung öffnen → **„Stornieren"**

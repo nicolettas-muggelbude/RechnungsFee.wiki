@@ -19,6 +19,7 @@ Erreichbar über **Stammdaten → Kunden**.
 | z. Hd. | Ansprechpartner (erscheint auf Rechnung) |
 | Skonto % / Frist | Kundenspezifischer Skonto – überschreibt den Unternehmens-Standard |
 | ZUGFeRD aktiv | Rechnung als strukturierte E-Rechnung (ZUGFeRD) ausgeben |
+| Öffentlicher Auftraggeber | Nur sichtbar, wenn unter Einstellungen → Unternehmen → Funktionen „Öffentliche Auftraggeber" aktiv ist (ab v0.7.11). Angehakt: Feld **Leitweg-ID** (Pflicht, Prüfziffer wird geprüft), E-Mail wird Pflicht, ZUGFeRD schaltet sich ein. Rechnungen gehen dann als XRechnung (XML) raus – siehe [XRechnung für öffentliche Auftraggeber](Rechnungen#xrechnung-für-öffentliche-auftraggeber-ab-v0711) |
 | Verein / gemeinnützig | Für Vereins-Rechnungen |
 
 ### Weitere Adressen (Filialen, Lieferadressen)
