@@ -310,15 +310,25 @@ Wenn Lagerführung für einen Artikel aktiv ist, zeigt das Detail-Panel drei Inf
 
 Über das **✎-Symbol** in jeder Karte lassen sich Bestand und Schwellwert direkt inline korrigieren (z. B. nach Inventur) – ohne das Bearbeitungsformular zu öffnen. Bestätigen mit **✓** oder Enter, abbrechen mit **×** oder Escape.
 
-#### Automatische Buchung beim Rechnungsworkflow
+#### Automatische Buchung je Dokument (ab v0.7.12)
 
-| Aktion | Effekt |
-|--------|--------|
-| Rechnung **finalisieren** | Bestand jeder Position wird um die verkaufte Menge reduziert |
-| Rechnung **stornieren** | Bestand wird vollständig zurückgebucht |
-| **Gutschrift** (negative Menge) | Bestand erhöht sich automatisch (Rücksendung) |
+| Dokument | Effekt auf den Bestand |
+|----------|------------------------|
+| **Angebot, Proforma, Auftrag, Abschlagsrechnung** | keiner – dabei verlässt keine Ware das Lager |
+| **Lieferschein** finalisieren | Abgang – die Ware verlässt mit der Lieferung das Lager |
+| **Rechnung** finalisieren | Abgang, aber nur was nicht schon über einen Lieferschein abgebucht ist |
+| **Gutschrift** (negative Menge) | Zugang (Rücksendung) |
+| **Stornieren** | genau das, was dieses Dokument bewegt hat, wird zurückgebucht |
+
+Lieferschein und Rechnung zählen also zusammen genau einmal, egal in welcher Reihenfolge sie entstehen:
+
+- **Lieferschein → Rechnung** (auch über Angebot oder Auftrag, Sammelrechnung): Abgang beim Lieferschein, die Rechnung bucht nur Mengen, die zusätzlich auf ihr stehen.
+- **Rechnung → Lieferschein** (Vorkasse): Abgang bei der Rechnung, der Lieferschein bucht nichts mehr.
+- **Rechnung storniert, Lieferschein bleibt:** Die Ware ist ausgeliefert, der Bestand bleibt unverändert. Eine neue Rechnung zum selben Lieferschein bucht ebenfalls nicht erneut ab.
 
 > Die Buchung erfolgt erst beim Finalisieren, nicht beim Speichern als Entwurf. Entwürfe haben keinen Einfluss auf den Bestand.
+
+> **Dokumente aus der Zeit vor v0.7.12:** Bis dahin haben auch Angebote und Proforma-Rechnungen abgebucht, Lieferschein + Rechnung teils doppelt. Diese Fehlbestände korrigiert das Update nicht automatisch. Prüfe bei Bedarf den Bestand und setze ihn über das ✎-Symbol im Artikel richtig (Inventur).
 
 #### Fehlermeldung bei zu geringem Bestand
 
