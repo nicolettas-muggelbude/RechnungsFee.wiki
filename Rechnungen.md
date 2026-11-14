@@ -634,7 +634,14 @@ Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original v
 
 ### ZUGFeRD-Anhänge (rechnungsbegleitende Dokumente)
 
-Optionales Feature, aktivierbar unter **Einstellungen → Unternehmen → Funktionen** („ZUGFeRD-Anhänge aktivieren"). Damit lassen sich rechnungsbegleitende Dokumente – z. B. ein Stundennachweis oder ein Vertrag – direkt an eine Ausgangsrechnung anhängen. Beim ZUGFeRD-Export werden sie automatisch mit in die PDF/A-3 eingebettet (als `AdditionalReferencedDocument`), statt separat verschickt werden zu müssen.
+Optionales Feature, aktivierbar unter **Einstellungen → Unternehmen → Funktionen** („ZUGFeRD-Anhänge aktivieren"). Damit lassen sich rechnungsbegleitende Dokumente – z. B. ein Stundennachweis oder ein Vertrag – direkt an eine Ausgangsrechnung anhängen. Beim ZUGFeRD-Export werden sie automatisch mit in die PDF/A-3 eingebettet, statt separat verschickt werden zu müssen – und zwar doppelt (ab v0.7.11):
+
+| Wo | Für wen |
+|----|---------|
+| Als eigene Datei im PDF-Container | Menschen: im PDF-Viewer unter der **Büroklammer** (Anhänge) direkt zu öffnen |
+| In der XML (`AdditionalReferencedDocument`, Base64) | Software: Buchhaltungs-/ERP-Systeme, die nur die XML auslesen |
+
+Die XML verweist per `URIID #ef=<Dateiname>` auf die eingebettete Datei (Factur-X-Konvention). Tragen zwei Anhänge denselben Dateinamen, wird der zweite automatisch eindeutig benannt (z. B. `nachweis-2.pdf`). Bereits gedruckte oder versendete Rechnungen behalten ihr archiviertes Original.
 
 - Anhänge lassen sich nur bei **Entwürfen** hinzufügen oder entfernen – nach dem Finalisieren bleibt die Rechnung wie jedes andere versendete Dokument unveränderlich.
 - Erlaubte Dateitypen: PDF, JPEG, PNG, TIFF (dieselben wie beim Eingangsrechnungs-Beleg).
