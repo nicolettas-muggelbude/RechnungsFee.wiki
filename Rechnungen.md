@@ -13,16 +13,16 @@ RechnungsFee unterscheidet zwischen **Ausgangsrechnungen** (an Kunden) und **Ein
 
 | Feld | Hinweis |
 |------|---------|
-| Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) – Feld frei überschreibbar, z. B. um eine bereits vor RechnungsFee vergebene Nummer zu übernehmen |
+| Rechnungsnummer | Wird automatisch vergeben (Nummernkreis `RE-YY####`) – Feld frei überschreibbar, z. B. um eine bereits vor RechnungsFee vergebene Nummer zu übernehmen. Eine Nummer, die es schon gibt, wird mit einem Hinweis abgelehnt (Ausgangs- und Eingangsrechnungen getrennt) |
 | Datum | Rechnungsdatum – im Entwurf frei wählbar (auch Zukunftsdatum, z. B. Rechnung heute vorbereiten, Versand erst in einigen Tagen). Beim **Finalisieren** wird ein Datum in der Zukunft abgelehnt (§ 14 Abs. 4 UStG: das Ausstellungsdatum muss dem tatsächlichen Tag der Rechnungsstellung entsprechen). Liegt das Datum einer Ausgangsrechnung in der Vergangenheit (z. B. Entwurf über Wochen fortgeschrieben), fragt RechnungsFee beim Finalisieren, ob es auf **heute** gesetzt werden soll – die Fälligkeit verschiebt sich dann um dieselbe Anzahl Tage. „Abbrechen“ behält das Datum (z. B. beim bewussten Nacherfassen). Endet der Leistungszeitraum nach dem Rechnungsdatum, weist die Nachfrage darauf hin. Nach dem Finalisieren lässt sich das Datum nicht mehr ändern – dann **Stornieren → Ersatzrechnung erstellen** (übernimmt Positionen und Texte, Datum heute). |
 | Leistungszeitraum | Optional: Von–Bis statt Einzeldatum (z. B. „Mai 2026") |
 | Fällig bis | Wird aus Datum + Zahlungsziel berechnet |
-| Skonto % / Frist | Optional – wird aus Kundenprofil vorgeschlagen |
+| Skonto % / Frist | Optional – wird aus dem Kundenprofil vorgeschlagen, sonst aus den Einstellungen (Standard-Skonto). Gilt auch für Rechnungen, die aus einem Angebot, Auftrag oder Lieferschein entstehen; dort kommt zusätzlich die Fälligkeit aus dem Standard-Zahlungsziel |
 | Kunde | Aus Kundenliste wählen **oder** Name frei eintippen (→ [Einmalkunden](#einmalkunden-ohne-stammdaten)) |
 | Bestellnummer des Kunden | Optional – erscheint im PDF (sofern ausgefüllt) und im ZUGFeRD-/XRechnung-XML als BT-13; wandert bei Umwandlung (Angebot → Auftrag/Proforma/Lieferschein → Rechnung) automatisch mit |
 | Notizen | Optional – erscheint als Fußtext auf dem PDF und im ZUGFeRD-/XRechnung-XML als Bemerkung BT-22 (außer die eigene Bemerkung für die E-Rechnung ist ausgefüllt, dann nur im PDF) |
 | Bemerkung für die E-Rechnung (BT-22) | Nur sichtbar, wenn unter **Einstellungen → Unternehmen → Funktionen** „Eigene Bemerkung für die E-Rechnung (BT-22)“ eingeschaltet ist. Für Kunden, die für BT-22 eine feste Schreibweise verlangen: Der Text steht dann allein in BT-22 und zusätzlich im PDF unter dem Einleitungstext. Leer = die Notizen gehen wie bisher in BT-22. Wandert bei Umwandlungen mit |
-| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz |
+| Positionen | Beschreibung, Menge, Einheit, Einzelpreis, Rabatt %, USt-Satz, Kategorie (→ [Kategorie je Position](#kategorie-je-position)) |
 | Rechnungsrabatt | Optional – pauschaler Abschlag auf die Gesamtsumme, als % oder € (Festbetrag) |
 
 3. **„Entwurf speichern"** oder **„Rechnung erstellen"**
@@ -77,6 +77,17 @@ Thema: Steuerliche Einordnung Homeoffice-Pauschale
 Artikel mit Differenzbesteuerung (§25a UStG) sind im Dropdown mit einem **orangenen `§25a`-Badge** gekennzeichnet. Nach der Auswahl wird automatisch `§25a` in der USt-Spalte angezeigt statt eines Prozentsatzes.
 
 → Mehr zur §25a-Einrichtung: [Stammdaten → Differenzbesteuerung §25a UStG](Stammdaten#differenzbesteuerung-25a-ustg)
+
+### Kategorie je Position
+
+Bei Ausgangsrechnungen hat jede Position eine Spalte **„Kategorie“** mit den Erlös-Kategorien. Ohne Auswahl („automatisch“) bucht RechnungsFee wie gewohnt auf die passende Betriebseinnahme (bei Kleinunternehmern „Betriebseinnahmen (Kleinunternehmer)“).
+
+Brauchst du verschiedene Erlös-Kategorien auf einer Rechnung – z. B. Einnahmen aus einer Übungsleitertätigkeit neben anderen Leistungen –, wählst du sie je Position. Beim Bezahlen (Zahlung erfassen oder Bank-Import) teilt RechnungsFee die Zahlung auf die Kategorien auf:
+
+- **Teilzahlungen** werden nach dem **noch offenen Betrag je Kategorie** verteilt. Ist eine Kategorie schon voll bezahlt, geht die nächste Zahlung komplett auf die übrigen.
+- Beim **Korrigieren einer Zahlung** kann eine Kategorie nicht mehr bekommen, als ihre Positionen ausmachen – RechnungsFee nennt dann den noch möglichen Betrag.
+
+Bei Sonderfällen (ig. Lieferung, Drittland, Ausfuhr, Reverse Charge, § 4 UStG, Differenzbesteuerung) legt RechnungsFee die Kategorie selbst fest; die Auswahl entfällt dort. Steuerfreie Übungsleiter- und Ehrenamtseinnahmen markierst du an der Kategorie selbst (→ [Kategorien](Kategorien#steuerfreie-einnahmen-nach--3-nr-26--26a-estg)).
 
 ---
 
@@ -414,7 +425,7 @@ Ein Klick auf eine Zeile öffnet die jeweilige Eingangsrechnung direkt zum Buche
 Die Rechnung wechselt den Status: `offen → teilweise → bezahlt`
 
 ### Teilzahlungen
-Mehrere Zahlungen auf eine Rechnung möglich. Der Restbetrag wird automatisch berechnet.
+Mehrere Zahlungen auf eine Rechnung möglich. Der Restbetrag wird automatisch berechnet. Bei Rechnungen mit [Kategorie je Position](#kategorie-je-position) wird jede weitere Teilzahlung nach dem noch offenen Betrag je Kategorie verteilt.
 
 ### Zahlung korrigieren (Datum / Betrag)
 
@@ -429,7 +440,7 @@ Die Stornobuchung erhält das **Datum der Originalzahlung**, nicht das heutige D
 
 **Einschränkungen:**
 - Bereits stornierte oder korrigierte Zahlungen lassen sich kein zweites Mal korrigieren (dafür jeweils eine neue Zahlung buchen)
-- Der neue Betrag darf den Restbetrag der Rechnung nicht übersteigen
+- Der neue Betrag darf den Restbetrag der Rechnung nicht übersteigen – und bei [Kategorie je Position](#kategorie-je-position) nicht den Anteil der jeweiligen Kategorie
 - Zahlungen auf stornierten Rechnungen können nicht mehr korrigiert werden
 - Bei Split-Zahlungen muss jede Position einzeln korrigiert werden
 - §25a-Differenzbesteuerungs-Zahlungen können hier nicht korrigiert werden – bitte stornieren und neu buchen
@@ -622,7 +633,7 @@ In der Rechnungsdetailansicht unterscheidet RechnungsFee zwischen Entwurf und fi
 | **Kopie drucken** | Lädt das gespeicherte Original und legt ein rotes KOPIE-Wasserzeichen diagonal darüber – Inhalt identisch zum Original |
 | **✉️ Mail senden** (SMTP aktiv) | Öffnet den Compose-Dialog mit vorausgefülltem Empfänger, Betreff, Text und PDF-Anhang. Beim **ersten Versand** wird das Original gespeichert; danach wird die Kopie gesendet (Buttontext: „Kopie senden") |
 | **✉️ Mail senden** (ohne SMTP) | Lädt das PDF automatisch herunter (zählt wie „Drucken" als erste Ausgabe → Original wird gespeichert) und öffnet danach das OS-Mailprogramm (mailto:) mit vorausgefülltem Empfänger/Betreff/Text – die heruntergeladene PDF-Datei musst du selbst manuell anhängen. Details: [Dokumente per E-Mail senden](E-Mail-Versand#voraussetzung-smtp-einrichten) |
-| **ZUGFeRD** | Strukturierte E-Rechnung (nur bei aktiviertem ZUGFeRD-Kunden) |
+| **ZUGFeRD** | Strukturierte E-Rechnung (nur bei aktiviertem ZUGFeRD-Kunden) – das sichtbare PDF nutzt die unter Einstellungen gewählte Vorlage (z. B. „Sandra grün“) |
 
 > **Warum Original speichern?** Der Inhalt einer Rechnung kann sich nach der Finalisierung nicht mehr ändern – aber Stammdaten wie Firmenname oder Bankverbindung können es. Das gespeicherte Original friert den Zustand beim ersten Ausdruck ein, sodass alle Kopien immer identisch zum tatsächlich versendeten Dokument sind.
 
@@ -740,6 +751,22 @@ Bei einer stornierten Ausgangsrechnung erscheint im Detail-Panel der Button **�
 **Kette im Blick behalten:** In der Rechnungsliste erscheint bei allen Rechnungen einer Ersatzrechnungs-Kette das Badge **„🔗 Kette anzeigen"** – ein Klick filtert die Liste auf genau die zusammengehörigen Dokumente (Original, ggf. mehrere aufeinanderfolgende Ersatzrechnungen), unabhängig vom Zahlungsstatus. Das funktioniert auch, wenn die Original-Rechnung nie bezahlt wurde.
 
 Wurde bereits eine Zahlung gebucht (auf Original und/oder Ersatzrechnung), erscheinen die zugehörigen Journalbuchungen zusätzlich dokumentübergreifend in der [Buchungsgruppen-Anzeige](Journal-und-Buchungen#buchungsgruppen) – Original-Zahlung, Storno-Gegenbuchung und Ersatzrechnungs-Zahlung werden dort gemeinsam als eine Kette dargestellt.
+
+---
+
+## Rechnung duplizieren
+
+Für Kunden, die unregelmäßig dieselben Leistungen beauftragen (für feste Intervalle gibt es die [Wiederkehrenden Rechnungen](Wiederkehrende-Rechnungen)):
+
+1. Ausgangsrechnung öffnen (auch finalisiert oder storniert) → **„⧉ Duplizieren"**
+2. Frage **„Positionen übernehmen?"** mit **Ja** oder **Nein** beantworten
+3. RechnungsFee legt einen neuen **Entwurf** an und öffnet ihn direkt zum Bearbeiten
+
+| Übernommen | Neu gesetzt | Nicht übernommen |
+|---|---|---|
+| Kunde bzw. Einmalkunden-Adresse, Rechnungs- und Lieferadresse, Einleitungs- und Schlusstext, Netto/Brutto, Steuerfall (ig. Lieferung, Reverse Charge, § 4 …), Skonto, Rechnungsrabatt – auf Wunsch die Positionen mit Artikel, Kategorie und Rabatt | Datum und Leistungsdatum (heute), Fälligkeit aus dem Zahlungsziel, neue Rechnungsnummer | Bestellnummer des Kunden, Bemerkung für die E-Rechnung, Notizen, Zahlungen, Anhänge |
+
+Ohne Positionen enthält der Entwurf eine leere Zeile zum Ausfüllen. Anders als bei der Ersatzrechnung gibt es keine Verknüpfung zur Vorlage-Rechnung – das Duplikat ist eine ganz normale neue Rechnung.
 
 ---
 
