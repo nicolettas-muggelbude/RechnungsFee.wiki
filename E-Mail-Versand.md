@@ -51,7 +51,7 @@ RechnungsFee öffnet dabei ein vorausgefülltes Thunderbird-Compose-Fenster (Emp
 
 ## Mail senden
 
-1. Dokument öffnen (Rechnung, Angebot, Proforma oder Auftrag)
+1. Dokument öffnen (Rechnung, Angebot, Proforma, Auftrag oder Lieferschein)
 2. **„✉️ Mail senden"** klicken
 
 Es öffnet sich ein Compose-Dialog:
@@ -78,6 +78,8 @@ Es öffnet sich ein Compose-Dialog:
 | Angebot | PDF |
 | Proforma-Rechnung | PDF |
 | Auftragsbestätigung | PDF |
+| Lieferschein | PDF (eigener Betreff und Text ohne Betrag, nicht anpassbar) |
+| Mahnung | PDF, je nach Mahnstufe zusätzlich Rechnung, bisherige Mahnungen, Kontoauszug (→ [Mahnwesen](Mahnwesen)) |
 | … mit Dokumentenpaket | zusätzlich alle Dateien im Paket (AGB, DSE, LV …) |
 
 > Dokumentenpakete (AGB, DSE, Leistungsverzeichnis) werden per SMTP oder Thunderbird automatisch angehängt – der mailto-Fallback unterstützt keine Dateianhänge.
@@ -86,9 +88,11 @@ Es öffnet sich ein Compose-Dialog:
 
 ## Vorlagen anpassen
 
-Betreff und Text werden aus den hinterlegten Vorlagen befüllt. Je Dokumenttyp gibt es eine eigene Vorlage.
+Betreff und Text werden aus den hinterlegten Vorlagen befüllt. Je Dokumenttyp gibt es eine eigene Vorlage (Reiter Rechnung, Angebot, Proforma, Auftrag, Mahnung).
 
 → [Unternehmen einrichten → Mail-Vorlagen](Unternehmen-einrichten#mail-vorlagen)
+
+**Mahnung:** Der Reiter „Mahnung“ gilt für den Mailversand aller Mahnstufen – per SMTP und über das Mailprogramm. Hat eine Mahnstufe unter **Einstellungen → Mahnwesen** eine eigene Betreff-Vorlage, wird diese verwendet. Eigene Platzhalter: `{bezeichnung}` (Mahnstufe), `{stufe}`, `{mahnnummer}`, `{rechnungsnummer}` (gemahnte Rechnungen), `{kunde}`, `{firmenname}`. Den Brieftext im Mahnungs-PDF legst du dagegen je Stufe im Mahnwesen fest.
 
 **Platzhalter:**
 

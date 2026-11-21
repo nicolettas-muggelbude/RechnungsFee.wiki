@@ -23,7 +23,8 @@ Jede Stufe lässt sich einzeln bearbeiten:
 
 - **Bezeichnung**, **Fristen** (Tage nach Fälligkeit der Rechnung bzw. Tage nach der vorherigen Mahnung)
 - **Mahngebühr** (getrennt für privat/gewerblich) – nicht verfügbar auf der ersten Stufe
-- **Betreff- und Text-Vorlage** mit Platzhaltern wie `{rechnungsnummer}`, `{offener_betrag}`, `{mahngebuehr}`, `{verzugszinsen}`, `{gesamtforderung}`, `{kunde}`, `{datum}`
+- **Text-Vorlage** für den Brieftext im Mahnungs-PDF, mit Platzhaltern wie `{rechnungsnummer}`, `{offener_betrag}`, `{mahngebuehr}`, `{verzugszinsen}`, `{gesamtforderung}`, `{kunde}`, `{datum}`
+- **Betreff-Vorlage** für die Mahnungs-Mail dieser Stufe – leer = Betreff aus der [Mailvorlage „Mahnung“](E-Mail-Versand#vorlagen-anpassen)
 - **Zusätzliche Dokumentanhänge beim Mail-Versand** (siehe unten)
 
 > Die vier Standard-Stufen lassen sich nicht löschen, nur deaktivieren – selbst angelegte Zusatzstufen (**„+ Neue Stufe"**) sind löschbar, solange noch keine Mahnung darauf gebucht wurde. Neue Stufen werden immer vor der bisher letzten Stufe eingefügt, damit „Letzte Mahnung vor Inkasso" strukturell immer die letzte bleibt.
@@ -56,7 +57,7 @@ In der Mahnwesen-Übersicht wählst du einen fälligen Kunden aus, siehst die Vo
 |--------|---------|
 | 👁 Ansehen | Öffnet das PDF, ohne den Status zu ändern |
 | 🖨️ Drucken | Öffnet das PDF zum Drucken, markiert die Mahnung als **versendet** |
-| ✉️ Mail | Öffnet den Mail-Dialog (bei eingerichtetem SMTP) bzw. lädt das PDF herunter und öffnet dein Mail-Programm |
+| ✉️ Mail | Öffnet den Mail-Dialog (bei eingerichtetem SMTP) bzw. lädt das PDF herunter und öffnet dein Mail-Programm. Betreff und Text kommen aus der [Mailvorlage „Mahnung“](E-Mail-Versand#vorlagen-anpassen) bzw. der Betreff-Vorlage der Stufe |
 | 🗑️ Löschen | Nur für Entwürfe verfügbar |
 
 Ein Entwurf lässt sich beliebig oft ansehen, ohne dass er dadurch als versendet gilt – erst Drucken oder tatsächliches Versenden setzt den Status um.
@@ -89,6 +90,8 @@ Unter Einstellungen → Mahnwesen aktivierbar, ab einer wählbaren Mahnstufe. Ko
 - **Aufschlag** getrennt für private (Standard 5 Prozentpunkte) und gewerbliche Kunden (Standard 9 Prozentpunkte)
 
 Die Zinsberechnung wird beim tatsächlichen Zahlungseingang der Hauptforderung eingefroren – nicht beim Erstellen der Mahnung. Zahlt ein Kunde also später als das Mahndatum, aber die Verzugszinsen sind noch offen, wird bis zum echten Zahlungstag nachberechnet. Ist die Hauptforderung ausgeglichen, entstehen **keine weiteren Zinsen** mehr, selbst wenn Mahngebühr oder bereits berechnete Zinsen noch offen sind.
+
+> **Prozentaufschlag auf die Rechnung?** Ein prozentualer Zuschlag ist nur in Form dieser Verzugszinsen vorgesehen – tagesgenau und pro Jahr, nicht als Einmalbetrag. Eine pauschale Mahngebühr in Prozent der Rechnungssumme bietet RechnungsFee bewusst nicht an: Bei Privatkunden dürfen nur die tatsächlichen Mahnkosten (Porto, Material) berechnet werden, bei Geschäftskunden zusätzlich die 40-€-Pauschale nach § 288 Abs. 5 BGB. Keine Rechtsberatung – im Zweifel Steuerberater oder Anwalt fragen.
 
 ---
 
