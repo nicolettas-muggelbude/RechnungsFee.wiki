@@ -438,10 +438,12 @@ Mehrere Zahlungen auf eine Rechnung möglich. Der Restbetrag wird automatisch be
 
 ### Zahlung korrigieren (Datum / Betrag)
 
-Passiert bei der Zahlungsbuchung ein Tippfehler oder Zahlendreher (falsches Datum oder falscher Betrag), lässt sich das direkt korrigieren:
+Passiert bei der Zahlungsbuchung ein Tippfehler oder Zahlendreher (falsches Datum, falscher Betrag oder falsche Zahlungsart), lässt sich das direkt korrigieren:
 
 1. Rechnung öffnen → im Abschnitt **„Verknüpfte Journalbuchungen"** bei der betreffenden Zahlung auf das **Stift-Symbol** klicken
-2. Datum und/oder Betrag anpassen → **„Speichern"**
+2. Datum, Betrag und/oder Zahlungsart anpassen → **„Speichern"**
+
+**Zahlungsart ändern (z. B. Karte statt Bar):** Das Storno läuft mit der alten Zahlungsart, die Neubuchung mit der neuen. Die Kasse wird dadurch automatisch berichtigt: Eine versehentlich als Bar gebuchte Karteneinnahme wird wieder aus der Kasse genommen, eine versehentlich als Bar gebuchte Kartenzahlung an einen Lieferanten geht an die Kasse zurück. Beim Wechsel auf eine Bar-Ausgabe prüft RechnungsFee, ob genug in der Kasse ist. Zahlungen aus dem Bank-Import behalten ihre Zahlungsart – war die Zuordnung falsch, hebst du sie im Bank-Import auf.
 
 Anders als bei normalen Journalbuchungen ([5-Minuten-Fenster](Journal-und-Buchungen#buchung-bearbeiten-5-minuten-fenster)) gibt es hier **kein** Korrekturfenster – Rechnungs-Zahlungen sind von der ersten Sekunde an unveränderlich (GoBD). Jede Korrektur läuft daher immer über eine automatische Storno- und Neubuchung im Journal, unabhängig davon wie kurz die Buchung zurückliegt. Beide Buchungen bleiben sichtbar – das ist gewollt und GoBD-konform (Nachvollziehbarkeit).
 

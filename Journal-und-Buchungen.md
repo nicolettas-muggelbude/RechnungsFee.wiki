@@ -84,10 +84,12 @@ Es gibt keine separate Einstellungsseite – die Verwaltung sitzt bewusst direkt
 Innerhalb von **5 Minuten** nach dem Speichern kannst du eine Buchung direkt korrigieren:
 
 1. Buchung in der Liste anklicken
-2. **„✏️ Bearbeiten"** erscheint in der Aktionsleiste (nur innerhalb des Zeitfensters)
+2. **„✏️ Bearbeiten"** in der Aktionsleiste
 3. Felder anpassen → **„Speichern"**
 
-**Nach Ablauf der 5 Minuten** erzeugt RechnungsFee automatisch einen Storno-Gegeneintrag und eine neue korrigierte Buchung – so bleibt die Buchungshistorie lückenlos nachvollziehbar (GoBD).
+**Nach Ablauf der 5 Minuten** zeigt der Knopf **„✏️ Bearbeiten (Storno)"**: RechnungsFee erzeugt dann automatisch einen Storno-Gegeneintrag und eine neue korrigierte Buchung – so bleibt die Buchungshistorie lückenlos nachvollziehbar (GoBD).
+
+**Falsche Zahlungsart (z. B. Bar statt Karte oder Bank):** Einfach über Bearbeiten die Zahlungsart ändern. Das Storno läuft mit der alten Zahlungsart, die Neubuchung mit der neuen – der Kassenbestand stimmt danach wieder. Für Zahlungen auf Rechnungen geht das über [Zahlung korrigieren](Rechnungen#zahlung-korrigieren-datum--betrag).
 
 > Rechnungsbuchungen und bereits stornierte Einträge haben keinen Bearbeiten-Button.
 
