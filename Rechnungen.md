@@ -35,9 +35,18 @@ Der Umschalter oberhalb der Positionstabelle wechselt zwischen:
 ### Artikel-Schnellauswahl
 In der Beschreibungsspalte kann über die Suche ein Artikel ausgewählt werden – Preis und USt-Satz werden automatisch übernommen.
 
-Wenn der ausgewählte Artikel einen **Artikelcode** (SKU / EAN) hinterlegt hat, erscheint dieser im Detail-Panel unter der Positionsbeschreibung. Auf dem **PDF** blendet RechnungsFee automatisch eine eigene **„Art.-Nr."**-Spalte ganz links in der Positionstabelle ein – aber nur, wenn mindestens eine Position einen Artikelcode trägt. Positionen ohne Artikelcode zeigen in dieser Spalte eine leere Zelle.
+Wenn der ausgewählte Artikel einen **Artikelcode** (eigene Artikelnummer, SKU / EAN) hinterlegt hat, erscheint dieser im Detail-Panel unter der Positionsbeschreibung.
 
-> **Tipp:** Den Artikelcode pflegst du unter **Stammdaten → Artikel → Hersteller / Artikelcode** (Feld nur beim Typ „Artikel" sichtbar).
+### Artikelnummern auf Dokumenten (Spalte „Art.-Nr.“)
+
+Unter **Einstellungen → Rechnungsvorlagen → „Artikelnummern anzeigen“** schaltest du eine Spalte **„Art.-Nr.“** ganz links in der Positionstabelle ein (beide Vorlagen, alle Dokumenttypen). Darin steht je Position mit Artikel:
+
+- deine **eigene Nummer**, wenn beim Artikel im Feld **„Artikelcode“** etwas eingetragen ist (z. B. `PR-4711`),
+- sonst die **automatisch vergebene Nummer** des Artikels (z. B. `ART-0005`).
+
+Frei getippte Positionen ohne Artikel bleiben in der Spalte leer. Die Einstellung wird beim Finalisieren eingefroren – bereits finalisierte Dokumente sehen unverändert aus. Wer vor v0.7.13 schon Artikelcodes eingetragen hatte (die Spalte erschien damals automatisch), findet den Schalter nach dem Update eingeschaltet.
+
+> **Tipp:** Deine eigene Artikelnummer trägst du unter **Stammdaten → Artikel → Artikelcode** ein (Feld beim Typ „Artikel" sichtbar). Die automatisch vergebene Nummer bleibt daneben bestehen und wird intern für Suche und Verknüpfungen genutzt.
 
 ### Positionsnummern (Spalte „Pos.")
 Unter **Einstellungen → Rechnungsvorlagen** kannst du für die Standard-Vorlage **„Positionsnummern anzeigen"** einschalten. Das PDF bekommt dann ganz links eine Spalte „Pos." mit 1, 2, 3 … – praktisch, wenn du mit deinem Kunden über einzelne Positionen sprichst. Die Nummern gelten für Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Lieferscheine und Gutschriften.
