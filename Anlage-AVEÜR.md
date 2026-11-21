@@ -28,8 +28,16 @@ Beim Finanzamt ist die **Anlage AVEÜR** (Anlagevermögen und Absetzungen) der A
 | **Voller Abzug im Anschaffungsjahr** | Nur bei EDV/Software mit Nutzungsdauer 1 Jahr (linear) – siehe [EDV-Sofortabschreibung](#edv-sofortabschreibung-computerhardware-und-software) |
 | **Kennzeichen** | Nur bei KFZ – für die Identifikation im PDF |
 | **Privatanteil %** | Nur bei KFZ, nur bei **Fahrtenbuch** (Nettomethode) – kürzt die abziehbare AfA. Bei 1%-Regelung oder Bruttomethode: 0 % lassen, private Nutzung separat im Journal buchen |
-| **Verkauft am** | Datum des Verkaufs – wird im Verzeichnis vermerkt. Die AfA wird dadurch derzeit **nicht** automatisch zum Verkaufsmonat beendet |
+| **Verkauft am** | Datum des Verkaufs – die AfA endet damit: im Verkaufsjahr anteilig bis einschließlich Verkaufsmonat, danach keine mehr (siehe [Verkauf](#verkauf-eines-wirtschaftsguts)) |
 | **Notizen** | Freitext (Seriennummer, Leasing-Nr., …) |
+
+### Verkauf eines Wirtschaftsguts
+
+Trag beim Verkauf das Datum unter **„Verkauft am“** ein und lass das Gut **aktiv**. RechnungsFee berechnet die AfA im Verkaufsjahr nur noch zeitanteilig bis einschließlich des Verkaufsmonats (R 7.4 Abs. 8 EStR) und ab dem Folgejahr gar nicht mehr.
+
+**Beispiel:** Auto, 36.000 € netto, ND 6 Jahre (6.000 €/Jahr), verkauft am 15.06.2026 → AfA 2026 = 6.000 € × 6/12 = **3.000 €**, ab 2027 **0 €**.
+
+> **Nicht automatisch:** Den Verkaufserlös buchst du als Einnahme im Journal; der Restbuchwert zum Verkaufszeitpunkt (im Abschreibungsplan ablesbar) ist eine Betriebsausgabe und muss derzeit ebenfalls selbst gebucht werden. Beim vollen Abzug im Anschaffungsjahr (EDV, ND 1) bleibt die AfA auch bei einem Verkauf im selben Jahr voll erhalten.
 
 ### Wirtschaftsgut deaktivieren
 
