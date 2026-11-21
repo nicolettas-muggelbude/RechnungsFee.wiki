@@ -2,13 +2,13 @@
 
 Erreichbar über **Auswertung → AVEÜR**.
 
-Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Maschinen, Einrichtung) und berechnet deren **jährliche Abschreibung (AfA)** automatisch. Die Gesamt-AfA fließt direkt in die **EÜR Zeile 36** ein – kein manueller Eintrag nötig.
+Das Anlagenverzeichnis erfasst alle Wirtschaftsgüter (KFZ, EDV, Maschinen, Einrichtung) und berechnet deren **jährliche Abschreibung (AfA)** automatisch. Die Gesamt-AfA fließt direkt in die **EÜR Zeile 33** ein – kein manueller Eintrag nötig.
 
 ---
 
 ## Was ist die Anlage AVEÜR?
 
-Beim Finanzamt ist die **Anlage AVEÜR** (Anlagevermögen und Absetzungen) der Anhang zur EÜR – ein Verzeichnis aller Wirtschaftsgüter mit Kaufpreis, Nutzungsdauer und jährlicher Abschreibung. RechnungsFee berechnet die AfA automatisch und überträgt den Betrag selbstständig in EÜR Zeile 36.
+Beim Finanzamt ist die **Anlage AVEÜR** (Anlagevermögen und Absetzungen) der Anhang zur EÜR – ein Verzeichnis aller Wirtschaftsgüter mit Kaufpreis, Nutzungsdauer und jährlicher Abschreibung. RechnungsFee berechnet die AfA automatisch und überträgt den Betrag selbstständig in EÜR Zeile 33.
 
 > **Wann ist sie nötig?** Sobald du ein Wirtschaftsgut anschaffst, das länger als ein Jahr genutzt wird und über der Geringwertige-Wirtschaftsgüter-Grenze (800 € netto) liegt. Typische Beispiele: Laptop, KFZ, Büromöbel, Maschinen.
 
@@ -24,15 +24,16 @@ Beim Finanzamt ist die **Anlage AVEÜR** (Anlagevermögen und Absetzungen) der A
 | **Typ** | KFZ · EDV · Sonstiges (bestimmt den Abschnitt im PDF) |
 | **Kaufdatum** | Datum der Anschaffung – entscheidet über die anteiligen Monate im Kaufjahr |
 | **Kaufpreis netto** | Nettobetrag lt. Eingangsrechnung (ohne Vorsteuer) |
-| **Nutzungsdauer** | In Jahren – RechnungsFee schlägt Standardwerte vor (EDV: 3 J., KFZ: 6 J., Sonstiges: 10 J.) |
+| **Nutzungsdauer** | In Jahren – RechnungsFee schlägt Standardwerte vor (EDV: 3 J., KFZ: 6 J., Sonstiges: 5 J.) |
+| **Voller Abzug im Anschaffungsjahr** | Nur bei EDV/Software mit Nutzungsdauer 1 Jahr (linear) – siehe [EDV-Sofortabschreibung](#edv-sofortabschreibung-computerhardware-und-software) |
 | **Kennzeichen** | Nur bei KFZ – für die Identifikation im PDF |
 | **Privatanteil %** | Nur bei KFZ, nur bei **Fahrtenbuch** (Nettomethode) – kürzt die abziehbare AfA. Bei 1%-Regelung oder Bruttomethode: 0 % lassen, private Nutzung separat im Journal buchen |
-| **Verkauft am** | Wenn das Gut unterjährig verkauft wurde – AfA wird bis Verkaufsmonat berechnet |
+| **Verkauft am** | Datum des Verkaufs – wird im Verzeichnis vermerkt. Die AfA wird dadurch derzeit **nicht** automatisch zum Verkaufsmonat beendet |
 | **Notizen** | Freitext (Seriennummer, Leasing-Nr., …) |
 
 ### Wirtschaftsgut deaktivieren
 
-Statt Löschen: Gut auf **„inaktiv"** setzen – der Abschreibungsplan bleibt erhalten, das Gut erscheint nicht mehr im PDF-Export und wird nicht mehr in EÜR Zeile 36 berücksichtigt.
+Statt Löschen: Gut auf **„inaktiv"** setzen – der Abschreibungsplan bleibt erhalten, das Gut erscheint nicht mehr im PDF-Export und wird nicht mehr in EÜR Zeile 33 berücksichtigt.
 
 ---
 
@@ -61,9 +62,11 @@ Im Anschaffungsjahr gilt das **Monatsprinzip**: Die AfA wird nur für die verble
 
 > Die Summe aller Jahre ergibt exakt den Kaufpreis (1.200 €).
 
+Ausnahme: EDV/Software mit Nutzungsdauer 1 Jahr und gesetztem Häkchen „Voller Abzug im Anschaffungsjahr“ – dort entfällt die Verteilung nach Monaten (siehe unten).
+
 ### KFZ-Privatanteil (Nettomethode)
 
-Das Feld „Privatanteil %" verwendet die **Nettomethode**: Die absetzbare AfA wird um den privaten Anteil gekürzt, der Rest fließt in EÜR Zeile 36.
+Das Feld „Privatanteil %" verwendet die **Nettomethode**: Die absetzbare AfA wird um den privaten Anteil gekürzt, der Rest fließt in EÜR Zeile 33.
 
 ```
 AfA steuerlich = Jährliche AfA × (1 − Privatanteil / 100)
@@ -141,11 +144,11 @@ Klick auf ein Anlagegut → **„Abschreibungsplan"** öffnet eine Tabelle mit a
 
 Über die **Jahresauswahl** oben rechts wechselst du das Auswertungsjahr. Die App zeigt die **Gesamt-AfA** – Summe aller aktiven Güter für dieses Jahr.
 
-Dieser Betrag fließt **automatisch** in die EÜR Zeile 36 ein – du musst nichts manuell eintragen. In der EÜR erscheint eine blaue Info-Box mit dem übernommenen Betrag.
+Dieser Betrag fließt **automatisch** in die EÜR Zeile 33 ein – du musst nichts manuell eintragen. In der EÜR erscheint eine blaue Info-Box mit dem übernommenen Betrag.
 
 > **Hinweis:** Deaktivierte Güter (verkauft oder manuell deaktiviert) und Güter ohne Abschreibung im gewählten Jahr (noch nicht angeschafft oder vollständig abgeschrieben) werden nicht berücksichtigt.
 
-> **Kein Journal-Eintrag nötig:** Wenn du Wirtschaftsgüter im Anlagenverzeichnis erfasst, buche die AfA **nicht** zusätzlich manuell im Journal – das würde zu einer Doppelzählung in Zeile 36 führen.
+> **Kein Journal-Eintrag nötig:** Wenn du Wirtschaftsgüter im Anlagenverzeichnis erfasst, buche die AfA **nicht** zusätzlich manuell im Journal – das würde zu einer Doppelzählung in Zeile 33 führen.
 
 ---
 
@@ -159,7 +162,7 @@ Dieser Betrag fließt **automatisch** in die EÜR Zeile 36 ein – du musst nich
 | **KFZ** | Tabelle aller KFZ-Güter mit Kennzeichen, Kaufdatum, Kaufpreis, ND, AfA-voll, Privatanteil, AfA-steuerl., Restbuchwert |
 | **EDV** | Tabelle aller EDV-Güter |
 | **Sonstiges** | Tabelle aller sonstigen Güter |
-| **Gesamt-AfA** | Summenzeile (= EÜR Zeile 36) mit Hinweis |
+| **Gesamt-AfA** | Summenzeile (= EÜR Zeile 33) mit Hinweis |
 
 Das Dokument eignet sich zum Ausdrucken, als Beilage für den Steuerberater und zur Archivierung.
 
@@ -171,7 +174,7 @@ Die AfA-Tabellen des BMF geben für häufige Wirtschaftsgüter folgende Nutzungs
 
 | Wirtschaftsgut | ND | Hinweis |
 |----------------|----|---------|
-| PC, Laptop, Tablet | 3 Jahre | BMF-Schreiben 26.02.2021: Wahlrecht auf 1 Jahr möglich (Sofortabschreibung) |
+| PC, Laptop, Tablet | 3 Jahre | BMF-Schreiben zu Computerhardware und Software: 1 Jahr möglich (Sofortabschreibung) |
 | Drucker, Scanner | 3 Jahre | |
 | Smartphone (betrieblich) | 3 Jahre | |
 | PKW / Kombi | 6 Jahre | |
@@ -180,7 +183,19 @@ Die AfA-Tabellen des BMF geben für häufige Wirtschaftsgüter folgende Nutzungs
 | Regale (Holz) | 13 Jahre | |
 | Maschinen (allgemein) | 10–15 Jahre | je nach AfA-Tabelle |
 
-> **EDV-Sofortabschreibung (BMF 2021):** PCs, Laptops und Peripheriegeräte können im Jahr der Anschaffung vollständig abgeschrieben werden (Wahlrecht auf Nutzungsdauer 1 Jahr, § 7 Abs. 1 EStG). Das ist **kein GWG** (§ 6 Abs. 2 EStG) – das Wirtschaftsgut muss trotzdem ins Anlagenverzeichnis, nur eben mit **Nutzungsdauer = 1 Jahr**. Zweistufig buchen: 1. Kauf im Journal mit Kategorie „EDV / Software (Sofortabschreibung)" (kontenart Anlage), 2. Wirtschaftsgut hier im Anlagenverzeichnis mit ND=1 anlegen – die volle AfA fließt dann automatisch im selben Jahr in EÜR Zeile 33 ein.
+### EDV-Sofortabschreibung (Computerhardware und Software)
+
+Nach dem BMF-Schreiben zu Computerhardware und Software können PCs, Laptops, Peripheriegeräte und Software mit einer Nutzungsdauer von **1 Jahr** angesetzt werden; es wird nicht beanstandet, wenn die AfA im Jahr der Anschaffung in voller Höhe abgezogen wird – ohne Verteilung nach Monaten. Das ist **kein GWG** (§ 6 Abs. 2 EStG) – das Wirtschaftsgut gehört trotzdem ins Anlagenverzeichnis.
+
+So buchst du es:
+
+1. Kauf im Journal mit der Kategorie „EDV / Software (Sofortabschreibung)“ (Kontenart Anlage)
+2. Wirtschaftsgut hier anlegen: Typ **EDV / Software**, Nutzungsdauer **1**, AfA-Methode linear
+3. Häkchen **„Voller Abzug im Anschaffungsjahr“** setzen – bei neuen Einträgen ist es vorausgewählt
+
+Mit Häkchen fließt der ganze Betrag (abzüglich eines Privatanteils) im Anschaffungsjahr in EÜR Zeile 33. Ohne Häkchen verteilt RechnungsFee wie bei allen anderen Gütern ab dem Kaufmonat auf zwölf Monate – bei einem Kauf im Mai also 8/12 im Kaufjahr und 4/12 im Folgejahr.
+
+> **Bestehende Einträge** (vor v0.7.13 angelegt) behalten die Verteilung nach Monaten, bis du das Häkchen selbst setzt. So verschieben sich bei bereits abgegebenen Erklärungen keine Beträge zwischen den Jahren.
 
 ---
 
@@ -188,7 +203,7 @@ Die AfA-Tabellen des BMF geben für häufige Wirtschaftsgüter folgende Nutzungs
 
 1. **Auswertung → AVEÜR** öffnen
 2. Wirtschaftsgüter anlegen (Kaufdatum, Preis, Nutzungsdauer)
-3. **Fertig** – die AfA fließt automatisch in EÜR Zeile 36 ein
+3. **Fertig** – die AfA fließt automatisch in EÜR Zeile 33 ein
 4. **PDF erstellen** → ausdrucken / als Beilage für den Steuerberater archivieren
 
 > **Hinweis:** Dieses Dokument ist eine Anzeigehilfe. RechnungsFee übernimmt keine Haftung für die steuerliche Richtigkeit – im Zweifel Steuerberater konsultieren.
