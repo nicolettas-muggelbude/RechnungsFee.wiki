@@ -8,7 +8,7 @@ Erreichbar über **Stammdaten → Kategorien**.
 
 ## Übersicht
 
-Kategorien sind in vier Gruppen unterteilt:
+Kategorien sind in fünf Gruppen unterteilt:
 
 | Gruppe | Farbe | Verwendung |
 |--------|-------|------------|
@@ -16,6 +16,19 @@ Kategorien sind in vier Gruppen unterteilt:
 | **Aufwand** | rot | Betriebsausgaben |
 | **Anlage** | blau | Anlagevermögen (Kauf von Wirtschaftsgütern) |
 | **Privat** | grau | Privatentnahmen und Privateinlagen |
+| **Neutral** | gelb | Durchlaufende Posten – bei Einnahme und Ausgabe wählbar, zählt weder in der EÜR noch in der Umsatzsteuer-Voranmeldung |
+
+### Durchlaufende Posten
+
+Für Geld, das nur durch deine Kasse läuft und weder Einnahme noch Ausgabe ist, gibt es die Kategorie **Durchlaufende Posten** (SKR03 1590, SKR04 1370).
+
+Beispiel: Ein Kunde hat dieselbe Rechnung zweimal bezahlt und du überweist den doppelten Betrag zurück.
+
+1. Ist der doppelte Eingang schon auf einer Erlös-Kategorie gebucht, stornierst du diese Buchung im Journal.
+2. Den doppelten Eingang buchst du als **Einnahme** auf „Durchlaufende Posten“.
+3. Die Rückzahlung buchst du als **Ausgabe** auf „Durchlaufende Posten“.
+
+Beide Buchungen gleichen sich aus. Umsatzsteuer wird dabei nicht berechnet, und auf dem Dashboard zählen sie nicht als Einnahme oder Ausgabe.
 
 ---
 
@@ -56,7 +69,7 @@ Für Ausgaben oder Einnahmen ohne passende Standardkategorie kann eine eigene an
 | Feld | Pflicht | Hinweis |
 |------|---------|---------|
 | Bezeichnung | ✓ | Erscheint im Buchungsformular |
-| Kontenart | ✓ | Erlös / Aufwand / Anlage / Privat |
+| Kontenart | ✓ | Erlös / Aufwand / Anlage / Privat / Neutral |
 | USt-Satz Standard | – | Wird im Journal-Formular vorgeschlagen |
 | SKR03-Konto | – | DATEV-Kontonummer SKR03 |
 | SKR04-Konto | – | DATEV-Kontonummer SKR04 |
