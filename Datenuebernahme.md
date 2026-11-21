@@ -188,7 +188,9 @@ Diese Rechnungen bitte manuell erfassen – Ausgangsrechnungen als [extern erste
 
 ### Importierte Rechnungen
 
-Importierte Ausgangsrechnungen sind als **„importiert"** gekennzeichnet: Das Original wurde im Altsystem ausgestellt. Deshalb erzeugt RechnungsFee daraus **keine neuen PDFs, keine E-Mails und keine Mahnungen** – sonst entstünde eine zweite Rechnung über dieselbe Leistung. Das Original-PDF aus dem Altsystem kannst du im Detailbereich der Rechnung unter **Beleg** anhängen.
+Importierte Ausgangsrechnungen sind als **„importiert"** gekennzeichnet: Das Original wurde im Altsystem ausgestellt. Deshalb erzeugt RechnungsFee daraus **keine neuen PDFs und keine E-Mails** – sonst entstünde eine zweite Rechnung über dieselbe Leistung. Das Original-PDF aus dem Altsystem kannst du im Detailbereich der Rechnung unter **Beleg** anhängen.
+
+**Mahnen geht trotzdem:** Eine offene importierte Rechnung erscheint im [Mahnwesen](Mahnwesen#importierte-und-extern-erstellte-rechnungen) wie jede andere. Hast du sie im Altsystem schon gemahnt, trägst du im Detailbereich unter „Im Altsystem bereits gemahnt“ die Stufe und das Datum ein – dann geht die Zählung dort weiter.
 
 ### Extern erstellte Rechnungen manuell erfassen
 

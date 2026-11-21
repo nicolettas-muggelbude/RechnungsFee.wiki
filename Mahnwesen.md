@@ -136,6 +136,15 @@ Ist bei einem Kunden keine Rechnung mehr offen, aber noch Mahngebühr oder Verzu
 
 ---
 
+## Importierte und extern erstellte Rechnungen
+
+Offene Rechnungen aus der [Datenübernahme](Datenuebernahme) und als „extern erstellt“ gekennzeichnete Rechnungen kannst du ganz normal mahnen. Die Mahnung nennt Rechnungsnummer, Datum und offenen Betrag – eine neue Rechnung entsteht dabei nicht.
+
+- **Rechnung als Anhang:** Statt eines neu erzeugten PDFs schickt RechnungsFee das unter **Beleg** angehängte Original mit (ebenso im Inkasso-Paket). Ist kein Original angehängt, entfällt dieser Anhang.
+- **Im Altsystem schon gemahnt?** Im Detailbereich der Rechnung unter **„Im Altsystem bereits gemahnt“** die zuletzt verschickte Stufe und ihr Datum eintragen. Die nächste Stufe wird dann ab diesem Datum fällig, die Zählung fängt nicht wieder bei der Zahlungserinnerung an. Ändern lässt sich das nur, bis du die Rechnung in RechnungsFee zum ersten Mal mahnst.
+
+---
+
 ## Inkasso-Paket
 
 Hat ein Kunde die letzte Mahnstufe erreicht, erstellt der Button **„📦 Inkasso-Paket"** in der Mahnungen-Historie ein ZIP mit allem, was ein Inkassobüro braucht:
@@ -155,7 +164,7 @@ Beim Mail-Versand lässt sich pro Mahnstufe festlegen, welche Zusatzdokumente au
 
 | Option | Inhalt |
 |--------|--------|
-| **Rechnung(en) anhängen** | PDF jeder in der Mahnung enthaltenen Rechnung |
+| **Rechnung(en) anhängen** | PDF jeder in der Mahnung enthaltenen Rechnung (bei importierten Rechnungen das angehängte Original) |
 | **Bisherige Mahnungen anhängen** | Alle früheren, bereits versendeten Mahnungen desselben Kunden |
 | **Kontokorrent anhängen** | Kontokorrent-Auszug ab der ersten gemahnten Rechnung bis heute |
 
