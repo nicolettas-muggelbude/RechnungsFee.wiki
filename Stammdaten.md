@@ -181,7 +181,7 @@ Artikel für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen un
 | Feld | Hinweis |
 |------|---------|
 | Artikelnummer (automatisch) | Wird immer automatisch vergeben (`ART-####`) und intern für Suche und Verknüpfungen genutzt. Nicht im Formular sichtbar |
-| Artikelcode | Deine **eigene Artikelnummer** als freier Text (z. B. `PR-4711`), optional, bei allen Typen. Ist etwas eingetragen, erscheint diese Nummer statt `ART-####` in der Artikelliste, im Artikeldetail, bei der Artikelauswahl im Rechnungsformular, in der Inventurliste und – bei eingeschalteter Spalte – auf den Dokumenten (→ [Artikelnummern auf Dokumenten](Rechnungen#artikelnummern-auf-dokumenten-spalte-artnr)) |
+| Artikelcode | Deine **eigene Artikelnummer** als freier Text (z. B. `PR-4711`), optional, bei allen Typen. Ist etwas eingetragen, erscheint diese Nummer statt `ART-####` in der Artikelliste, im Artikeldetail, bei der Artikelauswahl im Rechnungsformular, in der Inventurliste und – bei eingeschalteter Spalte – auf den Dokumenten (→ [Artikelnummern auf Dokumenten](Rechnungen#artikelnummern-auf-dokumenten-spalte-art-nr)) |
 | Bezeichnung | Erscheint als Positions-Beschreibung auf der Rechnung |
 | Einheit | z. B. Stück, Stunde, Pauschal – oder Freitext |
 | USt-Satz | Steuersatz für diesen Artikel |
