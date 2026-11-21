@@ -126,8 +126,8 @@ Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Konto
 
 | Filter | Beschreibung |
 |--------|-------------|
-| **Suche** | Freitext – durchsucht Partner und Verwendungszweck |
-| **Zeitraum** | Modus **Alle · Jahr · Monat · Tag · Zeitraum** (wie im [Journal](Journal-und-Buchungen#filter--suche)) – fragt direkt beim Server ab, findet also auch ältere Transaktionen jenseits der aktuell geladenen Liste |
+| **Suche** | Freitext – durchsucht Partner, Verwendungszweck und den **Betrag** (`119` findet 119,00 bis 119,99 €, `119,00` genau diesen Betrag, Vorzeichen egal) |
+| **Zeitraum** | Modus **Alle · Jahr · Monat · Tag · Zeitraum**, im Modus Jahr mit Jahresauswahl (wie im [Journal](Journal-und-Buchungen#filter--suche)) – fragt direkt beim Server ab, findet also auch ältere Transaktionen jenseits der aktuell geladenen Liste |
 | **Status** | Alle · Offen · Gebucht · Privat · Ignoriert |
 
 Der gewählte Zeitraum bleibt beim Wechsel zu einer anderen Seite und zurück erhalten – nur ein Neustart der App setzt ihn auf „Alle" zurück.

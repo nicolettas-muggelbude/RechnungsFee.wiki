@@ -140,10 +140,21 @@ RechnungsFee zeigt oben einen gelben Hinweis wenn Bar-Buchungen ohne Tagesabschl
 ## Filter & Suche
 
 Das Journal lässt sich filtern nach:
-- Monat, Tag, Zeitraum oder Jahr
+- Monat, Tag, Zeitraum oder Jahr (im Modus **Jahr** wählst du das Jahr aus, z. B. 2024 für Nachbuchungen)
 - Art (Einnahme / Ausgabe)
 - Kategorie
 - Zahlungsart (Bar / Unbar)
+
+### Suche
+
+Das Suchfeld ganz links (oder **Strg + F**) durchsucht die Buchungen im gewählten Zeitraum nach Beschreibung, Belegnummer, externer Belegnummer, Rechnungsnummer, Kunde, Lieferant und Kategorie.
+
+Du kannst auch nach einem **Betrag** suchen:
+- `119` findet alle Buchungen von 119,00 bis 119,99 €
+- `119,00` findet genau 119,00 €
+- Das Vorzeichen spielt keine Rolle, Brutto- und Nettobetrag werden beide geprüft
+
+Die Summen oben rechts zeigen dann nur die gefundenen Buchungen. Suchst du über mehrere Jahre, stelle vorher den Modus **Zeitraum** ein. Der PDF-/CSV-Export enthält weiterhin den ganzen Zeitraum, nicht nur die Suchtreffer.
 
 ### Sortierung
 
