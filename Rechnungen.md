@@ -46,7 +46,7 @@ Unter **Einstellungen → Rechnungsvorlagen → „Artikelnummern anzeigen“** 
 
 Frei getippte Positionen ohne Artikel bleiben in der Spalte leer. Die Einstellung wird beim Finalisieren eingefroren – bereits finalisierte Dokumente sehen unverändert aus. Wer vor v0.7.13 schon Artikelcodes eingetragen hatte (die Spalte erschien damals automatisch), findet den Schalter nach dem Update eingeschaltet.
 
-> **Tipp:** Deine eigene Artikelnummer trägst du unter **Stammdaten → Artikel → Artikelcode** ein (Feld beim Typ „Artikel" sichtbar). Die automatisch vergebene Nummer bleibt daneben bestehen und wird intern für Suche und Verknüpfungen genutzt.
+> **Tipp:** Deine eigene Artikelnummer trägst du unter **Stammdaten → Artikel → Artikelcode** ein (bei allen Artikeltypen). Sie erscheint dann auch in der Artikelliste und bei der Artikelauswahl. Die automatisch vergebene Nummer bleibt daneben bestehen und wird intern für Suche und Verknüpfungen genutzt.
 
 ### Positionsnummern (Spalte „Pos.")
 Unter **Einstellungen → Rechnungsvorlagen** kannst du für die Standard-Vorlage **„Positionsnummern anzeigen"** einschalten. Das PDF bekommt dann ganz links eine Spalte „Pos." mit 1, 2, 3 … – praktisch, wenn du mit deinem Kunden über einzelne Positionen sprichst. Die Nummern gelten für Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Lieferscheine und Gutschriften.

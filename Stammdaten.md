@@ -172,7 +172,7 @@ Artikel für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen un
 
 | Typ | Bedeutung | Besondere Felder |
 |-----|-----------|-----------------|
-| **Artikel** | Handelsware, physische Produkte | EK-Preis, Hersteller, Artikelcode, **Warengruppe** |
+| **Artikel** | Handelsware, physische Produkte | EK-Preis, Hersteller, **Warengruppe** |
 | **Dienstleistung** | Eigene Leistungen | **Servicegruppe** |
 | **Fremdleistung** | Zugekaufte Leistungen (Subunternehmer) | EK-Preis, Lieferant (Pflicht), **Fremdleistungsgruppe** |
 
@@ -180,14 +180,15 @@ Artikel für Schnellauswahl in Rechnungspositionen. Artikel, Dienstleistungen un
 
 | Feld | Hinweis |
 |------|---------|
-| Artikelnummer | Wird automatisch vergeben (`ART-####`) |
+| Artikelnummer (automatisch) | Wird immer automatisch vergeben (`ART-####`) und intern für Suche und Verknüpfungen genutzt. Nicht im Formular sichtbar |
+| Artikelcode | Deine **eigene Artikelnummer** als freier Text (z. B. `PR-4711`), optional, bei allen Typen. Ist etwas eingetragen, erscheint diese Nummer statt `ART-####` in der Artikelliste, im Artikeldetail, bei der Artikelauswahl im Rechnungsformular, in der Inventurliste und – bei eingeschalteter Spalte – auf den Dokumenten (→ [Artikelnummern auf Dokumenten](Rechnungen#artikelnummern-auf-dokumenten-spalte-artnr)) |
 | Bezeichnung | Erscheint als Positions-Beschreibung auf der Rechnung |
 | Einheit | z. B. Stück, Stunde, Pauschal – oder Freitext |
 | USt-Satz | Steuersatz für diesen Artikel |
 | VK-Netto / VK-Brutto | Verkaufspreis – Netto und Brutto werden gegenseitig berechnet |
 | EK-Netto / EK-Brutto | Einkaufspreis (nur Artikel + Fremdleistung) |
 | Lieferant | Verknüpfung mit Lieferantenstamm (bei Fremdleistung Pflicht) |
-| Hersteller / Artikelcode | Herstellername und eigene SKU/EAN (nur Artikel-Typ). Wenn ein Artikelcode gesetzt ist, erscheint auf der Rechnung eine eigene **„Art.-Nr."**-Spalte im PDF – automatisch, ohne weiteren Aufwand |
+| Hersteller | Herstellername (nur Artikel-Typ) |
 | Beschreibung | Langer Freitext – erscheint nicht automatisch auf der Rechnung |
 | Warengruppe / Servicegruppe / Fremdleistungsgruppe | Zuordnung zu einer Gruppe – siehe unten |
 
