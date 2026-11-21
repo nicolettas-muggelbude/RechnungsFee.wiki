@@ -118,7 +118,8 @@ Wirtschaftsjahr auswählen → die EÜR wird sofort berechnet. Standard: letztes
 |-----------|--------|
 | **A – Betriebseinnahmen** | Z.12 Kleinunternehmer §19 · Z.15 umsatzsteuerpflichtige BE (7 % + 19 %) · Z.16 steuerfreie BE §4 · Z.17 vereinnahmte USt · Z.18 FA-erstattete USt |
 | **B – Betriebsausgaben** | Zeile 27 ff. · Wareneinkauf, Löhne, Miete, Telefon, Kfz-Kosten, Vorsteuer (Z.57) u.a. |
-| **Gewinn / Verlust** | Summe A − Summe B |
+| **Ermittlung des Gewinns** | nur wenn vorhanden: Überschuss und Abzug steuerfreier Einnahmen nach § 3 Nr. 26/26a EStG (Zeile 78, 2026: 79) |
+| **Gewinn / Verlust** | Summe A − Summe B − steuerfreie Einnahmen § 3 Nr. 26/26a |
 
 Nur Zeilen mit Betrag ≠ 0 werden angezeigt.
 
@@ -130,6 +131,7 @@ Im Vordruck **2026** (BMF-Schreiben vom 01.09.2026) ist Zeile 27 neu („Bildung
 - **Waren, Rohstoffe, Hilfsstoffe:** Zeile 27 → **29**
 - **alle übrigen Betriebsausgaben** rücken um eins: z. B. Telekommunikation 43 → 44, Vorsteuer 57 → 58, übrige Fahrtkosten 70 → 71, Summe Betriebsausgaben 75 → 76
 - **Entnahmen / Einlagen:** 106/107 → 107/108
+- **Ermittlung des Gewinns** rückt ebenfalls um eins (Zeilen 76–97 → 77–98), z. B. steuerfreie Einnahmen § 3 Nr. 26 78 → 79
 - **Betriebseinnahmen** (Zeilen 12–23) bleiben unverändert
 
 Für die Abgabe in ELSTER kannst du die Zeilennummern aus der EÜR-Auswertung des jeweiligen Jahres also direkt übernehmen.
@@ -160,6 +162,9 @@ Ein privates Fahrzeug, das du betrieblich nutzt, gehört nicht in Zeile 70, sond
 - tatsächliche Kosten über die Kategorie „Fahrtkosten nicht betriebliche Fahrzeuge (Nutzungseinlage)“, z. B. der betriebliche Anteil an der Reparatur des privaten Fahrrads.
 
 Bis v0.7.5 lief die km-Pauschale über Zeile 70. Am Gewinn ändert die Verschiebung nichts.
+
+**Zeile 78 (2026: 79) – Steuerfreie Einnahmen nach § 3 Nr. 26, 26a EStG**  
+Übungsleiter- und Ehrenamtseinnahmen bleiben Betriebseinnahmen (Zeile 12/15/16). Ist ihre Kategorie als [steuerfrei nach § 3 Nr. 26/26a](Kategorien#steuerfreie-einnahmen-nach--3-nr-26--26a-estg) markiert, zieht RechnungsFee sie bis zum Freibetrag (3.000 €/840 €, ab 2026 3.300 €/960 €) im Abschnitt „Ermittlung des Gewinns“ wieder ab. Der angezeigte Gewinn ist der steuerliche Gewinn nach diesem Abzug – er geht so auch in Anlage S und Anlage G.
 
 **Warnung „Nicht in der Summe enthalten“**  
 Trägt eine Kategorie eine EÜR-Zeile, die RechnungsFee nicht auswertet, zeigt die EÜR (und das PDF) einen roten Hinweis mit Betrag und Kategorie. Diese Beträge sind in keiner Summe enthalten, der Gewinn stimmt dann nicht. Ordne der Kategorie unter **Stammdaten → Kategorien** eine Zeile aus der Liste zu. Neue Kategorien lassen sich seit v0.7.6 nur noch mit einer gültigen Zeile speichern.
@@ -237,8 +242,12 @@ Anzeigehilfe für die **Einkommensteuererklärung (§18 EStG)** – zeigt welche
 | Finanzamt | Zuständiges Finanzamt | Einstellungen → Unternehmen |
 | **Z. 3** | Steuernummer | Einstellungen → Unternehmen |
 | **Z. 4** | Art der Tätigkeit (Berufsbezeichnung) | Einstellungen → Unternehmen |
-| **KZ 100** | Gewinn / Verlust aus freiberuflicher Tätigkeit (positiv = Gewinn, negativ = Verlust) | EÜR Gewinn/Verlust |
+| **KZ 100** | Gewinn / Verlust aus freiberuflicher Tätigkeit (positiv = Gewinn, negativ = Verlust) – nach Abzug steuerfreier Einnahmen nach § 3 Nr. 26/26a | EÜR Gewinn/Verlust |
+| **Z. 57** | Einnahmen aus nebenberuflicher Tätigkeit: Tätigkeit, Gesamtbetrag (Kz 191), davon steuerfrei (Kz 192) – nur wenn es Kategorien mit [Steuerbefreiung nach § 3 Nr. 26/26a](Kategorien#steuerfreie-einnahmen-nach--3-nr-26--26a-estg) gibt | Journal (Kategorien mit Steuerbefreiung) |
+| **Z. 58** | Alle weiteren solchen Tätigkeiten zusammengefasst (Kz 193/194) | wie Z. 57 |
 | **Z. 18** | KFZ-Privatnutzung (Hinweis) | Anlagenverzeichnis (aktive KFZ mit Privatanteil > 0 %) |
+
+Die Zeilen 57/58 folgen dem Vordruck 2025 – vor der Übertragung in ELSTER für spätere Jahre prüfen. In ELSTER zusätzlich angeben, in welcher Zeile der steuerpflichtige Rest enthalten ist.
 
 ### Jahresauswahl
 
