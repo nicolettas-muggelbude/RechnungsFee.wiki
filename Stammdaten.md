@@ -138,6 +138,11 @@ Die Auskunft ist innerhalb eines Monats zu erteilen (Art. 12 Abs. 3 DSGVO). Der 
 
 Für Kunden oder Lieferanten, die Rechnungen oder Buchungen haben und deshalb nicht gelöscht werden können. Buchungen nach einem Tagesabschluss bleiben unverändert erhalten – die Aufbewahrungspflicht nach § 147 AO geht der Löschung vor. RechnungsFee zeigt nach dem Anonymisieren an, wie viele Einträge das betrifft.
 
+- **Rechnungen** verlieren die Verknüpfung zum Stammsatz, der Name bleibt als Freitext darauf erhalten.
+- **Kunden mit festgeschriebenen Buchungen** bleiben als leerer Datensatz „Anonymisierter Kunde #…“ stehen, weil die unveränderlichen Buchungen auf ihn verweisen. Name, Adresse, E-Mail, Telefon, Notizen, USt-IdNr. und Bescheinigungen werden gelöscht, Lieferadressen geleert, der Kunde deaktiviert. Ohne festgeschriebene Buchungen wird er vollständig gelöscht.
+- **Lieferanten** werden gelöscht; festgeschriebene Buchungen behalten nur die interne Nummer ohne Stammdaten dahinter.
+- **Hinterlegte Dokumente** (Verträge, Bescheinigungen) werden samt Datei entfernt.
+
 ---
 
 ### Netto- vs. Bruttorechnung

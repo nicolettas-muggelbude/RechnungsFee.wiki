@@ -112,7 +112,7 @@ Ein direkt erstellter Lieferschein zeigt kein Badge.
 
 1. Lieferschein im Detail-Panel öffnen
 2. **„→ Rechnung erstellen"** klicken
-3. RechnungsFee legt eine Ausgangsrechnung (Entwurf) mit allen Positionen an – Preise ggf. ergänzen
+3. RechnungsFee legt eine Ausgangsrechnung (Entwurf) mit allen Positionen an – Preise ggf. ergänzen. Fälligkeit (aus dem Standard-Zahlungsziel) und Skonto (aus dem Kunden, sonst aus den Einstellungen) werden vorbelegt – das gilt auch für die Sammelrechnung
 4. Der Lieferschein wechselt auf Status **„Rechnungsentwurf"**
 
 Im Lieferschein-Detail erscheint danach ein Button mit der Rechnungsnummer (z. B. `→ RE-260042`). Ein Klick öffnet die verknüpfte Rechnung.
@@ -140,6 +140,10 @@ Das PDF enthält:
 - Lieferadresse (falls ausgewählt)
 - Positionen mit Menge und Beschreibung – **keine Preise**
 - Empfangsbestätigung (Unterschriftsfeld)
+
+### Per Mail versenden
+
+**„✉️ Mail senden"** im Detail-Panel funktioniert wie bei Rechnungen (SMTP-Dialog, Thunderbird oder Mailprogramm, siehe [E-Mail-Versand](E-Mail-Versand)). Betreff und Text lauten auf „Lieferschein“ und nennen keinen Betrag; eine eigene Mailvorlage für Lieferscheine gibt es nicht.
 
 ---
 

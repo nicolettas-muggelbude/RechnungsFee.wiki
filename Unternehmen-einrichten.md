@@ -326,8 +326,11 @@ Für jeden Dokumenttyp kannst du eine eigene Betreff- und Textvorlage hinterlege
 | **Angebot** | Angebote |
 | **Proforma** | Proforma-Rechnungen |
 | **Auftrag** | Auftragsbestätigungen |
+| **Mahnung** | Mahnungs-Mails aller Stufen (SMTP und Mailprogramm) – eine Betreff-Vorlage der Mahnstufe hat Vorrang. Eigene Platzhalter: `{bezeichnung}`, `{stufe}`, `{mahnnummer}`, `{rechnungsnummer}`, `{kunde}`, `{firmenname}` |
 
-**Verfügbare Platzhalter:**
+Lieferscheine haben keine eigene Vorlage – sie werden mit festem Betreff und Text ohne Betrag versendet.
+
+**Verfügbare Platzhalter** (Rechnung, Angebot, Proforma, Auftrag):
 
 | Platzhalter | Bedeutung |
 |-------------|-----------|
