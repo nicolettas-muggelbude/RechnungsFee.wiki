@@ -63,7 +63,31 @@ Für Ausgaben oder Einnahmen ohne passende Standardkategorie kann eine eigene an
 | EÜR-Zeile | – | Auswahl aus den Zeilen, die RechnungsFee auswertet, nummeriert nach Anlage EÜR 2025 („keine“ = nicht ausgewertet) |
 | EKS-Feld | – | Nur sichtbar wenn EKS-Modus aktiv (z. B. `B13`) |
 | Vorsteuer % | – | Abzugsfähiger Anteil der Vorsteuer (Standard: 100 %) |
+| Steuerfrei nach § 3 EStG | – | Nur bei Erlös-Kategorien: „§ 3 Nr. 26“ (Übungsleiter) oder „§ 3 Nr. 26a“ (Ehrenamt) – siehe unten |
 | Verwendungsbeispiele | – | Freitext-Hinweis im Buchungsformular |
+
+---
+
+## Steuerfreie Einnahmen nach § 3 Nr. 26 / 26a EStG
+
+Einnahmen aus einer nebenberuflichen Tätigkeit als Übungsleiter, Ausbilder, Betreuer o. ä. (§ 3 Nr. 26 EStG) bzw. aus einer anderen ehrenamtlichen Tätigkeit (§ 3 Nr. 26a EStG) sind bis zu einem Freibetrag steuerfrei:
+
+| | bis 2025 | ab 2026 |
+|---|---|---|
+| Übungsleiterfreibetrag (§ 3 Nr. 26) | 3.000 € | 3.300 € |
+| Ehrenamtspauschale (§ 3 Nr. 26a) | 840 € | 960 € |
+
+So bildest du das ab:
+
+1. Eigene **Erlös-Kategorie** anlegen (z. B. „Übungsleiter Sportverein“) und unter **„Steuerfrei nach § 3 EStG“** die passende Nummer wählen
+2. Die Einnahmen auf diese Kategorie buchen – im Journal oder als [Kategorie je Position](Rechnungen#kategorie-je-position) auf einer Rechnung
+
+Was dann passiert:
+
+- In der **EÜR** bleiben die Einnahmen ganz normal Betriebseinnahmen. Bis zum Freibetrag zieht RechnungsFee sie in der **Gewinnermittlung** wieder ab (Anlage EÜR 2025 Zeile 78, 2026 Zeile 79) – der Gewinn ist entsprechend niedriger.
+- Die **Anlage S** zeigt die Einnahmen getrennt in **Zeile 57** (Tätigkeit, Gesamtbetrag Kz 191, davon steuerfrei Kz 192); weitere Tätigkeiten zusammengefasst in Zeile 58.
+
+> **Hinweis:** Der Freibetrag gilt je Person und Jahr für alle begünstigten Tätigkeiten zusammen. Nutzt du ihn schon anderweitig (z. B. als Arbeitnehmer im Verein), passe den Betrag in ELSTER an. Betriebsausgaben, die mit den steuerfreien Einnahmen zusammenhängen, sind nur abziehbar, soweit sie den Freibetrag übersteigen – das berücksichtigt RechnungsFee nicht automatisch.
 
 ---
 
