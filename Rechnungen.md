@@ -940,6 +940,18 @@ An Eingangsrechnungen kann ein Beleg (PDF, JPG, PNG) angehängt werden:
 - **„Beleg öffnen"** → Inline-Viewer
 - SHA256-Hash wird gespeichert (GoBD-Anforderung)
 
+### Festgeschriebene Belege
+
+Solange die Rechnung ein **Entwurf** ist, kannst du den Beleg entfernen oder durch eine andere Datei ersetzen – etwa wenn du versehentlich die falsche Datei gewählt hast.
+
+Sobald die Rechnung **finalisiert** ist, ist der Beleg der archivierte Originalbeleg (GoBD). Er lässt sich dann weder löschen noch ersetzen, ein 🔒 ersetzt den Papierkorb. Darunter stehen Upload-Zeitpunkt und Prüfsumme (SHA-256) – damit lässt sich nachweisen, dass die Datei seitdem unverändert ist. Eine falsche Rechnung korrigierst du über ein Storno.
+
+- Fehlt der Beleg noch, kannst du ihn auch nach dem Finalisieren anhängen.
+- Angebote, Aufträge und Proforma-Rechnungen sind keine Buchungsbelege, ihr Beleg bleibt änderbar.
+- Im Journal gilt dasselbe: nach dem Festschreiben der Buchung ist der Beleg gesperrt.
+
+Nach der Rechnungsnummer des Lieferanten (externe Belegnummer) kannst du in der Rechnungsliste und im Journal suchen.
+
 ### PDF/A-Archivierung
 
 Sobald du einen Beleg anhängst, erstellt RechnungsFee automatisch eine **PDF/A-3-Version** – ein genormtes Langzeitarchiv-Format, das garantiert, dass die Datei auch in 10 Jahren noch geöffnet werden kann.
