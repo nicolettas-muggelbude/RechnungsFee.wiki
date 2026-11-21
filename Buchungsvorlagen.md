@@ -45,11 +45,13 @@ Die Art bestimmt:
 | Modus | Direkt oder Warte auf Beleg (nur bei Ausgaben) |
 | Intervall | Monatlich / Quartalsweise / Jährlich |
 | Nächste Fälligkeit | Datum der nächsten Ausführung |
-| Lieferant | Optional – nur bei Ausgaben; wird im Beleg-Modus in das Eingangsrechnungsformular übernommen |
+| Lieferant | Optional – nur bei Ausgaben; landet in der Buchung (Dauerauftrag) bzw. im Eingangsrechnungsformular (Beleg-Modus) |
+| Kunde | Optional – nur bei Einnahmen (z. B. Auftraggeber eines Honorarvertrags); landet in der Buchung |
 | Brutto-Betrag | Fixer Betrag, oder **0** für variablen Betrag |
 | USt-Satz | 0 % / 7 % / 19 % |
 | Kategorie | Aufwand-Kategorie (Ausgabe) oder Erlös-Kategorie (Einnahme) |
-| Konto | Welches Bankkonto belastet wird (optional) |
+| Zahlungsart | Bank, Bar, Karte oder PayPal (nur Dauerauftrag-Modus) – bestehende Vorlagen stehen auf Bank |
+| Konto | Welches Konto belastet bzw. gutgeschrieben wird (optional) – passend zur Zahlungsart: bei PayPal die Zahlungsdienstleister-Konten, bei Bar entfällt das Feld. Das Konto wird in die Buchung übernommen und bestimmt im DATEV-Export das Gegenkonto |
 | Notizen | Vertragsnummer, Kostenstelle o. ä. |
 
 3. **Vorlage erstellen**
@@ -78,7 +80,11 @@ Für Ausgaben mit festem Betrag, bei denen die Bank autonom bucht (Dauerauftrag,
 2. **📒 Jetzt buchen** klicken (oder direkt auf den Button in der Karte)
 3. Bestätigen → Journal-Eintrag wird erstellt, Datum rückt automatisch um ein Intervall vor
 
-Der Eintrag erscheint sofort im Journal mit der Bezeichnung der Vorlage und dem heutigen Datum als Buchungsdatum.
+Der Eintrag erscheint sofort im Journal mit der Bezeichnung der Vorlage, dem Fälligkeitsdatum als Buchungsdatum sowie Zahlungsart, Konto und – je nach Art – Kunde oder Lieferant aus der Vorlage.
+
+**Beleg beim Buchen:** Im Bestätigungsdialog kannst du einen Beleg (z. B. die Monatsabrechnung) anhängen. Ist an der Vorlage ein [Vertragsdokument](#vertragsdokument-hinterlegen) hinterlegt und du lädst keinen eigenen Beleg hoch, wird der Vertrag automatisch an die Buchung gehängt – als eigene Kopie, sodass jede Buchung ihren Beleg behält, auch wenn du den Vertrag der Vorlage später austauschst. Eine Buchung trägt derzeit einen Beleg: Lädst du einen eigenen hoch, wird dieser statt des Vertrags angehängt (der Dialog zeigt an, welcher).
+
+**Bar:** Bei einer Bar-Ausgabe prüft RechnungsFee wie im Journal, ob der Kassenbestand reicht – sonst wird die Buchung abgelehnt.
 
 > **Hinweis:** Die Buchung gilt als geflossen – im Journal-Eintrag gibt es kein „offen/bezahlt", weil nach dem EÜR-Prinzip (Zufluss-/Abflussprinzip) jeder Eintrag den tatsächlichen Geldfluss darstellt.
 
@@ -116,6 +122,9 @@ Du entnimmst regelmäßig Waren aus deinem Lagerbestand für private Zwecke → 
 **Sonstige regelmäßige Erlöse**  
 Monatliche Mieteinnahmen, Lizenzgebühren o. ä. die du nicht über Rechnungen erfasst.
 
+**Honorare ohne eigene Rechnung**  
+Rechnet dein Auftraggeber selbst ab oder regelt der Vertrag Höhe und Termin der Zahlung, legst du eine Einnahme-Vorlage mit **Kunde**, **Zahlungsart** und dem Vertrag als Vertragsdokument an. Wichtig: dieselbe Zahlung dann nicht zusätzlich über den Bank-Import buchen. Erwartet der Auftraggeber eine Rechnung, sind die [Wiederkehrenden Rechnungen](Wiederkehrende-Rechnungen) der richtige Weg.
+
 ### USt-Buchung bei Einnahmen
 
 RechnungsFee verwendet beim Direkt-Buchen automatisch die richtigen Umsatzsteuerkonten:
@@ -138,7 +147,7 @@ Du kannst einen Vertrag (PDF oder Bild) direkt an der Vorlage speichern:
 2. **📎 Vertrag hochladen** → PDF/JPG/PNG auswählen
 3. Das Dokument erscheint als Badge auf der Karte in der Übersicht
 
-Das Vertragsdokument ist vom monatlichen Beleg (Rechnung) getrennt. Es bleibt dauerhaft gespeichert und lässt sich jederzeit ersetzen oder entfernen.
+Das Vertragsdokument ist vom monatlichen Beleg (Rechnung) getrennt. Es bleibt dauerhaft gespeichert und lässt sich jederzeit ersetzen oder entfernen. Beim Direkt-Buchen wird es automatisch als Kopie an die Buchung gehängt, sofern du keinen eigenen Beleg hochlädst (siehe [Dauerauftrag / SEPA](#modus-dauerauftrag--sepa)).
 
 ---
 
