@@ -22,10 +22,14 @@ Das Journal erfasst alle Einnahmen und Ausgaben GoBD-konform. Einträge sind nac
 | Zahlungsart | Bar / Karte / PayPal / Überweisung |
 | Kategorie | Pflicht – bestimmt die steuerliche Zuordnung; optional mit SKR03/04-Kontonummer (→ [Buchungsanzeige](Unternehmen-einrichten#buchungsanzeige)) |
 | Beschreibung | Freitext |
+| Kunde | Optional, nur bei Einnahmen |
+| Lieferant | Optional, nur bei Ausgaben – auch bei Splitbuchungen |
 | Belegnummer | Wird automatisch vergeben |
 | Externe Belegnr. | Eigene Referenz (z. B. Lieferanten-Belegnummer) |
 
 3. **„Speichern"**
+
+Kunde bzw. Lieferant erscheinen in der aufgeklappten Buchung und in der Datenauskunft (DSGVO) zum jeweiligen Stammsatz. Bei Zahlungen zu einer Rechnung zeigt die Buchung den Kunden bzw. Lieferanten der Rechnung an.
 
 ### Splitbuchung
 Für Einkäufe mit mehreren Kategorien (z. B. Büromaterial + Hardware):
@@ -42,6 +46,8 @@ Wie bei Rechnungen lässt sich auch direkt im Journal ein Beleg (PDF, JPEG, PNG 
 - eigene Berechnungsnotizen (z. B. Aufstellung der gefahrenen Kilometer, Ermittlung des Eigenverbrauchs, Berechnung des gewerblichen Stromkosten-Anteils) – zur späteren Nachvollziehbarkeit
 
 Bei einer **Splitbuchung** gilt der hochgeladene Beleg für die gesamte Buchung (alle Positionen gemeinsam), da er fachlich einem einzigen Vorgang entspricht.
+
+**Beleg ansehen:** In der aufgeklappten Buchung steht **„📎 Angehängter Beleg"** mit dem Dateinamen – ein Klick öffnet die Datei. „📄 PDF öffnen" und „🖨️ Drucken" zeigen dagegen den von RechnungsFee erzeugten Buchungsbeleg, nicht deinen Anhang.
 
 **Bereits gespeicherte Buchung bearbeiten:** Beim Öffnen einer Buchung zum Bearbeiten (innerhalb des 5-Minuten-Fensters, siehe unten) lässt sich ein vorhandener Beleg ansehen (Klick auf den Dateinamen) oder mit **„✕"** entfernen. Ist die Buchung bereits festgeschrieben (`immutable`), kann kein Beleg mehr angehängt oder entfernt werden – GoBD-Buchungen sind unveränderlich.
 
