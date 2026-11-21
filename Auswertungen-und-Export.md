@@ -372,10 +372,10 @@ Automatisch: Wenn §141 AO Schwellenwerte überschritten sind und die Tätigkeit
 |----------|--------|------------|
 | 1. Umsatzerlöse | Betriebseinnahmen (§19 / steuerpflichtig / steuerfrei) | Z.12, 15, 16 |
 | 2. Sonstige betriebliche Erträge | FA-Erstattungen, Eigenverbrauch, KFZ-Privatnutzung | Z.18, 20, 21 |
-| 3. Materialaufwand | Waren, bezogene Leistungen, Fremdleistungen | Z.27, 28, 29 |
+| 3. Materialaufwand | Waren, bezogene Leistungen, Fremdleistungen | Z.27, 29 |
 | 4. Personalaufwand | Löhne, Gehälter, Sozialversicherung | Z.30 |
-| 5. Abschreibungen | GWG + AVEÜR-AfA | Z.36 |
-| 6. Sonstige betriebliche Aufwendungen | Miete, Telefon, Reise, Versicherung, Werbung, Zinsen u. a. | Z.39–70 (außer 57) |
+| 5. Abschreibungen | AfA (inkl. Anlagenverzeichnis) + GWG | Z.33, 36 |
+| 6. Sonstige betriebliche Aufwendungen | Miete, Telefon, Reise, Fortbildung, Reparaturen, EDV, Versicherung, Werbung, Zinsen, Homeoffice-Pauschale u. a. | Z.39–71 (außer 57) |
 
 Darunter: **Jahresüberschuss (Gewinn)** oder **Jahresfehlbetrag (Verlust)** = Summe Erträge − Summe Aufwendungen.
 
