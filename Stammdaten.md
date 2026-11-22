@@ -406,6 +406,8 @@ Kategorien die in Buchungen verwendet werden, können nicht gelöscht werden.
 
 Erreichbar über **Einstellungen → Nummernkreise**.
 
+**Wann wird die Nummer vergeben?** Rechnungen, Abschlagsrechnungen und Gutschriften (Ausgang und Eingang) bekommen ihre Nummer erst beim **Finalisieren**, passend zum Rechnungsdatum. Entwürfe bleiben ohne Nummer – gelöschte Entwürfe hinterlassen dadurch keine Lücken. Das gilt auch für Rechnungen, die aus Angebot, Auftrag oder Lieferschein entstehen, sowie für Ersatzrechnungen und wiederkehrende Rechnungen. Angebote, Aufträge und Lieferscheine bekommen ihre Nummer weiterhin beim Anlegen. Entwürfe, die schon vor dieser Umstellung eine Nummer hatten, behalten sie.
+
 Steuert Format und Zähler für automatisch vergebene Nummern. Das Format bestimmt die Nummer
 vollständig, inklusive eines eventuellen Präfixes – im Code gibt es keinen zusätzlichen,
 versteckten Präfix mehr davor (z. B. war „Ausgangsrechnung" früher intern immer mit „RE-"
