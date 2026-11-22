@@ -37,19 +37,19 @@ Für Einkäufe mit mehreren Kategorien (z. B. Büromaterial + Hardware):
 - Mehrere Zeilen mit je Betrag und Kategorie anlegen
 - Summe muss dem Gesamtbetrag entsprechen
 
-### Beleg anhängen
+### Belege anhängen
 
-Wie bei Rechnungen lässt sich auch direkt im Journal ein Beleg (PDF, JPEG, PNG oder TIFF) an eine Buchung hängen – über das Feld **„Beleg"** im Buchungsformular. Nützlich z. B. für:
+Wie bei Rechnungen lassen sich auch direkt im Journal Belege (PDF, JPEG, PNG oder TIFF) an eine Buchung hängen – über das Feld **„Belege"** im Buchungsformular. Eine Buchung kann **mehrere Belege** tragen, z. B. Vertrag und Monatsabrechnung; über „Weiteren Beleg anhängen“ kommen weitere dazu, im Dateidialog kannst du auch mehrere auf einmal wählen. Nützlich z. B. für:
 
 - Buchhaltung, die Einnahmen/Ausgaben direkt bucht statt über den Eingangsrechnungs-Import
 - Darlehenskontoauszug oder Zinsbescheinigung bei Abschlussbuchungen
 - eigene Berechnungsnotizen (z. B. Aufstellung der gefahrenen Kilometer, Ermittlung des Eigenverbrauchs, Berechnung des gewerblichen Stromkosten-Anteils) – zur späteren Nachvollziehbarkeit
 
-Bei einer **Splitbuchung** gilt der hochgeladene Beleg für die gesamte Buchung (alle Positionen gemeinsam), da er fachlich einem einzigen Vorgang entspricht.
+Bei einer **Splitbuchung** gelten die hochgeladenen Belege für die gesamte Buchung (alle Positionen gemeinsam), da sie fachlich einem einzigen Vorgang entsprechen.
 
-**Beleg ansehen:** In der aufgeklappten Buchung steht **„📎 Angehängter Beleg"** mit dem Dateinamen – ein Klick öffnet die Datei. „📄 PDF öffnen" und „🖨️ Drucken" zeigen dagegen den von RechnungsFee erzeugten Buchungsbeleg, nicht deinen Anhang.
+**Belege ansehen:** In der aufgeklappten Buchung stehen unter **„📎 Angehängte Belege"** alle Dateinamen – ein Klick öffnet die jeweilige Datei. „📄 PDF öffnen" und „🖨️ Drucken" zeigen dagegen den von RechnungsFee erzeugten Buchungsbeleg, nicht deinen Anhang.
 
-**Bereits gespeicherte Buchung bearbeiten:** Beim Öffnen einer Buchung zum Bearbeiten (innerhalb des 5-Minuten-Fensters, siehe unten) lässt sich ein vorhandener Beleg ansehen (Klick auf den Dateinamen) oder mit **„✕"** entfernen. Ist die Buchung bereits festgeschrieben (`immutable`), kann kein Beleg mehr angehängt oder entfernt werden – GoBD-Buchungen sind unveränderlich.
+**Bereits gespeicherte Buchung bearbeiten:** Beim Öffnen einer Buchung zum Bearbeiten (innerhalb des 5-Minuten-Fensters, siehe unten) lassen sich vorhandene Belege ansehen (Klick auf den Dateinamen), einzeln mit **„✕"** entfernen oder weitere anhängen. Ist die Buchung bereits festgeschrieben (`immutable`), kann kein Beleg mehr angehängt oder entfernt werden – GoBD-Buchungen sind unveränderlich, das sichert auch die Datenbank selbst ab. Wird eine Buchung nach Ablauf des Fensters über Storno und Neubuchung korrigiert, wandern alle Belege mit.
 
 ---
 

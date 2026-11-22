@@ -720,6 +720,8 @@ Der Export bietet zusätzlich die Option **„Belege mitexportieren"** (Checkbox
 
 Buchungen mit **tatsächlich angehängtem Beleg** (Eingangsrechnung, hochgeladener Kassenbon o. ä.) erhalten eine Datei; bei **Ausgangsrechnungen** wird zusätzlich das archivierte Original-PDF der Rechnung mitexportiert (dasselbe PDF, das beim ersten Drucken/Mailen abgelegt wurde). Die Beleglink-Spalte bleibt nur bei Buchungen ohne jeglichen Beleg leer.
 
+**Mehrere Belege an einer Buchung:** DATEV kennt pro Buchung nur einen Beleglink. Hat eine Buchung mehrere Belege (z. B. Vertrag und Monatsabrechnung), fügt RechnungsFee sie für den Export zu **einem PDF** zusammen – Bilder werden dabei zu PDF-Seiten. So sieht der Steuerberater alles an der Buchung. Im GoBD-Export liegen die Belege weiterhin einzeln vor.
+
 Ohne die Checkbox wird weiterhin die reine CSV-Datei heruntergeladen (ohne ZIP, ohne Beleglink-Auswertung durch DATEV nötig).
 
 > ⚠ Auch dieser Teil ist **Beta** – nach DATEV-Dokumentation umgesetzt, aber mangels DATEV-Lizenz nicht gegen die echte Software getestet. Rückmeldungen gerne als [GitHub-Issue](https://github.com/nicolettas-muggelbude/RechnungsFee/issues).

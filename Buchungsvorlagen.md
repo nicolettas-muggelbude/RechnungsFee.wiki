@@ -82,7 +82,7 @@ Für Ausgaben mit festem Betrag, bei denen die Bank autonom bucht (Dauerauftrag,
 
 Der Eintrag erscheint sofort im Journal mit der Bezeichnung der Vorlage, dem Fälligkeitsdatum als Buchungsdatum sowie Zahlungsart, Konto und – je nach Art – Kunde oder Lieferant aus der Vorlage.
 
-**Beleg beim Buchen:** Im Bestätigungsdialog kannst du einen Beleg (z. B. die Monatsabrechnung) anhängen. Ist an der Vorlage ein [Vertragsdokument](#vertragsdokument-hinterlegen) hinterlegt und du lädst keinen eigenen Beleg hoch, wird der Vertrag automatisch an die Buchung gehängt – als eigene Kopie, sodass jede Buchung ihren Beleg behält, auch wenn du den Vertrag der Vorlage später austauschst. Eine Buchung trägt derzeit einen Beleg: Lädst du einen eigenen hoch, wird dieser statt des Vertrags angehängt (der Dialog zeigt an, welcher).
+**Belege beim Buchen:** Im Bestätigungsdialog kannst du einen oder mehrere Belege (z. B. die Monatsabrechnung) anhängen. Ist an der Vorlage ein [Vertragsdokument](#vertragsdokument-hinterlegen) hinterlegt, wird der Vertrag immer zusätzlich an die Buchung gehängt – als eigene Kopie, sodass jede Buchung ihre Belege behält, auch wenn du den Vertrag der Vorlage später austauschst.
 
 **Bar:** Bei einer Bar-Ausgabe prüft RechnungsFee wie im Journal, ob der Kassenbestand reicht – sonst wird die Buchung abgelehnt.
 
