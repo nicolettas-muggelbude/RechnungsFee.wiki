@@ -158,6 +158,14 @@ Erreichbar über **Stammdaten → Lieferanten**.
 Gleiche Felder wie Kunden, zusätzlich:
 - **Standard-Kategorie** – wird beim Import von Eingangsrechnungen dieses Lieferanten vorgeschlagen
 
+In der Detailansicht gibt es drei Reiter:
+
+| Reiter | Inhalt |
+|--------|--------|
+| **Details** | Stammdaten |
+| **Kontokorrent** | Eingangsrechnungen, Zahlungen darauf und offene Beträge (siehe [Kontokorrent](Kontokorrent)) |
+| **Ausgaben** | Direkt gebuchte Ausgaben mit diesem Lieferanten (Journal, Split-Buchung, Buchungsvorlage) samt Summe; stornierte sind durchgestrichen. Sie stehen bewusst nicht im Kontokorrent, weil sie sofort bezahlt sind und nie eine offene Verbindlichkeit waren. |
+
 Datenauskunft, Auskunft per Mail und Anonymisieren funktionieren wie bei Kunden – siehe [Datenschutz (DSGVO)](#datenschutz-dsgvo).
 
 ---
