@@ -443,6 +443,8 @@ Passiert bei der Zahlungsbuchung ein Tippfehler oder Zahlendreher (falsches Datu
 1. Rechnung öffnen → im Abschnitt **„Verknüpfte Journalbuchungen"** bei der betreffenden Zahlung auf das **Stift-Symbol** klicken
 2. Datum, Betrag und/oder Zahlungsart anpassen → **„Speichern"**
 
+**Zahlung zurücknehmen:** Trägst du als Betrag **0** ein, nimmt RechnungsFee die Zahlung nach einer Rückfrage komplett zurück: Es bucht nur ein Storno, keine neue Zahlung. Die Rechnung ist danach um diesen Betrag wieder offen, die Kasse wird berichtigt, und eine Bank-Transaktion aus dem Bank-Import kann wieder neu zugeordnet werden.
+
 **Zahlungsart ändern (z. B. Karte statt Bar):** Das Storno läuft mit der alten Zahlungsart, die Neubuchung mit der neuen. Die Kasse wird dadurch automatisch berichtigt: Eine versehentlich als Bar gebuchte Karteneinnahme wird wieder aus der Kasse genommen, eine versehentlich als Bar gebuchte Kartenzahlung an einen Lieferanten geht an die Kasse zurück. Beim Wechsel auf eine Bar-Ausgabe prüft RechnungsFee, ob genug in der Kasse ist. Zahlungen aus dem Bank-Import behalten ihre Zahlungsart – war die Zuordnung falsch, hebst du sie im Bank-Import auf.
 
 Anders als bei normalen Journalbuchungen ([5-Minuten-Fenster](Journal-und-Buchungen#buchung-bearbeiten-5-minuten-fenster)) gibt es hier **kein** Korrekturfenster – Rechnungs-Zahlungen sind von der ersten Sekunde an unveränderlich (GoBD). Jede Korrektur läuft daher immer über eine automatische Storno- und Neubuchung im Journal, unabhängig davon wie kurz die Buchung zurückliegt. Beide Buchungen bleiben sichtbar – das ist gewollt und GoBD-konform (Nachvollziehbarkeit).
