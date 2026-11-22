@@ -127,7 +127,16 @@ Der Zeitraum entspricht den Von/Bis-Feldern in der Bewegungsliste.
 
 Der DATEV EXTF Buchungsstapel (Einstellungen → DATEV-Export) enthält
 in **Spalte 48** (Kreditoren-/Debitorennummer) automatisch die jeweilige
-Debitoren- oder Kreditorennummer – sofern sie vergeben ist.
+Debitoren- oder Kreditorennummer – sofern sie vergeben ist:
+
+| Buchung | Spalte 48 |
+|---------|-----------|
+| Zahlung auf eine Ausgangsrechnung (auch Gutschrift/Erstattung) | Debitor des Kunden der Rechnung |
+| Zahlung auf eine Eingangsrechnung (auch Erstattung vom Lieferanten) | Kreditor des Lieferanten der Rechnung |
+| Direkte Einnahme mit Kunde | Debitor des Kunden |
+| Direkte Ausgabe mit Lieferant (Journal, Split, Buchungsvorlage) | Kreditor des Lieferanten |
+| Storno einer dieser Buchungen | dasselbe Personenkonto wie die Originalbuchung |
+| Buchung ohne Kunde/Lieferant | leer |
 
 Steuerberater können damit Buchungen direkt den richtigen Personenkonten
 zuordnen, ohne die Nummern manuell nachtragen zu müssen.
