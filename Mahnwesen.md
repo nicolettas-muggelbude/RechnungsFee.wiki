@@ -169,3 +169,5 @@ Beim Mail-Versand lässt sich pro Mahnstufe festlegen, welche Zusatzdokumente au
 | **Kontokorrent anhängen** | Kontokorrent-Auszug ab der ersten gemahnten Rechnung bis heute |
 
 Sinnvoll z. B. bei der letzten Mahnstufe, während eine formlose Zahlungserinnerung meist ohne Zusatzanhänge auskommt. Gilt gleichermaßen für den manuellen wie den automatischen (Vollautomatik-)Versand.
+
+**Versandweg:** Die Zusatzanhänge gehen mit, egal wie du versendest – per SMTP direkt, über Thunderbird (falls in den Einstellungen aktiviert, hat Vorrang vor SMTP) mit allen Dateien im Mailfenster, oder ohne beides über dein Mailprogramm. Im letzten Fall lädt RechnungsFee Mahnung und Zusatzanhänge herunter, und du hängst sie selbst an.

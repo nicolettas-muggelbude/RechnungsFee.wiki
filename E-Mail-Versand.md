@@ -10,7 +10,7 @@ RechnungsFee kann Rechnungen, Angebote, Proforma-Rechnungen und Auftragsbestäti
 
 RechnungsFee wählt automatisch einen von drei Wegen, in dieser Reihenfolge:
 
-1. **Thunderbird** (Rechnungen, Angebote, Aufträge und Proforma-Rechnungen, wenn aktiviert) – mit PDF und Dokumentenpaket als Anhang, siehe unten
+1. **Thunderbird** (Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Mahnungen, Kontokorrent-Auszüge und Buchungsbelege, wenn aktiviert) – mit PDF und allen Anhängen, siehe unten
 2. **SMTP** (wenn eingerichtet) – direkter Versand mit PDF und Dokumentenpaketen als Anhang
 3. **Standard-Mailprogramm** (`mailto:`) – Fallback ohne weitere Einrichtung, aber ohne automatischen Anhang
 
@@ -37,13 +37,22 @@ Dokumentenpakete (AGB, DSE, Leistungsverzeichnis) lassen sich über diesen Weg g
 
 ## Thunderbird als Alternative
 
-**Einstellungen → Unternehmen → E-Mail → Thunderbird für den Versand von Rechnungen, Angeboten, Aufträgen und Proforma-Rechnungen nutzen**
+**Einstellungen → Unternehmen → E-Mail → Thunderbird für den Mailversand nutzen**
 
 Wer keine SMTP-Zugangsdaten in RechnungsFee hinterlegen möchte, kann stattdessen Thunderbird direkt ansteuern – die Gründe dafür sind vielfältig: eigene, bereits in Thunderbird konfigurierte Signatur/Regeln/Identitäten, ein vertrauter Sent-Ordner, allgemeines Unbehagen gegenüber in einer Drittanwendung hinterlegten SMTP-Zugangsdaten, oder – als ein Beispiel unter mehreren – bereits eingerichtete GPG/PGP-Verschlüsselung.
 
 RechnungsFee öffnet dabei ein vorausgefülltes Thunderbird-Compose-Fenster (Empfänger, Betreff, Text und PDF als Anhang, ist ein Dokumentenpaket gewählt, zusätzlich alle seine Dateien) – **anders als beim mailto-Fallback sind die Anhänge schon dabei**, kein manuelles Anhängen nötig. Den eigentlichen Versand übernimmt Thunderbird danach ganz normal: Signatur, Filter/Regeln und eine falls eingerichtete Verschlüsselung laufen unverändert wie bei jeder anderen Mail, die du selbst in Thunderbird schreibst – RechnungsFee bekommt davon nichts mit und muss auch nichts davon wissen.
 
-**Ist aktiviert, hat aber Vorrang vor SMTP** – ist der Schalter an, wird für Rechnungen, Angebote, Aufträge und Proforma-Rechnungen immer Thunderbird angesteuert, unabhängig davon ob SMTP zusätzlich eingerichtet ist. Mahnungen sind davon nicht betroffen und laufen weiterhin über SMTP bzw. mailto.
+**Ist aktiviert, hat aber Vorrang vor SMTP** – ist der Schalter an, wird immer Thunderbird angesteuert, unabhängig davon ob SMTP zusätzlich eingerichtet ist. Das gilt für:
+
+| Dokument | Anhänge in Thunderbird |
+|----------|------------------------|
+| Rechnung, Angebot, Auftrag, Proforma | PDF (bei öffentlichen Auftraggebern zusätzlich die XRechnung) und Dokumentenpaket |
+| Mahnung | Mahnungs-PDF und die Zusatzanhänge der Mahnstufe (Rechnungen, bisherige Mahnungen, Kontokorrent) |
+| Kontokorrent-Auszug (Kunde, Lieferant) | Auszug als PDF für den gewählten Zeitraum |
+| Buchungsbeleg aus dem Journal | Buchungsbeleg und alle angehängten Belege |
+
+Ohne Thunderbird und ohne SMTP öffnet RechnungsFee bei Mahnungen und Kontokorrent-Auszügen dein Standard-Mailprogramm und lädt die Dateien zum Anhängen herunter.
 
 **Unterstützte Installationsarten:** natives Paket, Snap (Linux), Flatpak (Best-Effort), sowie die üblichen Installationspfade unter macOS und Windows. Wird Thunderbird auf keinem bekannten Weg gefunden, erscheint ein Hinweis mit Installationsvorschlägen statt eines stillen Fehlschlags.
 
