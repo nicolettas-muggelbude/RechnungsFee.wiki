@@ -19,7 +19,7 @@ Das Journal erfasst alle Einnahmen und Ausgaben GoBD-konform. Einträge sind nac
 | Betrag (brutto) | Gesamtbetrag inkl. USt |
 | USt-Satz | Wird automatisch aus der Kategorie vorgeschlagen |
 | Datum | Buchungsdatum – wird automatisch mit dem heutigen Datum vorbelegt, **außer** wenn der aktuelle Filter einen Zeitraum zeigt, der heute nicht enthält (z. B. Vorjahr, vergangener Monat) – dann bleibt das Feld leer und muss bewusst eingetragen werden |
-| Zahlungsart | Bar / Karte / PayPal / Überweisung |
+| Zahlungsart | Bar / Karte / PayPal / Überweisung, bei Ausgaben zusätzlich **Privat bezahlt** (siehe unten) |
 | Kategorie | Pflicht – bestimmt die steuerliche Zuordnung; optional mit SKR03/04-Kontonummer (→ [Buchungsanzeige](Unternehmen-einrichten#buchungsanzeige)) |
 | Beschreibung | Freitext |
 | Kunde | Optional, nur bei Einnahmen |
@@ -88,6 +88,15 @@ Innerhalb von **5 Minuten** nach dem Speichern kannst du eine Buchung direkt kor
 3. Felder anpassen → **„Speichern"**
 
 **Nach Ablauf der 5 Minuten** zeigt der Knopf **„✏️ Bearbeiten (Storno)"**: RechnungsFee erzeugt dann automatisch einen Storno-Gegeneintrag und eine neue korrigierte Buchung – so bleibt die Buchungshistorie lückenlos nachvollziehbar (GoBD).
+
+### Privat bezahlte Betriebsausgaben
+
+Hast du eine betriebliche Ausgabe aus eigener Tasche bezahlt – vom Privatkonto, mit dem privaten PayPal oder bar aus dem eigenen Portemonnaie –, wählst du als Zahlungsart **„Privat bezahlt“**. Das geht im Buchungsformular, bei Split-Buchungen und beim Bezahlen einer Eingangsrechnung.
+
+- Die Ausgabe zählt ganz normal als **Betriebsausgabe**, die Vorsteuer wie gebucht.
+- Zusätzlich erscheint der Bruttobetrag in der EÜR als **Einlage** (Zeile 107, ab Vordruck 2026 Zeile 108) – das Geld kam ja aus deinem Privatvermögen in den Betrieb.
+- **Kasse und Bank bleiben unberührt**, es wird kein Geld aus dem Betrieb bewegt.
+- Im **DATEV-Export** ist das Gegenkonto das Privateinlage-Konto (SKR03 1890, SKR04 2180 – bzw. das Konto, das du bei der Kategorie „Privateinlage“ hinterlegt hast).
 
 **Falsche Zahlungsart (z. B. Bar statt Karte oder Bank):** Einfach über Bearbeiten die Zahlungsart ändern. Das Storno läuft mit der alten Zahlungsart, die Neubuchung mit der neuen – der Kassenbestand stimmt danach wieder. Für Zahlungen auf Rechnungen geht das über [Zahlung korrigieren](Rechnungen#zahlung-korrigieren-datum--betrag).
 
