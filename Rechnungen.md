@@ -100,6 +100,12 @@ Bei Sonderfällen (ig. Lieferung, Drittland, Ausfuhr, Reverse Charge, § 4 UStG,
 
 ---
 
+## Rechnungen als Kleinunternehmer (§ 19 UStG)
+
+Als Kleinunternehmer weist du keine Umsatzsteuer aus. Auf dem PDF steht deshalb unter der Summe der Hinweis „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.“, und die Positionstabelle hat **keine Spalte „USt %“** – ein „0 %“ würde nach einem steuerfreien Umsatz aussehen. Die Betragsspalte heißt „Betrag“ statt Netto oder Brutto. Das gilt für beide Rechnungsvorlagen sowie für Angebote, Aufträge, Proforma-Rechnungen und Gutschriften.
+
+---
+
 ## Reverse Charge – innergemeinschaftliche Dienstleistungen (§13b UStG)
 
 Erbringst du eine Dienstleistung an einen Unternehmer in einem anderen EU-Land (z. B. Beratung, Webdesign, Software für einen Kunden in Polen), verlagert sich der Ort der Leistung nach §3a Abs. 2 UStG zum Kunden. Die Rechnung wird dann **ohne deutsche USt** gestellt – der Kunde schuldet die Steuer in seinem Land selbst (Reverse Charge).
