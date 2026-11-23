@@ -743,11 +743,12 @@ Die Rechnung erfasst du wie jede andere. Beim **Finalisieren** prüft RechnungsF
 
 ### Stornorechnung-PDF
 
-Nach dem Storno stehen im Detail-Panel drei Aktionen zur Verfügung:
+Nach dem Storno stehen im Detail-Panel diese Aktionen zur Verfügung:
 
 | Aktion | Beschreibung |
 |--------|-------------|
-| **👁 Ansehen** | Zeigt die **Original-Rechnung** (vor dem Storno) – zur Dokumentation und als Vergleich |
+| **👁 Original ansehen** | Zeigt die **Original-Rechnung** (vor dem Storno) – zur Dokumentation und als Vergleich |
+| **👁 Stornorechnung ansehen** | Zeigt die Stornorechnung nur zur Ansicht, ohne Druck |
 | **🖨️ Stornorechnung drucken** | Generiert die Stornorechnung als druckfertiges PDF |
 | **✉️ Stornorechnung senden** | Sendet die Stornorechnung per E-Mail an den Kunden |
 
@@ -773,6 +774,10 @@ Bei einer stornierten Ausgangsrechnung erscheint im Detail-Panel der Button **�
 - Eigene, frische **Rechnungsnummer** aus dem normalen Nummernkreis – Zahlungsstatus und Journal-Bezug werden **nicht** übernommen, die Ersatzrechnung ist eigenständig unbezahlt
 - Original und Ersatzrechnung werden beidseitig verknüpft: die stornierte Rechnung zeigt einen Link zur Ersatzrechnung, die Ersatzrechnung zeigt „Ersatz für RE-xxx" zurück zur stornierten Rechnung
 - Der Entwurf lässt sich vor dem Finalisieren noch anpassen (z. B. falls sich Positionen geändert haben)
+
+### Korrigierte Eingangsrechnung erfassen
+
+Bei einer stornierten Eingangsrechnung heißt der Button **„→ Korrigierte Rechnung erfassen"**. Er legt einen Entwurf mit Lieferant, Positionen und Kategorie der stornierten Rechnung an. Rechnungsnummer des Lieferanten, Rechnungsdatum und Beleg der neuen Rechnung trägst du selbst ein. Beide Rechnungen sind wie bei der Ersatzrechnung verknüpft und erscheinen gemeinsam unter „🔗 Kette anzeigen". Eine eigene Stornorechnung als PDF gibt es bei Eingangsrechnungen nicht – den Storno-Beleg stellt der Lieferant aus. Das Erfassungsblatt zeigt Stornodatum und Grund.
 
 **Kette im Blick behalten:** In der Rechnungsliste erscheint bei allen Rechnungen einer Ersatzrechnungs-Kette das Badge **„🔗 Kette anzeigen"** – ein Klick filtert die Liste auf genau die zusammengehörigen Dokumente (Original, ggf. mehrere aufeinanderfolgende Ersatzrechnungen), unabhängig vom Zahlungsstatus. Das funktioniert auch, wenn die Original-Rechnung nie bezahlt wurde.
 
