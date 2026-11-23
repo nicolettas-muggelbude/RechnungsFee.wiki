@@ -2,6 +2,8 @@
 
 > **Hinweis:** RechnungsFee arbeitet ausschließlich mit der **Ist-Versteuerung nach § 20 UStG** – alle Auswertungen unten basieren auf dem Zahlungsdatum, nicht dem Rechnungsdatum. Die Ist-Versteuerung muss beim Finanzamt beantragt werden; im Zweifel mit deinem Steuerbüro absprechen.
 
+> **Jahresauswahl:** In allen Auswertungen (EÜR, UStVA, Jahres-USt, ZM, GuV, Anlage G/S, Cockpit, Kontenübersicht, Anlagenverzeichnis, Exporte) stehen die Jahre zur Auswahl, in denen es Buchungen gibt, dazu immer das aktuelle Jahr – auch ältere, nachträglich erfasste Jahre. Bei abweichendem Wirtschaftsjahr zählt zusätzlich das Jahr davor.
+
 ---
 
 ## GoBD-Export
