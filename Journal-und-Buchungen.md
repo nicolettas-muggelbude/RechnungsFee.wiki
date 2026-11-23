@@ -19,7 +19,7 @@ Das Journal erfasst alle Einnahmen und Ausgaben GoBD-konform. Einträge sind nac
 | Betrag (brutto) | Gesamtbetrag inkl. USt |
 | USt-Satz | Wird automatisch aus der Kategorie vorgeschlagen |
 | Datum | Buchungsdatum – wird automatisch mit dem heutigen Datum vorbelegt, **außer** wenn der aktuelle Filter einen Zeitraum zeigt, der heute nicht enthält (z. B. Vorjahr, vergangener Monat) – dann bleibt das Feld leer und muss bewusst eingetragen werden |
-| Zahlungsart | Bar / Karte / PayPal / Überweisung, bei Ausgaben zusätzlich **Privat bezahlt** (siehe unten) |
+| Zahlungsart | Bar / Karte / PayPal / Überweisung, bei Ausgaben zusätzlich **Privat bezahlt** (siehe unten). Vorausgewählt ist die zuletzt gebuchte Zahlungsart (außer „Privat bezahlt“) |
 | Kategorie | Pflicht – bestimmt die steuerliche Zuordnung; optional mit SKR03/04-Kontonummer (→ [Buchungsanzeige](Unternehmen-einrichten#buchungsanzeige)) |
 | Beschreibung | Freitext |
 | Kunde | Optional, nur bei Einnahmen |

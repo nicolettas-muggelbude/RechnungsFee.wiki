@@ -440,7 +440,7 @@ Ein Klick auf eine Zeile öffnet die jeweilige Eingangsrechnung direkt zum Buche
 ## Zahlung buchen
 
 1. Rechnung öffnen → **„Zahlung buchen"**
-2. Betrag, Datum, Zahlungsart (Bar / Karte / PayPal / Überweisung) wählen – über dem Datumsfeld stehen drei Schnellauswahl-Knöpfe (**Heute** / **Rechnungsdatum** / **Leistungsdatum**, letzterer nur wenn ein Leistungszeitraum hinterlegt ist); die zuletzt genutzte Auswahl wird für den nächsten Zahlungsdialog vorausgewählt
+2. Betrag, Datum, Zahlungsart (Bar / Karte / PayPal / Überweisung) wählen – über dem Datumsfeld stehen drei Schnellauswahl-Knöpfe (**Heute** / **Rechnungsdatum** / **Leistungsdatum**, letzterer nur wenn ein Leistungszeitraum hinterlegt ist); die zuletzt genutzte Auswahl wird für den nächsten Zahlungsdialog vorausgewählt. Auch die Zahlungsart steht beim nächsten Mal auf der zuletzt gebuchten (außer „Privat bezahlt“)
 3. Bei Eingangsrechnungen: Kategorie auswählen (oder Splitbuchung auf mehrere Kategorien)
 4. **„Bestätigen"**
 
