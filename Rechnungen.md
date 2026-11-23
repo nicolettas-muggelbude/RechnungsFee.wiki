@@ -617,7 +617,7 @@ Im jeweiligen Formular (Rechnung, Angebot, Auftrag, Proforma) gibt es die Felder
 
 ### Markdown-Formatierung
 
-Beide Textfelder unterstützen einfache Textformatierung:
+Beide Textfelder unterstützen einfache Textformatierung. Über jedem Feld gibt es eine kleine Formatierleiste: Text markieren und **F** (fett) oder *K* (kursiv) anklicken – oder Strg+B bzw. Strg+I drücken. Ein zweiter Klick nimmt die Formatierung wieder weg. Unter dem Feld zeigt eine Vorschau, wie der Text im PDF erscheint. Die Zeichen kannst du auch weiterhin selbst tippen:
 
 | Syntax | Ergebnis |
 |--------|----------|

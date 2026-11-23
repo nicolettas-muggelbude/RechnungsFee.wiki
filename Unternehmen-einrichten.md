@@ -350,7 +350,7 @@ Vorlage mit **„Zurücksetzen"** auf den eingebauten Standard zurücksetzen.
 
 Die Signatur wird automatisch unter jeden versendeten Text gesetzt.
 
-**Markdown wird unterstützt** – klick auf **„Markdown-Hilfe"** für eine Übersicht der Syntax:
+**Markdown wird unterstützt** – die Formatierleiste über dem Feld setzt fett (Strg+B), kursiv (Strg+I) und Links (Strg+K). Für eine Übersicht der Syntax klick auf **„Markdown-Hilfe"**:
 
 | Syntax | Ergebnis |
 |--------|---------|
