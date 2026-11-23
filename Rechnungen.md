@@ -972,7 +972,7 @@ Sobald die Rechnung **finalisiert** ist, ist der Beleg der archivierte Originalb
 - Angebote, Aufträge und Proforma-Rechnungen sind keine Buchungsbelege, ihr Beleg bleibt änderbar.
 - Im Journal gilt dasselbe: nach dem Festschreiben der Buchung ist der Beleg gesperrt.
 
-Nach der Rechnungsnummer des Lieferanten (externe Belegnummer) kannst du in der Rechnungsliste und im Journal suchen.
+Nach der Rechnungsnummer des Lieferanten (externe Belegnummer) kannst du in der Rechnungsliste und im Journal suchen. In der Liste der Eingangsrechnungen steht sie als zweite Zeile („Lief.-Nr.“) unter der eigenen Nummer.
 
 ### PDF/A-Archivierung
 
