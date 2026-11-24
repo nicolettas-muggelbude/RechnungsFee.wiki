@@ -99,5 +99,5 @@ Eine **nicht verrechnete** Abschlagsrechnung (z. B. bei einem abgebrochenen Proj
 
 - **Nummernkreis** `AR-YY####` – konfigurierbar unter **Einstellungen → Nummernkreise**
 - **Kontokorrent** zeigt bei einer Abschlagsrechnung immer den tatsächlich gezahlten Betrag (inkl. Überzahlung) als Zahlungszeile – ein daraus entstehendes Guthaben ergibt sich automatisch aus der Saldo-Summe, nicht als eigener Posten
-- **ZUGFeRD** – eine Abschlagsrechnung wird wie eine normale Rechnung exportiert; eine Schlussrechnung mit Abzugszeilen ebenfalls, allerdings ohne eigene BT-113-Vorauszahlungsreferenz (geplant für eine spätere Version)
+- **E-Rechnung (ZUGFeRD/XRechnung)** – eine Abschlagsrechnung wird wie eine normale Rechnung exportiert. In der Schlussrechnung stehen die Positionen der gesamten Leistung, die verrechneten Abschlagsrechnungen gehen als bereits gezahlter Betrag in das Feld für Vorauszahlungen. Weil dieses Feld die Steuer nicht aufteilen kann, steht die Aufstellung je Abschlagsrechnung (netto, USt, brutto) zusätzlich als Bemerkung in der E-Rechnung. Bei genau einer Abschlagsrechnung verweist die E-Rechnung außerdem auf deren Nummer und Datum.
 - **Bank-Import:** eine Rückerstattung auf eine negative Schlussrechnung wird vom automatischen Bankabgleich aktuell noch nicht selbstständig erkannt – die manuelle Buchung über den Zahlungsdialog funktioniert bereits
