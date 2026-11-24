@@ -56,6 +56,23 @@ Der Abzug richtet sich nach dem, was **tatsächlich auf die Abschlagsrechnung ei
 
 Eine Überzahlung fließt also **vollständig** in den Abzug ein – sie ist genauso Teil der Gesamtrechnung wie eine Unterzahlung. Eine dafür separat bestehende Kundenguthaben-Forderung (sichtbar unter [Kontokorrent → Guthaben verrechnen](Kontokorrent#guthaben-verrechnen)) wird beim Verrechnen automatisch geschlossen, damit dieselbe Überzahlung nicht doppelt verwendet werden kann.
 
+### So sieht die Schlussrechnung aus (PDF)
+
+In der Schlussrechnung müssen die bereits gezahlten Beträge **mit der darin enthaltenen Umsatzsteuer** abgezogen werden (§ 14 Abs. 5 UStG). Die Abzüge stehen deshalb nicht in der Positionstabelle, sondern im Summenblock:
+
+| Zeile | Beispiel |
+|---|---|
+| Leistung gesamt netto | 1.000,00 € |
+| zzgl. USt 19 % | 190,00 € |
+| Gesamtbetrag der Leistung | 1.190,00 € |
+| abzgl. Abschlagsrechnung AR-260001 vom 01.10.2026 | −595,00 € |
+| *darin netto 500,00 € · USt 19 % 95,00 €* | |
+| Restbetrag netto | 500,00 € |
+| Umsatzsteuer | 95,00 € |
+| **Zu zahlen** | **595,00 €** |
+
+Jede verrechnete Abschlagsrechnung bekommt eine eigene Zeile. Bei mehreren Steuersätzen steht die Steuer je Satz da. Kleinunternehmer sehen nur Gesamtbetrag, Abzüge und den zu zahlenden Betrag. Noch nicht bezahlte Abschlagsrechnungen (Abzug 0 €) erscheinen nicht. Das gilt für beide Rechnungsvorlagen, für Netto- und Bruttorechnungen.
+
 ### Negative Schlussrechnung (Überdeckung)
 
 Übersteigt die Summe der verrechneten Abschlagsrechnungen die tatsächliche Gesamtleistung, wird die Schlussrechnung **negativ** – der Kunde hat dann de facto ein Guthaben. Das ist ein gültiger, speicherbarer Zustand (kein Fehler). Eine Zahlung auf eine solche Rechnung ist eine **Rückerstattung** an den Kunden statt einer Einnahme (das PDF zeigt entsprechend „Erstattungsbetrag“/„Wir erstatten Ihnen …“ statt „noch zu zahlen“, bei Barzahlung wird der Kassenstand geprüft).
