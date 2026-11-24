@@ -209,9 +209,11 @@ Unter jeder Kategorie stehen die **einzelnen Buchungen** mit Datum, Beschreibung
 
 ### Anlage AVEÜR (Abschreibungen)
 
-Anlagegüter (KFZ, EDV, Maschinen) werden **nicht** direkt in der EÜR als Ausgabe erfasst – stattdessen fließt die jährliche AfA automatisch in **Zeile 36** ein, sobald die Güter im **[Anlagenverzeichnis](Anlage-AVEÜR)** erfasst sind. Eine blaue Info-Box in der EÜR zeigt den übernommenen Betrag.
+Anlagegüter (KFZ, EDV, Maschinen) werden **nicht** direkt in der EÜR als Ausgabe erfasst – stattdessen fließt die jährliche AfA automatisch in **Zeile 33** (AfA auf bewegliche Wirtschaftsgüter) ein, sobald die Güter im **[Anlagenverzeichnis](Anlage-AVEÜR)** erfasst sind. Eine blaue Info-Box in der EÜR zeigt den übernommenen Betrag.
 
-Wenn Anlagezugänge im Journal vorhanden sind, aber noch kein Gut im Anlagenverzeichnis erfasst ist, erscheint ein amber-Hinweis mit dem Link zur Anlage AVEÜR.
+Die **Vorsteuer** aus dem Kauf eines Anlageguts zählt trotzdem sofort: Sie steht in **Zeile 57** (Abziehbare Vorsteuerbeträge) im Jahr der Zahlung, genau wie bei jeder anderen Ausgabe.
+
+Wenn Anlagezugänge im Journal vorhanden sind, aber noch kein Gut im Anlagenverzeichnis erfasst ist, erscheint ein amber-Hinweis mit dem Link zur Anlage AVEÜR. Der genannte Betrag sind die Anschaffungskosten: netto, bei Kleinunternehmern (ohne Vorsteuerabzug) brutto. Diesen Betrag trägst du im Anlagenverzeichnis als Kaufpreis ein.
 
 ### PDF-Export
 
