@@ -24,6 +24,8 @@ Folgende Widgets sind **immer sichtbar** (Schloss-Symbol 🔒) und können nicht
 
 > **Zufluss-Monitor:** Dieses Widget erscheint nur, wenn unter Stammdaten → Unternehmen die Option „Transferleistungen" aktiviert ist.
 
+> **Rechnungspostfach:** Erscheint nur bei aktiviertem [Rechnungspostfach](Rechnungen#rechnungen-aus-dem-mailpostfach-übernehmen), solange abgerufene Rechnungen noch nicht übernommen sind. Es listet Absender, Betreff und Datum; ein Klick öffnet direkt das Postfach-Fenster unter Eingangsrechnungen. Zusammen mit dem Abrufintervall siehst du so neue Rechnungsmails, ohne die Seite Eingangsrechnungen zu öffnen.
+
 > **Cockpit-Widget:** Zeigt Einnahmen, Ausgaben und Gewinn des aktuellen Monats mit Trendpfeil gegenüber dem Vorjahresmonat. → [Cockpit](Cockpit#dashboard-widget-cockpit)
 
 ## Schnellzugriff-Links

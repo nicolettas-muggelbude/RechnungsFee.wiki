@@ -379,6 +379,7 @@ Kommen deine Eingangsrechnungen per Mail, kann RechnungsFee die Anhänge direkt 
 | Benutzername, Passwort | Zugangsdaten des Postfachs; bei Gmail ein **App-Passwort** |
 | Ordner | Aus welchem Ordner abgerufen wird – Standard `INBOX` (Posteingang) |
 | Beim Start automatisch abrufen | Ruft das Postfach einmal bei jedem Start von RechnungsFee ab (Standard aus) |
+| Während RechnungsFee läuft abrufen | Ruft das Postfach zusätzlich alle 15, 30 oder 60 Minuten im Hintergrund ab (Standard: nicht automatisch). Neue Rechnungen zeigt das [Dashboard](Dashboard). Fehler beim Hintergrundabruf (z. B. kein Netz) erscheinen nicht als Meldung, sondern erst beim Abruf von Hand |
 | Selbstsigniertes Zertifikat akzeptieren | Nur für einen vertrauenswürdigen eigenen Mailserver; Zertifikat wird beim ersten Abruf gemerkt, wie beim [SMTP-Versand](E-Mail-Versand) |
 
 Nach dem Speichern prüft **„Verbindung testen"** Anmeldung und Ordner – ohne etwas im Postfach zu verändern.
