@@ -49,10 +49,21 @@ Frei getippte Positionen ohne Artikel bleiben in der Spalte leer. Die Einstellun
 > **Tipp:** Deine eigene Artikelnummer trägst du unter **Stammdaten → Artikel → Artikelcode** ein (bei allen Artikeltypen). Sie erscheint dann auch in der Artikelliste und bei der Artikelauswahl. Die automatisch vergebene Nummer bleibt daneben bestehen und wird intern für Suche und Verknüpfungen genutzt.
 
 ### Positionsnummern (Spalte „Pos.")
-Unter **Einstellungen → Rechnungsvorlagen** kannst du für die Standard-Vorlage **„Positionsnummern anzeigen"** einschalten. Das PDF bekommt dann ganz links eine Spalte „Pos." mit 1, 2, 3 … – praktisch, wenn du mit deinem Kunden über einzelne Positionen sprichst. Die Nummern gelten für Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Lieferscheine und Gutschriften.
+Unter **Einstellungen → Rechnungsvorlagen** kannst du **„Positionsnummern anzeigen"** einschalten. Das PDF bekommt dann ganz links eine Spalte „Pos." mit 1, 2, 3 … – praktisch, wenn du mit deinem Kunden über einzelne Positionen sprichst. Die Nummern gelten für Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Lieferscheine und Gutschriften.
 
-- Standardmäßig aus; die Vorlage „Sandra grün" zeigt die Spalte immer.
+- Gilt für beide Vorlagen. Standardmäßig aus; wer beim Update auf v0.7.14 „Sandra grün" gewählt hatte, bekommt den Schalter eingeschaltet, weil diese Vorlage die Spalte bis dahin immer zeigte.
 - Die Einstellung wird beim Finalisieren mit eingefroren – bereits finalisierte Dokumente sehen danach genauso aus wie vorher.
+
+### Leistungsdatum je Position (Spalte „Datum")
+Für Sammelrechnungen, z. B. eine Monatsrechnung über mehrere Einsätze, schaltest du unter **Einstellungen → Rechnungsvorlagen → „Leistungsdatum je Position"** ein eigenes Datum für jede Position ein.
+
+- Im Formular (Rechnung, Angebot, Auftrag, Proforma) erscheint vor der Beschreibung eine Spalte „Datum". Das Feld ist freiwillig.
+- Im PDF steht die Spalte „Datum" nach „Pos.". Hat eine Position kein eigenes Datum, steht dort der Leistungsbeginn der Rechnung, sonst das Rechnungsdatum.
+- Ist auf der Rechnung kein Leistungszeitraum eingetragen, bildet RechnungsFee ihn beim Speichern aus dem frühesten und dem spätesten Positionsdatum. Ein eingetragener Zeitraum bleibt unverändert.
+- In der E-Rechnung (ZUGFeRD/XRechnung) steht das Datum als Leistungszeitraum der jeweiligen Position.
+- Das Datum wandert bei allen Umwandlungen mit (Angebot → Auftrag → Rechnung, Lieferschein, Gutschrift, Ersatzrechnung). Wiederkehrende Rechnungen haben kein Positionsdatum, weil sich das Datum jeden Monat ändert.
+- Eine Uhrzeit gibt es nicht. Wenn du sie brauchst, schreib sie in die Beschreibung.
+- Gilt für beide Vorlagen. Wer beim Update auf v0.7.14 „Sandra grün" gewählt hatte, bekommt den Schalter eingeschaltet, weil diese Vorlage die Spalte bis dahin immer zeigte. Bereits finalisierte Dokumente bleiben unverändert.
 
 ### Menge anpassen
 
