@@ -35,6 +35,26 @@ Dokumentenpakete (AGB, DSE, Leistungsverzeichnis) lassen sich über diesen Weg g
 
 ---
 
+## Kopie im Ordner „Gesendet“ (IMAP)
+
+SMTP kann Mails nur verschicken. Eine Kopie im Ordner „Gesendet“ deines Mailkontos legt ein Mailprogramm normalerweise selbst danach per IMAP ab. Bei Mails, die RechnungsFee direkt verschickt, fehlt diese Kopie deshalb zunächst.
+
+Das kannst du einschalten:
+
+**Einstellungen → Unternehmen → E-Mail → „Kopie im Ordner „Gesendet“ ablegen (IMAP)“**
+
+- **IMAP-Server:** meist wie der SMTP-Server, nur mit `imap.` statt `smtp.` vorne. Beim Einschalten trägt RechnungsFee das schon so vor.
+- **IMAP-Port:** 993 (SSL/TLS) oder 143 (STARTTLS).
+- **Benutzername und Passwort** übernimmt RechnungsFee vom Mailversand. Bei fast allen Anbietern sind sie für IMAP dieselben.
+
+RechnungsFee sucht den Ordner, den der Server als „Gesendet“ kennzeichnet, sonst einen Ordner mit einem üblichen Namen (Gesendet, Sent, Gesendete Elemente …). Die Kopie wird als gelesen abgelegt. Am einfachsten prüfst du die Einstellung nach dem Speichern mit der **Testmail**.
+
+> **Gmail und Outlook:** Nicht einschalten. Diese Anbieter legen per SMTP gesendete Mails selbst in „Gesendet“ ab, sonst steht jede Mail doppelt da.
+
+Klappt die Ablage einmal nicht (Server nicht erreichbar, Ordner nicht gefunden), ist die Mail trotzdem verschickt. Der Versanddialog zeigt dann einen gelben Hinweis mit dem Grund.
+
+---
+
 ## Thunderbird als Alternative
 
 **Einstellungen → Unternehmen → E-Mail → Thunderbird für den Mailversand nutzen**
