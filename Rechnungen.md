@@ -681,6 +681,20 @@ Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original v
 
 > **Hinweis:** Ob die Mail tatsächlich im „Gesendet"-Ordner des Mailprogramms landet, hängt vom Anbieter ab. Gmail und Outlook speichern gesendete Mails automatisch; bei anderen Anbietern oder eigenen Servern ist das nicht garantiert. Der Zeitstempel in RechnungsFee ist der zuverlässige Nachweis.
 
+### Verlauf: was wann mit dem Dokument passiert ist
+
+Jedes Drucken, PDF-Öffnen und jeder Mailversand wird festgehalten, nicht nur der erste. Du siehst das an drei Stellen:
+
+- **Rechnungsliste:** Die Spalte **„Versand“** zeigt, wie das Dokument zuletzt rausging: 🖨️ gedruckt bzw. PDF geöffnet, ✉️ per Mail (SMTP) gesendet, 📤 an Thunderbird oder das Mailprogramm übergeben, – noch nicht. Fährst du mit der Maus darüber, siehst du Datum, Uhrzeit und Empfänger. Mit **„Noch nicht versendet“** neben dem Statusfilter blendest du alles aus, was schon rausging. Praktisch, wenn du mehrere Rechnungen nacheinander verschickst.
+- **Detailansicht:** Unter **„Verlauf“** stehen alle Ereignisse des Dokuments, neueste zuerst, mit Empfänger, Betreff und ob es das Original oder eine Kopie war. Mahnungen zu dieser Rechnung erscheinen hier ebenfalls.
+- **Kunden- und Lieferantenstamm:** Der Reiter **„Verlauf“** zeigt alles, was du diesem Kunden bzw. Lieferanten geschickt hast, über alle Dokumente hinweg (Rechnungen, Angebote, Aufträge, Proforma, Lieferscheine, Gutschriften, Mahnungen).
+
+**Was „übergeben“ bedeutet:** Beim Versand über SMTP weiß RechnungsFee, dass die Mail rausging („Per Mail gesendet“). Bei Thunderbird oder dem Standard-Mailprogramm öffnet RechnungsFee nur das Mailfenster. Ob du dort auf „Senden“ klickst, sieht RechnungsFee nicht, deshalb heißt der Eintrag „An Thunderbird übergeben“ bzw. „An das Mailprogramm übergeben“.
+
+**Dokumente von vor dem Verlauf:** Für sie gibt es keinen nachträglich erfundenen Verlauf. Bereits ausgegebene Dokumente bekommen einen Eintrag „Ausgegeben (Weg nicht erfasst)“ mit dem bekannten Zeitpunkt der ersten Ausgabe, bereits versendete Mahnungen einen Eintrag „Mahnung versendet“.
+
+**Datenschutz:** Anonymisierst du einen Kunden oder Lieferanten, entfernt RechnungsFee dessen Mailadressen und Betreffzeilen aus dem Verlauf. Dass ein Dokument gedruckt oder versendet wurde, bleibt am Dokument sichtbar.
+
 ### ZUGFeRD-Anhänge (rechnungsbegleitende Dokumente)
 
 Optionales Feature, aktivierbar unter **Einstellungen → Unternehmen → Funktionen** („ZUGFeRD-Anhänge aktivieren"). Damit lassen sich rechnungsbegleitende Dokumente – z. B. ein Stundennachweis oder ein Vertrag – direkt an eine Ausgangsrechnung anhängen. Beim ZUGFeRD-Export werden sie automatisch mit in die PDF/A-3 eingebettet, statt separat verschickt werden zu müssen – und zwar doppelt (ab v0.7.11):
