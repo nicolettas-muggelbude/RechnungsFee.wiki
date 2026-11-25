@@ -22,12 +22,50 @@ Genau dann – sobald mehr als ein Profil existiert – erscheint zusätzlich de
 
 Der Wechsel wirkt erst **nach dem Neustart** – das ist kein Zwischenschritt, den man überspringen könnte. RechnungsFee lädt seinen Datenpfad einmalig beim Start; ohne Neustart würde die Oberfläche mit dem neuen Profil weiterlaufen, während einzelne Programmteile noch Daten des alten Profils verwenden.
 
+Hat das Zielprofil ein [Passwort](#passwort-je-profil), fragt RechnungsFee es vor dem Neustart ab. Nach dem Neustart wirst du nicht noch einmal gefragt.
+
+---
+
+## Profilauswahl beim Start
+
+Unter **Profile** kannst du **„Profilauswahl beim Start anzeigen"** einschalten. RechnungsFee zeigt dann beim Start eine Auswahlliste aller Profile, das zuletzt benutzte ist vorausgewählt.
+
+- Bleibst du beim vorausgewählten Profil, geht es direkt weiter.
+- Wählst du ein anderes, startet RechnungsFee einmal kurz neu und öffnet dann dieses Profil.
+- Profile mit Passwort sind in der Liste mit 🔒 markiert, darunter erscheint das Passwortfeld.
+
+Der Wechsel über die Seitenleiste funktioniert unabhängig davon weiter wie bisher.
+
+---
+
+## Passwort je Profil
+
+Jedes Profil kann ein **eigenes Passwort** bekommen, muss aber nicht. Profile ohne Passwort öffnen sich wie bisher ohne Abfrage.
+
+- **Beim Anlegen:** Feld „Passwort (optional)" ausfüllen.
+- **Nachträglich:** Seitenleiste → **Profile** → 🔑 neben dem Profil. Dort kannst du ein Passwort festlegen, ändern oder entfernen. Zum Ändern und Entfernen brauchst du das bisherige Passwort.
+- Mindestens 4 Zeichen.
+
+Hat das aktive Profil ein Passwort, fragt RechnungsFee es bei jedem Start ab, auch wenn die Profilauswahl ausgeschaltet ist. Bis zur richtigen Eingabe gibt RechnungsFee keine Daten dieses Profils heraus.
+
+> ⚠️ **Zugangssperre, keine Verschlüsselung.** Das Passwort verhindert, dass jemand an deinem Rechner einfach RechnungsFee öffnet und deine Buchhaltung sieht, zum Beispiel Familienmitglieder oder Kollegen. Datenbank, Belege und Backups liegen aber weiterhin **unverschlüsselt** im Profilordner. Wer Zugriff auf deinen Benutzerordner hat, kann sie lesen. Gegen Verlust oder Diebstahl des Geräts hilft nur die Festplattenverschlüsselung des Betriebssystems: **BitLocker** (Windows), **FileVault** (macOS) oder **LUKS** (Linux, meist bei der Installation wählbar).
+
+Gespeichert wird nicht das Passwort selbst, sondern nur ein Prüfwert in der Datei `zugang.json` im Profilordner (siehe [Speicherort](#speicherort)). Ein Backup oder eine Wiederherstellung ändert das Passwort deshalb nicht.
+
+### Passwort vergessen
+
+Da die Daten nicht verschlüsselt sind, gehen sie bei einem vergessenen Passwort nicht verloren:
+
+1. RechnungsFee beenden
+2. Im Ordner des Profils die Datei **`zugang.json`** löschen
+3. RechnungsFee starten – das Profil öffnet sich ohne Passwort, unter **Profile** → 🔑 kannst du ein neues festlegen
+
 ---
 
 ## Neues Profil anlegen
 
 1. Seitenleiste → **Profile**
-2. Namen eingeben (z. B. „Freiberuflich" oder „Gewerbe") → **„Anlegen"**
+2. Namen eingeben (z. B. „Freiberuflich" oder „Gewerbe"), optional ein [Passwort](#passwort-je-profil) → **„Anlegen"**
 3. **„Jetzt neu starten"** bestätigen
 
 Das neue Profil startet mit einer **komplett leeren Datenbank**. Nach dem Neustart führt dich der gewohnte **Einrichtungs-Assistent** durch die Ersteinrichtung – genau wie bei der allerersten Installation von RechnungsFee.
