@@ -605,6 +605,12 @@ Gesamtbetrag    750,00 €
 - Rabatte reduzieren den **Nettobetrag** und damit die USt-Bemessungsgrundlage – die USt wird immer auf den Preis **nach** Rabatt berechnet.
 - In der EÜR fließt der tatsächlich vereinnahmte Betrag ein (nach Skonto und Rabatt).
 
+### E-Rechnung (ZUGFeRD/XRechnung)
+
+- **Positionsrabatt:** steckt bereits im Positionsbetrag der E-Rechnung.
+- **Rechnungsrabatt:** steht seit v0.7.14 als Nachlass auf Belegebene in der E-Rechnung, je Steuersatz ein Eintrag mit dem Grund „Rabatt X %“ bzw. „Rabatt“. Positionssumme, Nachlass, Steuer und Zahlbetrag stimmen auf den Cent mit dem PDF überein. Vorher fehlte der Rechnungsrabatt in der E-Rechnung, dort stand der Betrag ohne Rabatt.
+- In einer **Schlussrechnung** gilt der Rechnungsrabatt nur für die Leistung, nicht für die abgezogenen Abschlagsrechnungen (→ [Abschlagsrechnungen](Abschlagsrechnungen)).
+
 ---
 
 ## Einleitungs- und Schlusstext
