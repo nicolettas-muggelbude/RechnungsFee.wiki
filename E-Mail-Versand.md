@@ -153,5 +153,6 @@ Die unter **Unternehmen → E-Mail → Mail-Signatur** hinterlegte Signatur wird
 | `Connection refused` | Host oder Port falsch; Firewall blockiert Verbindung |
 | `SSL/TLS error` | SSL-Toggle passt nicht zum Port (465 = SSL an, 587 = SSL aus) |
 | `Recipient address rejected` | Empfängeradresse ungültig |
+| „Die Mail enthält Zeichen, die der SMTP-Server nicht annimmt“ | Umlaut in Empfänger- oder Absenderadresse. Die genaue Stelle steht in der Protokolldatei `backend.log` (`%APPDATA%\RechnungsFee\profile\<Profil>\logs\`). Ein Umlaut im Namen deines Computers (z. B. „Noël-PC“) ist seit v0.7.14 kein Problem mehr. |
 
 Tipp: Mit der **Testmail-Funktion** (Einstellungen → Unternehmen → E-Mail) lässt sich die SMTP-Verbindung testen, bevor du echte Dokumente versendest.
