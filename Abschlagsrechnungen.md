@@ -28,6 +28,19 @@ Eine Schlussrechnung kann **mehrere** Abschlagsrechnungen gleichzeitig verrechne
 
 Zahlung, Mahnwesen, Storno, Kontokorrent und ZUGFeRD-Export funktionieren danach **genau wie bei einer normalen Rechnung** – eine Abschlagsrechnung ist bis zur Verrechnung ein vollwertiges, eigenständiges Dokument.
 
+### Aus einem Angebot oder Auftrag
+
+Schneller geht es direkt aus dem Projekt: In der Detailansicht eines **Angebots** oder **Auftrags** auf **„→ Abschlagsrechnung“** klicken und entweder einen **Prozentsatz** (z. B. 30 %) oder einen **Bruttobetrag** eintragen.
+
+- Es entsteht ein **Entwurf** mit Kunde, Adressen, Bestellnummer und Leistungszeitraum aus dem Dokument. Die Position heißt z. B. „Abschlag 30 % auf Auftrag AU-260003“ und lässt sich vor dem Finalisieren noch anpassen.
+- Hat das Dokument **mehrere Steuersätze**, wird der Abschlag anteilig auf sie verteilt (je Satz eine Position). Ein Rechnungsrabatt ist bereits eingerechnet.
+- **Mehrere Abschläge** je Angebot/Auftrag sind möglich, zusammen aber höchstens bis zum Gesamtbetrag.
+- Die Detailansicht von Angebot und Auftrag listet alle zugehörigen Abschlagsrechnungen mit Status, dazu abgerechneten und offenen Betrag. Der Auftrag bleibt dabei auf „offen“.
+- Wird aus einem Angebot ein Auftrag, laufen weitere Abschläge über den Auftrag. Die Abschläge des Angebots zählen dort mit.
+- Ein Angebot oder Auftrag mit Abschlagsrechnungen lässt sich nicht mehr löschen.
+
+Die **Schlussrechnung** entsteht dann wie gewohnt über **„→ Rechnung“** im Angebot bzw. Auftrag. Bezahlte Abschläge des Projekts trägt RechnungsFee dabei **automatisch** als Abzug ein (siehe unten). Noch unbezahlte bleiben außen vor und lassen sich im Formular über die Auswahl von Hand hinzufügen.
+
 > **Leistungszeitraum beachten:** Hat ein Kunde mehrere parallele Projekte, grenzt der Leistungszeitraum der Abschlagsrechnung sie auseinander – die Schlussrechnung zeigt im Auswahl-Dialog später nur Abschlagsrechnungen mit überlappendem Leistungszeitraum an, damit nichts aus einem anderen Projekt versehentlich mitgewählt wird.
 
 ---
