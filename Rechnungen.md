@@ -356,6 +356,31 @@ Kaufst du eine Dienstleistung von einem ausländischen Anbieter (z. B. Google Ad
 | **PDF (gescannt) / Foto** | ✅ Mit Tesseract OCR | Kassenbons, Handy-Fotos, eingescannte Rechnungen |
 | **POS-Kassenbon** | ✅ Automatisch | Erkennt Kassenbon-Layout (Beleg-Nr., USt-Tabelle) |
 
+### E-Rechnungen lesbar anzeigen
+
+Eine XRechnung ist eine reine XML-Datei, und auch in einer ZUGFeRD-PDF stecken die maßgeblichen Daten in der eingebetteten XML. Mit **„Lesbar anzeigen“** zeigt RechnungsFee diese Daten als übersichtliche Seite (seit v0.7.14):
+
+- Rechnungsdaten (Nummer, Datum, Fälligkeit, Leistungszeitraum, Leitweg-ID, Bestellnummer)
+- Verkäufer und Käufer mit Anschrift, USt-IdNr./Steuernummer und Kontakt
+- Positionen, Nachlässe und Zuschläge, Steuer je Satz, Summen bis zum Zahlbetrag
+- Zahlungsangaben (IBAN, Verwendungszweck, Zahlungsbedingungen), Bemerkungen, eingebettete Anhänge
+
+Oben steht das Ergebnis einer **Rechenprüfung**: Ergeben die Positionen, Nachlässe, Steuer und Summen nicht dieselben Beträge wie angegeben, wird die Abweichung genannt. Eine Prüfung nach den offiziellen XRechnung-Regeln (KoSIT-Validator) ersetzt das nicht.
+
+Zu finden ist die Ansicht:
+
+| Wo | Knopf |
+|----|-------|
+| Eingangsrechnung mit XML-Beleg | „🧾 Lesbar anzeigen“ unter dem Beleg |
+| Importdialog (ZUGFeRD/XRechnung erkannt) | „🧾 Lesbar anzeigen“ neben dem Format |
+| Rechnungspostfach, XML-Anhang | „Lesbar“ (der Knopf „XML“ zeigt die Rohdaten) |
+| Eigene Rechnung an einen ZUGFeRD-Kunden | „Daten ansehen“ neben ZUGFeRD ✓ |
+| Eigene Rechnung an einen öffentlichen Auftraggeber | „Ansehen“ neben „XRechnung (XML)“ |
+
+Bei eigenen Rechnungen zeigt die Ansicht, was tatsächlich verschickt wurde (archivierte XRechnung bzw. die XML im versendeten PDF). Wurde noch nichts verschickt, zeigt sie den aktuellen Stand, ohne etwas zu archivieren.
+
+Inhalte fremder Dateien werden dabei nur als Text dargestellt, nie als Webseite ausgeführt.
+
 ### OCR für gescannte Belege und Kassenbons
 
 Kassenbons, Handy-Fotos und eingescannte Rechnungen enthalten keinen digitalen Text – RechnungsFee nutzt dafür **Tesseract OCR**, um den Text zu erkennen.
