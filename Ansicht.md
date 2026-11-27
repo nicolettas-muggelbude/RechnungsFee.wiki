@@ -21,14 +21,14 @@ Betrifft alle Seiten mit einem Zwei-Spalten-Layout – also Listenbereich links 
 
 - Rechnungen, Angebote, Aufträge, Proforma, Lieferscheine, Wiederkehrend
 - Kunden, Lieferanten, Artikel
-- Buchungsvorlagen, Anlageverzeichnis
+- Buchungsvorlagen, Anlageverzeichnis, Mahnwesen
 
 | Option | Verhalten |
 |--------|-----------|
-| **Automatisch** (Standard) | Die Listen-Spalte nimmt ein Drittel der Breite ein, das Detail-Panel den Rest. |
-| **Manuell verschiebbar** | Zwischen Liste und Panel erscheint eine schmale Trennlinie. Diese lässt sich per Maus nach links oder rechts ziehen. Die eingestellte Breite wird pro Seite gespeichert und beim nächsten Öffnen wiederhergestellt. |
+| **Automatisch** (Standard) | Beim Bearbeiten nimmt die Liste ein Drittel der Breite ein, das Formular den Rest. Die Detailansicht (Eintrag in der Liste angeklickt) hat eine feste Breite. |
+| **Manuell verschiebbar** | Zwischen Liste und Formular bzw. Detailansicht erscheint eine schmale Trennlinie. Diese lässt sich per Maus nach links oder rechts ziehen, ein Doppelklick auf die Trennlinie der Detailansicht stellt die Standardbreite wieder her. Die eingestellte Breite wird pro Seite gespeichert und beim nächsten Öffnen wiederhergestellt – getrennt für Formular und Detailansicht. |
 
-> Die Trennlinie erscheint nur wenn rechts ein Formular oder Detail-Panel geöffnet ist – nicht in der reinen Listenansicht.
+> Die Trennlinie erscheint nur wenn rechts ein Formular oder die Detailansicht geöffnet ist – nicht in der reinen Listenansicht. Die Detailansicht lässt sich erst seit v0.7.14 verschieben (Issue #599), vorher nur das Formular.
 
 ---
 
