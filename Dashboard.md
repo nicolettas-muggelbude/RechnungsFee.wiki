@@ -28,6 +28,20 @@ Folgende Widgets sind **immer sichtbar** (Schloss-Symbol 🔒) und können nicht
 
 > **Cockpit-Widget:** Zeigt Einnahmen, Ausgaben und Gewinn des aktuellen Monats mit Trendpfeil gegenüber dem Vorjahresmonat. → [Cockpit](Cockpit#dashboard-widget-cockpit)
 
+## Warum zeigen Kacheln, Cockpit und EÜR unterschiedliche Beträge?
+
+Auf dem Dashboard stehen zwei Zahlenreihen, die bewusst unterschiedlich rechnen. Das ⓘ neben der Überschrift zeigt jeweils den Rechenweg.
+
+| | Kacheln „Zahlungseingänge / Zahlungsausgänge / Saldo“ | Cockpit-Widget „Einnahmen / Ausgaben / Gewinn“ | EÜR |
+|---|---|---|---|
+| Zeitraum | Dashboard-Filter (Monat, Tag, Zeitraum oder Jahr) | immer der laufende Monat | Wirtschaftsjahr |
+| Beträge | brutto, so wie das Geld geflossen ist | netto | netto, Umsatzsteuer in eigener Zeile |
+| Was zählt | alle Buchungen außer Privatbuchungen und durchlaufenden Posten, also auch Anlagekäufe, Umsatzsteuer-Zahlungen/-Erstattungen und Kategorien ohne EÜR-Zeile | nur Kategorien mit EÜR-Zeile, ohne Anlagekäufe, Umsatzsteuer-Zeilen und Vorsteuer | EÜR-Zeilen, Abschreibung statt Kaufpreis |
+
+Die Kacheln beantworten also „wie viel Geld ist geflossen?“, Cockpit und EÜR „was zählt für den Gewinn?“. Vergleichst du Beträge, achte zuerst auf den Zeitraum: Das Cockpit-Widget zeigt immer nur den laufenden Monat.
+
+Bis v0.7.13 hießen die Kacheln „Betriebseinnahmen / Betriebsausgaben“ (Issue #603).
+
 ## Schnellzugriff-Links
 
 Im Konfigurationsdialog können eigene Buttons angelegt werden – für Online-Banking, ELSTER, Behördenportale oder lokale Programme.
