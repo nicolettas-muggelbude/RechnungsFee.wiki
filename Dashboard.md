@@ -42,6 +42,21 @@ Die Kacheln beantworten also „wie viel Geld ist geflossen?“, Cockpit und EÜ
 
 **Kachel anklicken:** Ein Klick auf eine Kachel öffnet das [Journal](Journal-und-Buchungen) mit demselben Zeitraum. „Zahlungseingänge“ filtert dort auf Einnahmen, „Zahlungsausgänge“ auf Ausgaben, „Saldo“ zeigt beides. Andere Journal-Filter (Kategorie, Zahlungsart, Suche) werden dabei zurückgesetzt. Im Journal stehen zusätzlich Privatbuchungen und durchlaufende Posten, die in den Kacheln nicht mitzählen. Die Summe im Journal kann deshalb etwas höher sein.
 
+### „Woher kommt der Unterschied zum Cockpit?“
+
+Der Link neben dem Zeitraum über den Kacheln öffnet eine Aufschlüsselung für **genau den Zeitraum der Kacheln**:
+
+- Oben stehen Kachel (brutto) und Cockpit (netto) für Eingänge/Einnahmen und Ausgänge/Ausgaben mit dem Unterschied.
+- Darunter steht je Kategorie, was in der Kachel zählt, was davon im Cockpit ankommt und **warum** es abweicht, zum Beispiel:
+  - *Im Cockpit netto:* Umsatzsteuer bzw. abziehbare Vorsteuer herausgerechnet
+  - *Anlagekauf:* zählt in der EÜR über die Abschreibung, nicht mit dem Kaufpreis
+  - *Umsatzsteuer/Vorsteuer (EÜR-Zeile 17/18/57):* steht in der EÜR, im Cockpit nicht
+  - *Kategorie ohne EÜR-Zeile:* fällt aus Cockpit und EÜR. **Hier lohnt ein Blick**, oft ist die Kategorie falsch gewählt oder ihr fehlt die EÜR-Zeile (Stammdaten → Kategorien).
+- Ein Storno steht bei der Gegenrichtung: Das Storno einer Ausgabe ist ein Zahlungseingang, mindert im Cockpit aber die Ausgaben. Die Spalte „Cockpit“ zeigt das als „… bei Ausgaben“.
+- Ein Klick auf eine Kategorie öffnet ihre Buchungen im Journal (Zeitraum, Richtung und Kategorie gefiltert).
+
+Die Werte im Fenster entsprechen dem Cockpit für denselben Zeitraum. Das Cockpit-Widget auf dem Dashboard zeigt dagegen immer den laufenden Monat; für einen anderen Monat stelle die Kacheln auf diesen Monat.
+
 Bis v0.7.13 hießen die Kacheln „Betriebseinnahmen / Betriebsausgaben“ (Issue #603).
 
 ## Schnellzugriff-Links
