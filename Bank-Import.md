@@ -91,6 +91,17 @@ Wenn du mehrere Bankkonten nutzt, solltest du für jedes Konto die **IBAN** hint
 
 RechnungsFee erkennt dann beim Import automatisch welchem Konto der CSV-Auszug gehört.
 
+**PayPal und andere Exporte ohne IBAN:** Hier erkennt RechnungsFee das Konto an deiner **eigenen E-Mail-Adresse**. Sie steht im Export in fast jeder Zeile (Spalte „Absender“ oder „Empfänger E-Mail-Adresse“). Trage sie beim Zahlungsdienstleister als Kennung ein:
+
+> Einstellungen → Konten → Zahlungsdienstleister bearbeiten → Feld **Kennung (E-Mail, Account-ID o.ä.)**
+
+- Passt genau ein Konto, ist es vorausgewählt („Konto … über … erkannt“). Mit **„Anderes Konto wählen“** kannst du trotzdem ein anderes nehmen.
+- Passen mehrere Konten (z. B. zwei PayPal-Konten mit derselben Adresse), ist nichts vorausgewählt: Die Liste zeigt nur die passenden Konten, du wählst das richtige aus.
+- Bankkonten und Konten mit Verwendung „Privat“ werden dabei nie vorgeschlagen.
+- Enthält die Datei nur eine einzige Buchung, lässt sich die eigene Adresse nicht sicher bestimmen. Dann wählst du das Konto wie bisher von Hand.
+
+(PR #605, Beitrag von gitmacer)
+
 Für den DATEV-Export kann pro Konto eine eigene **DATEV-Kontonummer** hinterlegt werden (überschreibt das globale `datev_konto_bank`):
 
 > Einstellungen → Konten → Konto bearbeiten → Feld **DATEV-Kontonummer (optional)**
