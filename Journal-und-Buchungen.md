@@ -158,6 +158,15 @@ Das Journal lässt sich filtern nach:
 - Kategorie
 - Zahlungsart (Bar / Unbar)
 
+### Stornierte ausblenden
+
+Nach mehreren Korrekturen stehen für eine einzige Buchung schnell drei, fünf oder mehr Zeilen im Journal (Original, Storno, Neubuchung …). Der Schalter **„Stornierte ausblenden“** blendet jede stornierte Buchung samt ihrem Storno aus, sichtbar bleibt nur die gültige Buchung.
+
+- Das betrifft **nur die Ansicht**. Die Buchungen bleiben unverändert erhalten (GoBD), die Summen oben rechts zählen sie weiterhin mit, und PDF-/CSV-, GoBD- und DATEV-Export enthalten alle Buchungen.
+- Ein Hinweis über der Tabelle zeigt, wie viele Buchungen ausgeblendet sind, mit **„Einblenden“** schaltest du direkt zurück.
+- Das Ketten-Symbol an der gültigen Buchung zeigt weiterhin die komplette Korrektur-Kette inklusive der Stornos.
+- Standard ist **eingeblendet**. Deine Wahl wird pro Gerät gespeichert.
+
 ### Suche
 
 Das Suchfeld ganz links (oder **Strg + F**) durchsucht die Buchungen im gewählten Zeitraum nach Beschreibung, Belegnummer, externer Belegnummer, Rechnungsnummer, Kunde, Lieferant und Kategorie.
