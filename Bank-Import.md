@@ -95,6 +95,8 @@ Für den DATEV-Export kann pro Konto eine eigene **DATEV-Kontonummer** hinterleg
 
 > Einstellungen → Konten → Konto bearbeiten → Feld **DATEV-Kontonummer (optional)**
 
+Das Feld **Kontoinhaber (optional)** am Konto gehört nicht zum Import: Es bestimmt den Empfängernamen im Überweisungs-QR-Code, siehe [Empfängername im QR-Code](Unternehmen-einrichten#empfängername-im-qr-code-kontoinhaber).
+
 ---
 
 ## Transaktionsliste

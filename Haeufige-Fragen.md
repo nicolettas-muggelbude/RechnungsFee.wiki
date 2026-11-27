@@ -68,6 +68,9 @@ Beim Kunden die **USt-ID** eintragen oder **ZUGFeRD aktivieren** → Rechnung er
 **Der Giro-Code zeigt zwei QR-Codes – warum?**
 Wenn auf der Rechnung Skonto hinterlegt ist, erscheinen zwei QR-Codes: links der Skonto-Betrag mit Frist, rechts der Vollbetrag. Kunde scannt den passenden Code je nachdem wann gezahlt wird.
 
+**Die Bank meines Kunden warnt beim QR-Code: „Name passt nicht zum Konto“**
+Im QR-Code steht dein Firmenname. Läuft dein Konto auf einen anderen Namen (z. B. als Einzelunternehmer auf deinen eigenen), trage ihn unter **Einstellungen → Konten** beim Konto mit deiner Rechnungs-IBAN als **Kontoinhaber** ein. → [Empfängername im QR-Code](Unternehmen-einrichten#empfängername-im-qr-code-kontoinhaber)
+
 ---
 
 ## Lieferscheine

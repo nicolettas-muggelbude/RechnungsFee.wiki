@@ -94,6 +94,22 @@ Aktiviert erscheint ein Auswahlfeld **„Beginn Wirtschaftsjahr"** (Monat). Dana
 
 Mit aktivem Giro-Code erscheint auf offenen Ausgangsrechnungen ein EPC-QR-Code (GiroCode). Wenn Skonto gesetzt ist, werden automatisch **zwei QR-Codes** nebeneinander gedruckt – links der Skonto-Betrag mit Frist, rechts der Vollbetrag.
 
+### Empfängername im QR-Code (Kontoinhaber)
+
+Als Empfänger steht im QR-Code dein **Firmenname**, ohne Firmenname dein Vor- und Nachname. Seit Oktober 2025 prüfen Banken vor jeder Überweisung, ob der Empfängername zum Konto passt (Empfängerüberprüfung). Läuft dein Konto auf einen anderen Namen, zum Beispiel als Einzelunternehmer auf deinen eigenen Namen statt auf den Firmennamen, bekommt dein Kunde sonst eine Warnung.
+
+Dann trage den Namen so ein, wie er bei der Bank hinterlegt ist:
+
+> Einstellungen → Konten → Konto mit deiner Rechnungs-IBAN bearbeiten → Feld **Kontoinhaber (optional)**
+
+RechnungsFee nimmt den Kontoinhaber des Kontos, dessen IBAN hier in den Stammdaten steht. Er erscheint:
+- als Empfänger im QR-Code von Rechnungen und Mahnungen,
+- in der Vorlage „Sandra grün“ in der Zeile „Empfänger“ im Zahlungsblock,
+- in der E-Rechnung (ZUGFeRD/XRechnung) als Kontoinhaber,
+- in der Fußzeile als „Kontoinhaber: …“, wenn er vom Firmennamen abweicht.
+
+Leer lassen bedeutet: alles wie bisher. Bereits finalisierte Rechnungen behalten ihren QR-Code (GoBD), der neue Name gilt ab der nächsten finalisierten Rechnung.
+
 **Bankname und BIC automatisch ermitteln:** Button neben dem IBAN-Feld fragt openiban.com (Fremdanbieter) ab und füllt Bank und BIC aus der eingegebenen IBAN. Schlägt die Abfrage fehl (z. B. keine Internetverbindung), bleiben beide Felder zur manuellen Eingabe offen.
 
 ---
