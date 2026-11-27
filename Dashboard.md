@@ -40,6 +40,8 @@ Auf dem Dashboard stehen zwei Zahlenreihen, die bewusst unterschiedlich rechnen.
 
 Die Kacheln beantworten also „wie viel Geld ist geflossen?“, Cockpit und EÜR „was zählt für den Gewinn?“. Vergleichst du Beträge, achte zuerst auf den Zeitraum: Das Cockpit-Widget zeigt immer nur den laufenden Monat.
 
+**Kachel anklicken:** Ein Klick auf eine Kachel öffnet das [Journal](Journal-und-Buchungen) mit demselben Zeitraum. „Zahlungseingänge“ filtert dort auf Einnahmen, „Zahlungsausgänge“ auf Ausgaben, „Saldo“ zeigt beides. Andere Journal-Filter (Kategorie, Zahlungsart, Suche) werden dabei zurückgesetzt. Im Journal stehen zusätzlich Privatbuchungen und durchlaufende Posten, die in den Kacheln nicht mitzählen. Die Summe im Journal kann deshalb etwas höher sein.
+
 Bis v0.7.13 hießen die Kacheln „Betriebseinnahmen / Betriebsausgaben“ (Issue #603).
 
 ## Schnellzugriff-Links
