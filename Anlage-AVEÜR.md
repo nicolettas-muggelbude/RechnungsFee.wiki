@@ -152,7 +152,20 @@ Klick auf ein Anlagegut → **„Abschreibungsplan"** öffnet eine Tabelle mit a
 
 Über die **Jahresauswahl** oben rechts wechselst du das Auswertungsjahr. Die App zeigt die **Gesamt-AfA** – Summe aller aktiven Güter für dieses Jahr.
 
-Dieser Betrag fließt **automatisch** in die EÜR Zeile 33 ein – du musst nichts manuell eintragen. In der EÜR erscheint eine blaue Info-Box mit dem übernommenen Betrag.
+Dieser Betrag fließt **automatisch** in die EÜR Zeile 33 ein – du musst nichts manuell eintragen. In der EÜR erscheint eine blaue Info-Box mit dem übernommenen Betrag. Seit v0.7.15 zeigt auch das [Cockpit](Cockpit#anschaffungen-und-abschreibung-afa) die AfA als Ausgabe.
+
+### Aus einer Buchung eintragen
+
+Hast du eine Anschaffung auf einer Anlage-Kategorie gebucht (z. B. „EDV / Software (Sofortabschreibung)“), aber noch nicht hier erfasst, weisen Cockpit und EÜR darauf hin. **„Jetzt eintragen“** öffnet dieses Formular vorausgefüllt:
+
+| Feld | Woher |
+|------|-------|
+| Bezeichnung | Positionstext der Eingangsrechnung, sonst Buchungstext |
+| Kaufdatum | Rechnungsdatum, sonst Zahlungsdatum |
+| Kaufpreis | netto plus nicht abziehbare Vorsteuer (Kleinunternehmer: brutto) |
+| Typ / Nutzungsdauer | aus der Kategorie, EDV/Software mit 1 Jahr und vollem Abzug |
+
+Das Wirtschaftsgut merkt sich die Buchung. Danach verschwindet der Hinweis, auch wenn du Betrag oder Datum noch anpasst. Ältere Einträge ohne diese Verknüpfung erkennt RechnungsFee an gleichem Betrag und einem Kaufdatum höchstens 120 Tage von der Buchung entfernt.
 
 > **Hinweis:** Deaktivierte Güter (verkauft oder manuell deaktiviert) und Güter ohne Abschreibung im gewählten Jahr (noch nicht angeschafft oder vollständig abgeschrieben) werden nicht berücksichtigt.
 

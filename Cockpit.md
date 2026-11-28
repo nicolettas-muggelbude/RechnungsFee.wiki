@@ -120,5 +120,16 @@ Das Cockpit verwendet ausschließlich die **Journalbuchungen** (wie die EÜR) na
 
 Ausgeschlossen sind:
 - Privatentnahmen und Privateinlagen (erscheinen nicht als Einnahmen/Ausgaben)
-- Anlage-Buchungen (KFZ-Kauf, EDV-Kauf – diese gehören ins [Anlagenverzeichnis](Anlage-AVEÜR))
+- Anlage-Buchungen mit ihrem Kaufpreis (KFZ-Kauf, EDV-Kauf, Software). Sie zählen stattdessen über die Abschreibung, siehe unten.
 - USt-Buchungen (werden separat im Abschnitt „Einnahmen nach USt-Satz" dargestellt)
+
+### Anschaffungen und Abschreibung (AfA)
+
+Anschaffungen wie Software, Computer oder Fahrzeuge sind steuerlich keine normale Ausgabe, sondern werden abgeschrieben. Seit v0.7.15 übernimmt das Cockpit die Abschreibung aus dem [Anlagenverzeichnis](Anlage-AVEÜR) als eigene Ausgabe **„Abschreibungen (AfA)“**, genau wie die EÜR in Zeile 33:
+
+- **Voller Abzug im Kaufjahr** (z. B. Software mit einem Jahr Nutzungsdauer): der ganze Betrag im Kaufmonat.
+- **Lineare AfA:** der Jahresbetrag gleichmäßig verteilt auf die Monate, in denen das Gut im Jahr genutzt wird.
+
+Damit stimmt der Jahresgewinn im Cockpit mit der EÜR überein.
+
+**Noch nicht eingetragen?** Steht eine Anschaffung noch nicht im Anlagenverzeichnis, fehlt sie im Cockpit und in der EÜR als Ausgabe. Cockpit und EÜR zeigen solche Buchungen dann in einem gelben Hinweis. Über **„Jetzt eintragen“** öffnet sich das Anlagenverzeichnis mit Bezeichnung, Kaufdatum und Betrag aus der Buchung. Bei EDV/Software sind ein Jahr Nutzungsdauer und der volle Abzug schon gewählt. Prüfen und bestätigen genügt (Issue #607).
