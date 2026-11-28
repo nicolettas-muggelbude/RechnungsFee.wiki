@@ -86,6 +86,8 @@ In der Schlussrechnung müssen die bereits gezahlten Beträge **mit der darin en
 
 Jede verrechnete Abschlagsrechnung bekommt eine eigene Zeile. Bei mehreren Steuersätzen steht die Steuer je Satz da. Kleinunternehmer sehen nur Gesamtbetrag, Abzüge und den zu zahlenden Betrag. Noch nicht bezahlte Abschlagsrechnungen (Abzug 0 €) erscheinen nicht. Das gilt für beide Rechnungsvorlagen, für Netto- und Bruttorechnungen.
 
+Bis v0.7.14 gingen die Abzüge verloren, wenn der Entwurf der Schlussrechnung im Formular bearbeitet oder von dort finalisiert wurde. Sie standen dann wieder als Minuspositionen in der Tabelle, und die Abschlagsrechnungen galten als nicht verrechnet. Seit v0.7.15 bleibt die Verknüpfung erhalten. Betroffene Schlussrechnungen repariert das Update automatisch, die Beträge bleiben gleich. Ein bereits gedrucktes oder versendetes Original-PDF bleibt so, wie es ausgegeben wurde (Issue #606).
+
 ### Negative Schlussrechnung (Überdeckung)
 
 Übersteigt die Summe der verrechneten Abschlagsrechnungen die tatsächliche Gesamtleistung, wird die Schlussrechnung **negativ** – der Kunde hat dann de facto ein Guthaben. Das ist ein gültiger, speicherbarer Zustand (kein Fehler). Eine Zahlung auf eine solche Rechnung ist eine **Rückerstattung** an den Kunden statt einer Einnahme (das PDF zeigt entsprechend „Erstattungsbetrag“/„Wir erstatten Ihnen …“ statt „noch zu zahlen“, bei Barzahlung wird der Kassenstand geprüft).
