@@ -30,6 +30,16 @@ Beispiel: Ein Kunde hat dieselbe Rechnung zweimal bezahlt und du überweist den 
 
 Beide Buchungen gleichen sich aus. Umsatzsteuer wird dabei nicht berechnet, und auf dem Dashboard zählen sie nicht als Einnahme oder Ausgabe.
 
+### Geldtransit (Umbuchung zwischen eigenen Konten)
+
+Seit v0.7.15 gibt es die Kategorie **Geldtransit** (SKR03 1360, SKR04 1460), ebenfalls Kontenart Neutral. Sie ist für Geld, das zwischen deinen eigenen Konten wandert:
+
+- vom Geschäftskonto aufs Rücklagenkonto
+- vom Bankkonto zu PayPal oder zurück
+- Abhebung vom Bankkonto in die Kasse, Einzahlung aus der Kasse aufs Konto
+
+Beide Seiten werden auf „Geldtransit“ gebucht: die Abbuchung als **Ausgabe** auf dem einen Konto, der Eingang als **Einnahme** auf dem anderen. Im DATEV-Export gleicht sich das Konto Geldtransit dann aus, und beide Konten passen zum Kontoauszug. Im Bank-Import geht das mit einem Klick über **„Umbuchung“**, siehe [Bank-Import](Bank-Import#umbuchung-zwischen-eigenen-konten). Eine Abhebung in die Kasse kannst du auch im Journal buchen: Bar, Einnahme, Kategorie Geldtransit.
+
 ---
 
 ## Kategorie aktivieren / deaktivieren

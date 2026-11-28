@@ -102,9 +102,15 @@ RechnungsFee erkennt dann beim Import automatisch welchem Konto der CSV-Auszug g
 
 (PR #605, Beitrag von gitmacer)
 
-Für den DATEV-Export kann pro Konto eine eigene **DATEV-Kontonummer** hinterlegt werden (überschreibt das globale `datev_konto_bank`):
+Für den DATEV-Export hat jedes Konto eine eigene **DATEV-Kontonummer** (Einstellungen → Konten → Konto bearbeiten). Seit v0.7.15 bekommt jedes neue Konto automatisch die nächste freie Nummer aus dem Bankbereich des Kontenrahmens: SKR03 1200, 1210 … 1250, SKR04 1800, 1810 … 1850 („Bank“, „Bank 1“ … „Bank 5“). Das gilt auch im Einrichtungsassistenten und für PayPal und andere Zahlungsdienstleister. Hat das Steuerbüro global eine Nummer für Bank bzw. PayPal eingetragen, bekommt das erste passende Konto genau diese. Nennt dir dein Steuerbüro eine andere Nummer, trägst du sie am Konto ein.
 
-> Einstellungen → Konten → Konto bearbeiten → Feld **DATEV-Kontonummer (optional)**
+**Bestehende PayPal-Konten ohne Nummer** zeigen in der Kontenliste einen Vorschlag mit dem Knopf „… übernehmen“. Ohne eigene Nummer landen PayPal-Umsätze im DATEV-Export in SKR04 sonst auf 1460, dem Konto für Geldtransit. Der Export weist in diesem Fall darauf hin.
+
+Welche Nummer der Export als Gegenkonto nimmt:
+1. die Nummer des Kontos an der Buchung (Bank-Import, Buchungsvorlagen), für Bank, Karte und PayPal,
+2. sonst die globale Einstellung unter Exporte → DATEV,
+3. sonst das Standard-Bankkonto bzw. den einzigen Zahlungsdienstleister aus Einstellungen → Konten,
+4. sonst den festen Standard des Kontenrahmens.
 
 Das Feld **Kontoinhaber (optional)** am Konto gehört nicht zum Import: Es bestimmt den Empfängernamen im Überweisungs-QR-Code, siehe [Empfängername im QR-Code](Unternehmen-einrichten#empfängername-im-qr-code-kontoinhaber).
 
@@ -249,9 +255,24 @@ Bei noch nicht gebuchten Transaktionen erscheinen unter dem Badge zwei kleine Ak
 | Aktion | Wirkung |
 |--------|---------|
 | **Privat** | Markiert die Transaktion als privat (wie oben) |
-| **Ignorieren** | Blendet die Transaktion aus dem Abgleich aus, ohne sie einer Kategorie zuzuordnen – z. B. für interne Umbuchungen zwischen eigenen Konten |
+| **Umbuchung** | Geld zwischen deinen eigenen Konten – bucht beide Seiten auf „Geldtransit“, siehe unten |
+| **Ignorieren** | Blendet die Transaktion aus dem Abgleich aus, ohne sie einer Kategorie zuzuordnen |
 
-Ist eine Transaktion bereits als Privat oder Ignoriert markiert, erscheint stattdessen **„Zurücksetzen"**, um sie wieder als offene, geschäftliche Buchung zu behandeln.
+Ist eine Transaktion bereits als Privat oder Ignoriert markiert, erscheint stattdessen **„Zurücksetzen"**, um sie wieder als offene, geschäftliche Buchung zu behandeln. Bei ignorierten Transaktionen steht zusätzlich **„Umbuchung“** daneben.
+
+### Umbuchung zwischen eigenen Konten
+
+Überweist du Geld zwischen deinen eigenen Konten, etwa aufs Rücklagenkonto, zu PayPal oder als Abhebung in die Kasse, ist das weder Einnahme noch Ausgabe. Früher wurde so etwas ignoriert. Dann fehlte aber die Buchung, und im DATEV-Export passten die Kontostände nicht zum Kontoauszug.
+
+Klick bei der Transaktion auf **„Umbuchung“**. RechnungsFee fragt, wo die Gegenseite ist:
+
+| Auswahl | Was passiert |
+|---------|--------------|
+| **Gegenstück auf einem anderen Konto** | Vorgeschlagen werden Transaktionen auf deinen anderen importierten Konten mit gleichem Betrag und umgekehrtem Vorzeichen, höchstens 5 Tage entfernt. Beide Seiten werden zusammen gebucht. |
+| **Abhebung in die Kasse / Einzahlung aus der Kasse** | Die Gegenseite wird als Bar-Buchung im Journal angelegt, der Kassenbestand stimmt dann. Bei einer Einzahlung muss der Kassenbestand reichen. |
+| **Nur diese Seite buchen** | Für den Fall, dass das andere Konto noch nicht importiert ist. Dort später ebenfalls „Umbuchung“ wählen. |
+
+Beide Seiten landen auf der Kategorie [Geldtransit](Kategorien#geldtransit-umbuchung-zwischen-eigenen-konten). EÜR, Umsatzsteuer-Voranmeldung, Cockpit und Dashboard-Kacheln zählen sie nicht. Früher ignorierte Umbuchungen lassen sich auf demselben Weg nachträglich buchen.
 
 > Kontotyp einstellen: Einstellungen → Konten → Konto bearbeiten → **Kontotyp**
 
