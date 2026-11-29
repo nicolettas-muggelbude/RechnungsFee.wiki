@@ -287,7 +287,9 @@ Eine Überzahlung entsteht wenn der tatsächlich überwiesene Betrag den Rechnun
 - **Ausgangsrechnung:** Kunde zahlt mehr als gefordert → **Kundenguthaben**
 - **Eingangsrechnung:** Du zahlst mehr als gefordert → **Lieferantenguthaben**
 
-RechnungsFee bucht in beiden Fällen nur den exakten Rechnungsbetrag (mit korrekter USt) und legt den Überschuss als offenen Guthaben-Posten vor.
+RechnungsFee bucht in beiden Fällen den exakten Rechnungsbetrag (mit korrekter USt) und legt den Überschuss als offenen Guthaben-Posten vor.
+
+**Verrechnungskonto (ab v0.7.16):** Der Überschuss selbst wird als eigene Buchung vom Zahlungskonto auf die Kategorie **„Verrechnungskonto Guthaben“** gebucht (SKR03 1371 / SKR04 1486, „Verrechnungskonto Gewinnermittlung § 4 Abs. 3 EStG, nicht ergebniswirksam“). Diese Kategorie zählt weder in der EÜR noch in der Umsatzsteuer. Dadurch passt das Bankkonto im DATEV-Export zum Kontoauszug, und alle späteren Schritte (Verrechnen, Ausbuchen, Rückzahlung) laufen sauber über dieses Konto. Guthaben, die schon vor v0.7.16 offen waren, haben diese Buchung nicht und laufen wie bisher weiter.
 
 ### Rest ist privater Anteil statt Guthaben
 
@@ -324,7 +326,7 @@ bzw.
 
 > **Lieferantenguthaben verfügbar: 31,00 €** &nbsp; [Verrechnen]
 
-Ein Klick auf **„Verrechnen"** bucht den Guthabenbetrag (oder den Restbetrag der Rechnung, falls geringer) als Teilzahlung mit `zahlungsart = Verrechnung`. Die USt wird anteilig korrekt berechnet. Die Forderung wird geschlossen.
+Ein Klick auf **„Verrechnen"** bucht den Guthabenbetrag (oder den Restbetrag der Rechnung, falls geringer) als Teilzahlung mit `zahlungsart = Verrechnung`. Die USt wird anteilig korrekt berechnet. Die Forderung wird geschlossen. Im DATEV-Export ist das Verrechnungskonto das Gegenkonto der Buchung (bei Guthaben von vor v0.7.16 fehlt sie dort weiterhin und wird gemeldet).
 
 Der Restbetrag der Rechnung (falls vorhanden) kann dann normal per Bank bezahlt werden.
 
@@ -342,7 +344,7 @@ Der Restbetrag der Rechnung (falls vorhanden) kann dann normal per Bank bezahlt 
 | **Name** | Partner-Name im CSV ähnelt dem Kunden-/Lieferantennamen |
 | **Keyword** | `ERSTATTUNG`, `RUECKERSTATTUNG` oder `REFUND` im Verwendungszweck (Fallback wenn Name nicht matcht) |
 
-Bei einem Match: Guthaben wird automatisch geschlossen, Transaktion erhält das Badge **„Rückerstattung"** – kein separater Journal-Eintrag nötig, da der Überschuss nie als Einnahme/Ausgabe verbucht war.
+Bei einem Match: Guthaben wird automatisch geschlossen, Transaktion erhält das Badge **„Rückerstattung"**. Ab v0.7.16 wird die Rückzahlung dabei vom Verrechnungskonto zurück aufs Bankkonto gebucht (Journaleintrag, EÜR und Umsatzsteuer bleiben unberührt). Bei Guthaben von vor v0.7.16 entsteht wie bisher keine Buchung.
 
 ---
 
@@ -376,7 +378,7 @@ Falls ein Lieferant das Guthaben weder zurückzahlt noch verrechnet (z. B. Klein
 1. Dashboard → oranges Guthaben-Banner → **„Ausbuchen"**
 2. Kategorie wählen:
    - **Forderungsausfall:** eine Aufwand-Kategorie (z. B. „Sonstige Betriebsausgaben“) – gebucht mit heutigem Datum
-   - **Privater Anteil:** z. B. „Privatentnahme“ – für Guthaben, die eigentlich ein privater Anteil waren (siehe oben). Gebucht mit Datum und Bankkonto der ursprünglichen Zahlung, damit die Entnahme im richtigen Jahr und im DATEV-Export erscheint
+   - **Privater Anteil:** z. B. „Privatentnahme“ – für Guthaben, die eigentlich ein privater Anteil waren (siehe oben). Ab v0.7.16 vom Verrechnungskonto mit heutigem Datum (das Geld ist bei der Zahlung schon auf das Verrechnungskonto gebucht worden). Bei Guthaben von vor v0.7.16 gebucht mit Datum und Bankkonto der ursprünglichen Zahlung, damit die Entnahme im richtigen Jahr und im DATEV-Export erscheint
 3. Optional: Notiz eingeben
 4. **„Buchen & schließen"** – legt den Journal-Eintrag an und schließt das Guthaben
 

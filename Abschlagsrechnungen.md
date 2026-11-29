@@ -69,6 +69,8 @@ Der Abzug richtet sich nach dem, was **tatsächlich auf die Abschlagsrechnung ei
 
 Eine Überzahlung fließt also **vollständig** in den Abzug ein – sie ist genauso Teil der Gesamtrechnung wie eine Unterzahlung. Eine dafür separat bestehende Kundenguthaben-Forderung (sichtbar unter [Kontokorrent → Guthaben verrechnen](Kontokorrent#guthaben-verrechnen)) wird beim Verrechnen automatisch geschlossen, damit dieselbe Überzahlung nicht doppelt verwendet werden kann.
 
+**Überzahlung in der EÜR (ab v0.7.16):** Beim Finalisieren der Schlussrechnung bucht RechnungsFee den zu viel gezahlten Teil vom [Verrechnungskonto](Bank-Import#überzahlungen--guthaben) als Einnahme, mit Umsatzsteuer anteilig nach den Sätzen der Abschlagsrechnung. Vorher fehlte er ganz: Abschlag 1.000 €, gezahlt 1.200 €, die Schlussrechnung zieht 1.200 € ab, in der EÜR standen aber nur 1.000 €. Wird die Schlussrechnung storniert, wird die Einnahme zurückgebucht und das Guthaben wieder geöffnet. Das gilt für Überzahlungen ab v0.7.16; ältere bleiben unverändert.
+
 ### So sieht die Schlussrechnung aus (PDF)
 
 In der Schlussrechnung müssen die bereits gezahlten Beträge **mit der darin enthaltenen Umsatzsteuer** abgezogen werden (§ 14 Abs. 5 UStG). Die Abzüge stehen deshalb nicht in der Positionstabelle, sondern im Summenblock:
