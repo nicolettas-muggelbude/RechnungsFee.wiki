@@ -326,7 +326,7 @@ bzw.
 
 > **Lieferantenguthaben verfügbar: 31,00 €** &nbsp; [Verrechnen]
 
-Ein Klick auf **„Verrechnen"** bucht den Guthabenbetrag (oder den Restbetrag der Rechnung, falls geringer) als Teilzahlung mit `zahlungsart = Verrechnung`. Die USt wird anteilig korrekt berechnet. Die Forderung wird geschlossen. Im DATEV-Export ist das Verrechnungskonto das Gegenkonto der Buchung. Bei einem Guthaben von vor v0.7.16 nennt der Export zusätzlich die damalige Überzahlung, die das Steuerbüro nachbuchen sollte (siehe [DATEV-Export](Auswertungen-und-Export)).
+Ein Klick auf **„Verrechnen"** bucht den Guthabenbetrag (oder den Restbetrag der Rechnung, falls geringer) als Teilzahlung mit `zahlungsart = Verrechnung`. Die USt wird anteilig korrekt berechnet. Als Kleinunternehmer gibt es dabei wie bei jeder Zahlung keinen Vorsteuerabzug, der volle Betrag zählt als Ausgabe (seit v0.7.16, vorher wurde hier fälschlich Vorsteuer gebucht, Issue #613). Die Forderung wird geschlossen. Im DATEV-Export ist das Verrechnungskonto das Gegenkonto der Buchung. Bei einem Guthaben von vor v0.7.16 nennt der Export zusätzlich die damalige Überzahlung, die das Steuerbüro nachbuchen sollte (siehe [DATEV-Export](Auswertungen-und-Export)).
 
 Der Restbetrag der Rechnung (falls vorhanden) kann dann normal per Bank bezahlt werden.
 
