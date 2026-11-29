@@ -349,7 +349,7 @@ Nach § 13b Abs. 5 UStG schuldest du die Umsatzsteuer auch für den privaten Tei
 
 Beim Bezahlen wird die Zahlung in zwei Buchungen aufgeteilt: der betriebliche Teil auf die §13b-Kategorie, der private Teil als **Privatentnahme** mit seiner Steuer, aber ohne Vorsteuer. Beide Teile werden nur gemeinsam storniert oder korrigiert. In der EÜR steht die Steuer auf den privaten Teil in Zeile 17, weil die Differenz zur Vorsteuer tatsächlich ans Finanzamt geht (Zeile 58). Das Ergebnis ist dasselbe wie beim früheren Weg über eine unentgeltliche Wertabgabe.
 
-> **DATEV-Export (vorläufig):** Der private Teil wird als Privatentnahme gegen das Bankkonto exportiert, ohne BU-Schlüssel. Die Umsatzsteuer auf den privaten Teil ist noch nicht im Buchungsstapel. Der Export nennt Betrag und Belegnummer, damit du sie dem Steuerbüro mitteilen kannst. Wie sie künftig an DATEV geht, wird noch geklärt.
+> **DATEV-Export:** Der betriebliche Teil geht mit BU-Schlüssel **94** (§ 13b mit Vorsteuerabzug) in den Buchungsstapel, der private Teil als Privatentnahme gegen das Bankkonto mit BU-Schlüssel **95** (§ 13b ohne Vorsteuerabzug). DATEV bucht die Steuer auf den privaten Teil damit selbst. Nur bei 7 % gibt es keinen passenden Schlüssel: Dort fehlt die Steuer auf den privaten Teil im Buchungsstapel, und der Export nennt Betrag und Belegnummer für dein Steuerbüro.
 
 ---
 
