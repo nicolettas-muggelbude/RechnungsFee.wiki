@@ -24,7 +24,7 @@ Das betrifft vor allem **neu eingerichtete Windows-11-Geräte**: Dort läuft Sma
 
 Ob Smart App Control bei dir an ist, siehst du an derselben Stelle (Ein / Auswertung / Aus). Steht es auf „Auswertung“ oder „Aus“, bist du nicht betroffen.
 
-Daran wird gearbeitet: Damit Smart App Control RechnungsFee zulässt, müssen alle Programmdateien signiert werden. Der Stand dazu steht im GitHub-Issue zum Code-Signing.
+Daran wird gearbeitet: Damit Smart App Control RechnungsFee zulässt, müssen alle Programmdateien signiert werden. Der Stand dazu steht in [Issue #615](https://github.com/nicolettas-muggelbude/RechnungsFee/issues/615).
 
 > Davon zu unterscheiden ist die blaue **SmartScreen**-Meldung „Der Computer wurde durch Windows geschützt“. Dort kannst du über **Weitere Informationen → Trotzdem ausführen** fortfahren.
 
