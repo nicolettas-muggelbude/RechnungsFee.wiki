@@ -53,7 +53,7 @@ Die **Schlussrechnung** entsteht dann wie gewohnt über **„→ Rechnung“** i
 
 Beim Ankreuzen passiert automatisch:
 
-- **Ist das Formular noch leer** (keine eigene Position eingetragen), übernimmt RechnungsFee die Original-Position(en) der Abschlagsrechnung als normale, frei editierbare Leistung – passend für den Normalfall „Schlussrechnung = das, was ursprünglich per Abschlag abgerechnet wurde“. Wurde bereits selbst eine Leistung eingetragen (z. B. weil sich der Umfang geändert hat), bleibt die vorhandene Position unangetastet.
+- **Ist das Formular noch leer** (keine eigene Position eingetragen), übernimmt RechnungsFee die Original-Position(en) der Abschlagsrechnung als normale, frei editierbare Leistung, samt ihrem Leistungsdatum je Position (seit v0.7.16) – passend für den Normalfall „Schlussrechnung = das, was ursprünglich per Abschlag abgerechnet wurde“. Wurde bereits selbst eine Leistung eingetragen (z. B. weil sich der Umfang geändert hat), bleibt die vorhandene Position unangetastet.
 - Eine **Abzugszeile** wird ergänzt – read-only, erkennbar am grauen Hintergrund und einem eigenen „entfernen“-Button statt der üblichen Menge-/Einzelpreis-Felder, da hier kein „Menge × Preis“ gilt, sondern ein fester Betrag
 
 ### Abzugsbetrag: tatsächlich gezahlter Betrag, nicht der Rechnungsbetrag
