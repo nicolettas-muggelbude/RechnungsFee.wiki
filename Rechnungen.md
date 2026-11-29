@@ -1033,7 +1033,9 @@ Mehrere Lieferscheine desselben Kunden lassen sich zu einer einzigen Rechnung zu
 
 An Eingangsrechnungen kann ein Beleg (PDF, JPG, PNG) angehängt werden:
 - Drag & Drop auf die Rechnung oder **„Beleg hochladen"**
-- **„Beleg öffnen"** → Inline-Viewer
+- **„Ansehen / Drucken“** öffnet den Beleg im Anzeigefenster, dort kannst du ihn drucken (bei einer XRechnung in der lesbaren Ansicht)
+- **„Speichern“** speichert die Originaldatei an einem Ort deiner Wahl
+- Beides geht auch nach dem Finalisieren, das 🔒 sperrt nur Löschen und Ersetzen
 - SHA256-Hash wird gespeichert (GoBD-Anforderung)
 
 ### Festgeschriebene Belege
