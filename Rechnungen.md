@@ -361,7 +361,7 @@ Beim Bezahlen wird die Zahlung in zwei Buchungen aufgeteilt: der betriebliche Te
 2. RechnungsFee erkennt automatisch: Lieferant, Datum, Betrag, Positionen, USt
 3. Erkannte Felder werden vorausgefüllt (amber markiert = niedrige Konfidenz → prüfen)
 4. Originaldatei wird automatisch als Beleganhang gespeichert
-5. **„Rechnung erstellen"** zum Speichern
+5. **„Rechnung erstellen"** öffnet das Formular und daneben das Original zur Kontrolle – bei einer XRechnung in der lesbaren Ansicht, bei einem PDF das PDF selbst. Dieses Kontrollfenster bleibt vor RechnungsFee, während du im Formular tippst, und lässt sich frei verschieben (seit v0.7.16; vor anderen Programmen liegt es nicht, und es verschwindet mit dem Hauptfenster, wenn du RechnungsFee minimierst)
 
 ### Unterstützte Formate
 
@@ -389,7 +389,7 @@ Zu finden ist die Ansicht:
 | Wo | Knopf |
 |----|-------|
 | Eingangsrechnung mit XML-Beleg | „🧾 Lesbar anzeigen“ unter dem Beleg |
-| Importdialog (ZUGFeRD/XRechnung erkannt) | „🧾 Lesbar anzeigen“ neben dem Format |
+| Importdialog (ZUGFeRD/XRechnung erkannt) | „🧾 Lesbar anzeigen“ neben dem Format; bei einer XRechnung auch automatisch nach „Rechnung erstellen“ |
 | Rechnungspostfach, XML-Anhang | „Lesbar“ (der Knopf „XML“ zeigt die Rohdaten) |
 | Eigene Rechnung an einen ZUGFeRD-Kunden | „Daten ansehen“ neben ZUGFeRD ✓ |
 | Eigene Rechnung an einen öffentlichen Auftraggeber | „Ansehen“ neben „XRechnung (XML)“ |
