@@ -334,6 +334,23 @@ Kaufst du eine Dienstleistung von einem ausländischen Anbieter (z. B. Google Ad
 
 §13b Abs. 1 gilt gesetzlich nur für Anbieter aus dem übrigen Gemeinschaftsgebiet (EU) – ein Drittland-Anbieter (USA etc.) fällt stattdessen unter Abs. 2, genau wie Bauleistungen. Der Rechenweg (Rechnungsbetrag = Netto, USt wird aufgeschlagen und gleichzeitig als Vorsteuer abgezogen) ist bei allen drei Kategorien identisch, nur die gemeldete Kennziffer unterscheidet sich zwischen EU (46/47) und den beiden Abs.-2-Fällen (84/85). Bei „EU-Dienstleistungen" und „Drittland-Dienstleistungen" entscheidet der Sitz des Anbieters, welche der beiden Kategorien richtig ist.
 
+### Privater Anteil bei §13b (ab v0.7.16)
+
+Nutzt du eine solche Leistung teilweise privat (z. B. ein Software-Abo zur Hälfte), trägst du in der Eingangsrechnung den **privaten Anteil (%)** ein. Das Feld erscheint nur, wenn eine §13b-Kategorie gewählt ist. Dasselbe Feld gibt es im Journal im Fenster „Neue Buchung“, wenn du dort einen §13b-Sonderfall wählst.
+
+Nach § 13b Abs. 5 UStG schuldest du die Umsatzsteuer auch für den privaten Teil **voll**, die Vorsteuer bekommst du nur für den betrieblichen Teil. Beispiel: 18 € netto, 19 %, 50 % privat:
+
+| | Wert |
+|---|---|
+| KZ 46 / 47 (Bemessungsgrundlage / Steuer) | 18,00 € / 3,42 € |
+| KZ 67 (Vorsteuer) | 1,71 € |
+| EÜR: Betriebsausgabe | 9,00 € |
+| EÜR: Zeile 17 (Umsatzsteuer auf den privaten Teil) | 1,71 € |
+
+Beim Bezahlen wird die Zahlung in zwei Buchungen aufgeteilt: der betriebliche Teil auf die §13b-Kategorie, der private Teil als **Privatentnahme** mit seiner Steuer, aber ohne Vorsteuer. Beide Teile werden nur gemeinsam storniert oder korrigiert. In der EÜR steht die Steuer auf den privaten Teil in Zeile 17, weil die Differenz zur Vorsteuer tatsächlich ans Finanzamt geht (Zeile 58). Das Ergebnis ist dasselbe wie beim früheren Weg über eine unentgeltliche Wertabgabe.
+
+> **DATEV-Export (vorläufig):** Der private Teil wird als Privatentnahme gegen das Bankkonto exportiert, ohne BU-Schlüssel. Die Umsatzsteuer auf den privaten Teil ist noch nicht im Buchungsstapel. Der Export nennt Betrag und Belegnummer, damit du sie dem Steuerbüro mitteilen kannst. Wie sie künftig an DATEV geht, wird noch geklärt.
+
 ---
 
 ## Rechnung importieren (PDF / ZUGFeRD / XRechnung / Scan)
