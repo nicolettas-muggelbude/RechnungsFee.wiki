@@ -62,6 +62,10 @@ In der Mahnwesen-Übersicht wählst du einen fälligen Kunden aus, siehst die Vo
 
 Ein Entwurf lässt sich beliebig oft ansehen, ohne dass er dadurch als versendet gilt – erst Drucken oder tatsächliches Versenden setzt den Status um.
 
+**Mahnnummer:** Ein Entwurf hat noch keine Nummer. Sie wird erst beim Drucken oder Versenden vergeben, wie bei Rechnungen. Löschst du einen Entwurf, entsteht dadurch keine Lücke in den Mahnnummern. Im Mail-Dialog steht bei einem Entwurf noch der Platzhalter `{mahnnummer}`. Er wird beim Senden durch die neue Nummer ersetzt. Rechtlich müssen Mahnnummern übrigens nicht lückenlos sein, die Vorgaben zur fortlaufenden Nummer gelten nur für Rechnungen.
+
+**Stand der Zahlungen:** Unter der Gesamtforderung steht im PDF „Zahlungseingänge bis zum … sind berücksichtigt.“ Das Datum ist das Datum der Mahnung, denn die offenen Beträge werden beim Anlegen des Entwurfs festgehalten. Kreuzt sich eine Zahlung mit der Mahnung, sieht dein Kunde so, dass sie danach eingegangen ist.
+
 ---
 
 ## Automatisierung (Halb-/Vollautomatik)
