@@ -14,13 +14,13 @@ Windows 11 hat eine Schutzfunktion namens **Smart App Control**. Sie startet nur
 
 Das betrifft vor allem **neu eingerichtete Windows-11-Geräte**: Dort läuft Smart App Control zunächst im Auswertungsmodus und schaltet sich nach einigen Tagen von selbst ein. Deshalb kann RechnungsFee anfangs funktionieren und später plötzlich blockiert werden.
 
-**Derzeit einziger Weg:** Smart App Control ausschalten.
+**Derzeit einziger Weg:** Smart App Control ausschalten. Einzelne Apps lassen sich dort nicht freigeben.
 
 1. **Start → Einstellungen → Datenschutz und Sicherheit → Windows-Sicherheit → App- und Browsersteuerung** öffnen
 2. **Einstellungen für Smart App Control** wählen
 3. Auf **Aus** stellen
 
-> ⚠️ **Wichtig, bevor du das machst:** Smart App Control lässt sich bisher **nicht wieder einschalten oder auf den Auswertungsmodus zurücksetzen**, ohne Windows neu zu installieren. Microsoft hat angekündigt, dass man künftig wieder in den Auswertungsmodus wechseln kann – verfügbar ist das aber noch nicht. Der übrige Schutz von Windows (Microsoft Defender, SmartScreen) bleibt aktiv.
+> ⚠️ **Wieder einschalten:** Mit aktuellen Windows-Updates lässt sich Smart App Control später in der Windows-Sicherheit wieder einschalten, ohne Windows neu zu installieren ([Microsoft-FAQ](https://support.microsoft.com/de-de/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)). **Ausnahme:** Hast du die optionalen Diagnosedaten abgeschaltet, verlangt Windows dafür weiterhin ein Zurücksetzen des PCs. Solange RechnungsFee nicht signiert ist, blockiert ein wieder eingeschaltetes Smart App Control es allerdings erneut. Der übrige Schutz von Windows (Microsoft Defender, SmartScreen) bleibt die ganze Zeit aktiv.
 
 Ob Smart App Control bei dir an ist, siehst du an derselben Stelle (Ein / Auswertung / Aus). Steht es auf „Auswertung“ oder „Aus“, bist du nicht betroffen.
 

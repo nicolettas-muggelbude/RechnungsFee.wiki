@@ -105,7 +105,7 @@ Amber-markierte Felder haben niedrige Erkennungssicherheit. Bitte vor dem Speich
 ## Windows
 
 **„App blockiert“ durch Smart App Control – RechnungsFee startet nicht mehr?**
-RechnungsFee ist noch nicht mit einem Code-Signing-Zertifikat signiert, deshalb blockiert die Windows-11-Schutzfunktion Smart App Control das Programm. Auf neu eingerichteten Geräten schaltet sie sich oft erst nach einigen Tagen ein – darum kann RechnungsFee anfangs laufen und dann plötzlich blockiert werden. Derzeit hilft nur, Smart App Control auszuschalten. Achtung: Das lässt sich bisher nicht rückgängig machen. Anleitung und Hinweise: [Erste Schritte → Smart App Control](Erste-Schritte#smart-app-control-blockiert-rechnungsfee).
+RechnungsFee ist noch nicht mit einem Code-Signing-Zertifikat signiert, deshalb blockiert die Windows-11-Schutzfunktion Smart App Control das Programm. Auf neu eingerichteten Geräten schaltet sie sich oft erst nach einigen Tagen ein – darum kann RechnungsFee anfangs laufen und dann plötzlich blockiert werden. Derzeit hilft nur, Smart App Control auszuschalten. Mit aktuellen Windows-Updates lässt es sich später wieder einschalten, ohne Windows neu zu installieren (außer du hast die optionalen Diagnosedaten abgeschaltet). Anleitung und Hinweise: [Erste Schritte → Smart App Control](Erste-Schritte#smart-app-control-blockiert-rechnungsfee).
 
 ---
 
