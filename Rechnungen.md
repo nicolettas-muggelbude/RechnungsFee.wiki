@@ -501,7 +501,9 @@ Ein Klick auf eine Zeile öffnet die jeweilige Eingangsrechnung direkt zum Buche
 Die Rechnung wechselt den Status: `offen → teilweise → bezahlt`
 
 ### Teilzahlungen
-Mehrere Zahlungen auf eine Rechnung möglich. Der Restbetrag wird automatisch berechnet. Bei Rechnungen mit [Kategorie je Position](#kategorie-je-position) wird jede weitere Teilzahlung nach dem noch offenen Betrag je Kategorie verteilt.
+Mehrere Zahlungen auf eine Rechnung möglich. Der Restbetrag wird automatisch berechnet. Hat die Rechnung mehrere Steuersätze oder [Kategorie je Position](#kategorie-je-position), wird jede Teilzahlung nach dem noch offenen Betrag je Satz bzw. Kategorie verteilt.
+
+**Aufteilung selbst festlegen (ab v0.7.16):** Bei einer Ausgangsrechnung mit mehreren Steuersätzen oder Kategorien gibt es im Fenster „Zahlung kassieren“ den Link **„Aufteilung anpassen“**. Er zeigt je Satz bzw. Kategorie den noch offenen Betrag und den Vorschlag von RechnungsFee. Die Beträge kannst du ändern, zum Beispiel wenn der Kunde ausdrücklich nur bestimmte Positionen bezahlt hat. Die Summe muss dem Zahlungsbetrag entsprechen, und keine Gruppe kann mehr bekommen, als in ihr noch offen ist. Gebucht wird direkt mit deiner Aufteilung, ein Storno entsteht nicht. Eine spätere Zahlung verteilt RechnungsFee wieder automatisch auf das, was noch offen ist. Bei Rechnungen mit Differenzbesteuerung (§ 25a) bleibt es bei der automatischen Verteilung.
 
 ### Zahlung korrigieren (Datum / Betrag)
 
