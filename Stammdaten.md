@@ -391,7 +391,9 @@ Jede Kategorie kann eine **Beschreibung** haben. Der Text erscheint als Hinweis 
 
 Die mitgelieferten Kategorien haben bereits Beschreibungen. Beispiel:
 
-> **Fahrtkosten (km-Pauschale)** – *„Fahrten mit eigenem PKW zur Pauschalrate (0,30 €/km). Alternativ: tatsächliche Kfz-Kosten unter ‚Kfz-Kosten'. Nicht für Bahn, Bus oder Taxi."*
+> **Fahrtkosten Privat-PKW (km-Pauschale)** – *„Betriebliche Fahrten mit dem privaten PKW. Steuerlich 0,30 €/km (EÜR), für die EKS beim Jobcenter 0,10 €/km. Die Kilometer trägst du in der Buchung ein, der Betrag wird berechnet. Fahrtenbuch bzw. Aufstellung der Fahrten aufbewahren."*
+>
+> Bis v0.7.15 hieß diese Kategorie „Fahrtkosten Privat-PKW (0,10 €/km)“. Gerechnet wurde in der EÜR trotzdem immer mit 0,30 €/km, die 0,10 €/km gelten nur für die EKS (Issue #627).
 
 Beschreibung anpassen: Kategorie öffnen → Textfeld **„Beschreibung"** bearbeiten → **„Speichern"**.
 
