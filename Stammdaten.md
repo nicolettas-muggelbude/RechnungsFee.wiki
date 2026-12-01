@@ -14,6 +14,7 @@ Erreichbar über **Stammdaten → Kunden**.
 | Eigene Anrede auf Dokumenten | Optional, z. B. „Liebe {vorname}," – ersetzt für diesen Kunden den Anrede-Satz aus den Unternehmenseinstellungen; dieselben Platzhalter möglich |
 | Adresse | Für Rechnungsanschrift |
 | E-Mail | Für E-Mail-Versand |
+| Webseite | Optional (ab v0.7.16), z. B. „www.beispiel.de“ – in der Detailansicht öffnet ein Klick die Seite im Browser |
 | USt-IdNr. / Steuernummer | Aktiviert automatisch ZUGFeRD (B2B), sobald Firmenname + Kennung ausgefüllt sind. Bei Kunden in Deutschland und im Drittland akzeptiert das Feld sowohl USt-IdNr. als auch Steuernummer. Bei EU-Kunden (außer Deutschland) ist zwingend eine gültige USt-IdNr. nötig – der Wert fließt unverändert in die Zusammenfassende Meldung für innergemeinschaftliche Lieferungen ein, eine Steuernummer wäre dort ungültig. RechnungsFee warnt bei EU-Kunden/Lieferanten, wenn das eingetragene Format nicht zum gewählten Land passt (z. B. Niederlande: NL + 9 Ziffern + B + 2 Ziffern); Link „Bei BZSt online prüfen (eVatR)" führt direkt zur amtlichen Online-Abfrage. Checkbox „Über BZSt bestätigt" hält mit Datum fest, dass die Nummer verifiziert wurde |
 | Steuer-/Unternehmens-ID (Ausland) | Nur bei Drittland-Kunden sichtbar (z. B. Schweiz, GB) – Label passt sich dem Land an (z. B. „Schweizer UID-Nr."). Voraussetzung für die automatische Erkennung der Drittland-Dienstleistung (§3a Abs. 2 UStG) |
 | z. Hd. | Ansprechpartner (erscheint auf Rechnung) |
@@ -139,7 +140,7 @@ Die Auskunft ist innerhalb eines Monats zu erteilen (Art. 12 Abs. 3 DSGVO). Der 
 Für Kunden oder Lieferanten, die Rechnungen oder Buchungen haben und deshalb nicht gelöscht werden können. Buchungen nach einem Tagesabschluss bleiben unverändert erhalten – die Aufbewahrungspflicht nach § 147 AO geht der Löschung vor. RechnungsFee zeigt nach dem Anonymisieren an, wie viele Einträge das betrifft.
 
 - **Rechnungen** verlieren die Verknüpfung zum Stammsatz, der Name bleibt als Freitext darauf erhalten.
-- **Kunden mit festgeschriebenen Buchungen** bleiben als leerer Datensatz „Anonymisierter Kunde #…“ stehen, weil die unveränderlichen Buchungen auf ihn verweisen. Name, Adresse, E-Mail, Telefon, Notizen, USt-IdNr. und Bescheinigungen werden gelöscht, Lieferadressen geleert, der Kunde deaktiviert. Ohne festgeschriebene Buchungen wird er vollständig gelöscht.
+- **Kunden mit festgeschriebenen Buchungen** bleiben als leerer Datensatz „Anonymisierter Kunde #…“ stehen, weil die unveränderlichen Buchungen auf ihn verweisen. Name, Adresse, E-Mail, Telefon, Webseite, Notizen, USt-IdNr. und Bescheinigungen werden gelöscht, Lieferadressen geleert, der Kunde deaktiviert. Ohne festgeschriebene Buchungen wird er vollständig gelöscht.
 - **Lieferanten** werden gelöscht; festgeschriebene Buchungen behalten nur die interne Nummer ohne Stammdaten dahinter.
 - **Hinterlegte Dokumente** (Verträge, Bescheinigungen) werden samt Datei entfernt.
 
