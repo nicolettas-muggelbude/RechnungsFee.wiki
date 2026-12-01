@@ -1033,8 +1033,9 @@ Mehrere Lieferscheine desselben Kunden lassen sich zu einer einzigen Rechnung zu
 
 ## Beleganhang
 
-An Eingangsrechnungen kann ein Beleg (PDF, JPG, PNG) angehängt werden:
+An Eingangsrechnungen kann ein Beleg (PDF, JPG, PNG, TIFF oder eine E-Rechnung als XML) angehängt werden:
 - Drag & Drop auf die Rechnung oder **„Beleg hochladen"**
+- Beim **Import** hängt RechnungsFee die importierte Datei automatisch als Beleg an, auch eine XRechnung als reine XML-Datei (seit v0.7.16). Sie bleibt unverändert das Original, eine PDF/A-Fassung gibt es dafür nicht. Andere XML-Dateien werden abgewiesen
 - **„Ansehen / Drucken“** öffnet den Beleg im Anzeigefenster, dort kannst du ihn drucken (bei einer XRechnung in der lesbaren Ansicht)
 - **„Speichern“** speichert die Originaldatei an einem Ort deiner Wahl
 - Beides geht auch nach dem Finalisieren, das 🔒 sperrt nur Löschen und Ersetzen
