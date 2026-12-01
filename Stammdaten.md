@@ -433,6 +433,8 @@ spielt dabei keine Rolle.
 | Lieferantennummern | `LI-####` | LI-0001 |
 | Artikelnummern | `ART-####` | ART-0001 |
 
+> **Hinweis Artikelnummern:** Bis v0.7.15 wurden bei Artikelnummern nur die `#` ersetzt – ein Format wie `ART-YYYY-####` ergab `ART-YYYY-0004` statt `ART-2026-0004` (Issue #626). Ab v0.7.16 gelten alle Platzhalter; bereits so angelegte Artikel bekommen beim Update das Jahr ihrer Anlage.
+
 Der Nummernkreis für wiederkehrende Rechnungen ist erst sichtbar, wenn wiederkehrende Rechnungen
 aktiviert sind, und standardmäßig deaktiviert – wiederkehrende Rechnungen zählen dann ganz normal
 im Nummernkreis der Ausgangsrechnungen mit. Einmal aktiviert und für mindestens eine Rechnung

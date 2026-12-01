@@ -44,7 +44,7 @@ Unter **Einstellungen → Rechnungsvorlagen → „Artikelnummern anzeigen“** 
 - deine **eigene Nummer**, wenn beim Artikel im Feld **„Artikelcode“** etwas eingetragen ist (z. B. `PR-4711`),
 - sonst die **automatisch vergebene Nummer** des Artikels (z. B. `ART-0005`).
 
-Frei getippte Positionen ohne Artikel bleiben in der Spalte leer. Die Einstellung wird beim Finalisieren eingefroren – bereits finalisierte Dokumente sehen unverändert aus. Wer vor v0.7.13 schon Artikelcodes eingetragen hatte (die Spalte erschien damals automatisch), findet den Schalter nach dem Update eingeschaltet.
+Frei getippte Positionen ohne Artikel bleiben in der Spalte leer. Längere Nummern (z. B. `ART-2026-0023`) werden ab v0.7.16 in etwas kleinerer Schrift gedruckt, damit sie in eine Zeile passen; erst sehr lange Nummern brechen um. Die Einstellung wird beim Finalisieren eingefroren – bereits finalisierte Dokumente sehen unverändert aus. Wer vor v0.7.13 schon Artikelcodes eingetragen hatte (die Spalte erschien damals automatisch), findet den Schalter nach dem Update eingeschaltet.
 
 > **Tipp:** Deine eigene Artikelnummer trägst du unter **Stammdaten → Artikel → Artikelcode** ein (bei allen Artikeltypen). Sie erscheint dann auch in der Artikelliste und bei der Artikelauswahl. Die automatisch vergebene Nummer bleibt daneben bestehen und wird intern für Suche und Verknüpfungen genutzt.
 
