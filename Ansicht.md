@@ -54,3 +54,16 @@ Färbt den linken Rand der Menübereiche in der Seitenleiste ein, zur schnellere
 |--------|-----------|
 | **Aus** (Standard) | Alle Menübereiche sind einheitlich grau. |
 | **An** | Jeder Bereich bekommt einen eigenen farbigen Rand: Fakturierung (Blau), Buchhaltung (Violett), Auswertung (Türkis), Stammdaten (Fuchsia), Einstellungen (Grau). |
+
+---
+
+## PDFs öffnen (nur Linux)
+
+Unter Linux zeigt RechnungsFee PDFs mit dem in die App eingebauten Betrachter an. Auf manchen, meist älteren Rechnern bleibt dieses Fenster weiß oder hängt nach der halben Seite.
+
+| Option | Verhalten |
+|--------|-----------|
+| **Im RechnungsFee-Fenster** (Standard) | Rechnungen, Berichte und Belege öffnen sich in einem eigenen Fenster von RechnungsFee. |
+| **Im eigenen PDF-Programm** | PDFs öffnen sich in deinem Standard-PDF-Programm, z. B. Atril, Evince, Okular oder qpdfview. RechnungsFee legt die Datei dafür im Temp-Ordner ab. Drucken und Speichern laufen dann über dieses Programm. |
+
+Welches Programm sich öffnet, legst du in deinem System fest (Standardanwendung für PDF-Dateien).
