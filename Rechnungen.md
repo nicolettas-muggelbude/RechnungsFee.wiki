@@ -291,8 +291,8 @@ Einmalkunden funktionieren in **Rechnungen, Angeboten, Aufträgen, Proforma-Rech
 
 Eine Eingangsrechnung ist das Dokument deines Lieferanten. RechnungsFee erzeugt dafür deshalb **kein eigenes Rechnungs-PDF** und verschickt sie nicht:
 
-- **Original angehängt** (Import oder unter **Beleg** hochgeladen): Der Knopf **„📄 Original öffnen“** zeigt die Rechnung des Lieferanten.
-- **Kein Original angehängt:** Der Knopf **„📄 Erfassungsblatt“** zeigt ein internes Blatt mit den erfassten Daten – Lieferant als Rechnungssteller, deine Firma als Empfänger, Rechnungsnummer des Lieferanten, interne Nummer, Positionen, Summen und Zahlungsstand. Es trägt den Vermerk „kein Originalbeleg“, enthält keine Bankdaten und wird nicht archiviert. Das gilt auch für Lieferantengutschriften.
+- **Original:** Ist die Rechnung des Lieferanten angehängt (Import oder unter **Beleg** hochgeladen), öffnest du sie in der Beleg-Zeile mit **„Ansehen / Drucken“** – eine XRechnung in der lesbaren Ansicht. **„Speichern“** legt die Datei selbst ab.
+- **Erfassungsblatt:** Der Knopf **„📄 Erfassungsblatt“** in der Aktionsleiste zeigt ein internes Blatt mit den erfassten Daten – Lieferant als Rechnungssteller, deine Firma als Empfänger, Rechnungsnummer des Lieferanten, interne Nummer, Positionen, Summen und Zahlungsstand. Es steht immer zur Verfügung, mit oder ohne angehängtes Original, z. B. für die Ablage. Es trägt den Vermerk „kein Originalbeleg“, enthält keine Bankdaten und wird nicht archiviert. Das gilt auch für Lieferantengutschriften.
 
 5. Ohne Kategorie an den Positionen: Rechnungsdatum vor dem 01.10.2026 – wird spätestens beim **Bezahlen** zugewiesen. Ab dem 01.10.2026 bereits bei der **Finalisierung** Pflicht (Vorsteuerabzug nach Soll-Prinzip, siehe [Auswertungen & Export](Auswertungen-und-Export#vorsteuerabzug-nach-soll-prinzip-ab-01102026))
 
