@@ -404,6 +404,10 @@ Erreichbar über **Auswertung → Kontenübersicht** – erscheint nur wenn die 
 
 Zeigt auf einen Blick **alle im gewählten Zeitraum gebuchten Kategorien** mit Kontonummer, Anzahl Buchungen und Summe – als Ergänzung zum Journal-Filter, der immer nur das **Kontenblatt zu einem einzelnen Konto** anzeigt.
 
+Ein Klick auf eine Kategorie klappt ihre **einzelnen Buchungen** auf: Datum, Text, Betrag, dazu Links zur Rechnung (🧾) und zum Zahlungsbeleg (💳) – wie in der Detailansicht der EÜR. Ein zweiter Klick klappt sie wieder zu. Stornierte Buchungen samt ihrer Gegenbuchung zählen nicht mit und erscheinen deshalb auch nicht in der Liste. So findest du zum Beispiel alle gewährten Skonti eines Jahres auf einen Blick.
+
+> **Tipp zur Journalsuche:** Das Suchfeld im Journal sucht nur im oben eingestellten Zeitraum, beim Öffnen ist das der aktuelle Monat. Für ältere Buchungen oben auf **Jahr** oder **Alle** umstellen.
+
 ### Kontonummern-Spalte
 
 Die Kontonummer wird automatisch aus dem unter **Einstellungen → Unternehmen** hinterlegten Kontenrahmen (SKR03/SKR04) gezogen – dieselbe Nummer, die auch im DATEV-Export verwendet wird. Ändert sich künftig der Kontenrahmen, zeigt die Kontenübersicht automatisch die passende Spalte.
