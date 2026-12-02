@@ -39,6 +39,12 @@ RechnungsFee prüft laufend, welche überfälligen Rechnungen die nächste Frist
 
 Ab einer konfigurierbaren Stufe (Standard: Stufe 2) werden **alle** offenen Rechnungen desselben Kunden automatisch in einer gemeinsamen Mahnung zusammengefasst, statt für jede Rechnung einzeln zu mahnen. Die Zielstufe der gemeinsamen Mahnung ist dabei immer mindestens so hoch wie der bisher höchste Stand irgendeiner der beteiligten Rechnungen – eine Rechnung, die gerade erst aufholt, kann die andere nicht zurückstufen.
 
+Möchtest du lieber jede Rechnung einzeln mahnen, stell unter **Einstellungen → Mahnwesen → Konsolidierung** „nie zusammenfassen“ ein. Dann hat jede Rechnung ihre eigene Stufe und ihren eigenen Ablauf: Wird eine neue Rechnung überfällig, bekommt sie ihre Zahlungserinnerung, während eine ältere Rechnung desselben Kunden schon ihre nächste Mahnstufe erhält. Mahngebühren und Zinsen bleiben bei ihrer Rechnung und wandern nicht in die Mahnung einer anderen. Rechtlich sind beide Wege zulässig: Mahnstufen schreibt das Gesetz nicht vor, für den Verzug reicht eine Mahnung nach Fälligkeit.
+
+### Hinweis auf weitere angemahnte Rechnungen
+
+Hat der Kunde außer den Rechnungen in der Mahnung noch weitere offene Rechnungen, die schon gemahnt wurden, nennt die Mahnung sie unter der Summe: „Außerdem sind noch folgende bereits angemahnte Rechnungen offen: …“ mit Betrag, Stufe und Datum der letzten Mahnung. Diese Beträge zählen nicht zur Gesamtforderung der Mahnung. Der Hinweis wird beim Anlegen festgehalten und ändert sich beim späteren Öffnen nicht mehr.
+
 ### Kontokorrent-Konsistenz
 
 Solange noch Mahngebühr oder Verzugszinsen offen sind, läuft die Eskalation weiter – auch wenn zwischenzeitlich keine Rechnung des Kunden mehr offen ist. In diesem Fall erscheint der Kunde in der Übersicht mit dem Hinweis „Keine Rechnung mehr offen – noch X € Mahngebühr/Verzugszinsen offen" und lässt sich weiter eskalieren oder direkt bezahlen (siehe [Restgebühr bezahlen](#zahlungseingänge-zuordnen)). Eine neue Mahnung übernimmt dabei automatisch alle noch offenen Beträge aus älteren, bereits versendeten Mahnungen desselben Kunden – es wird aber **nie** eine zusätzliche Mahngebühr allein für eine offene Alt-Gebühr berechnet.
