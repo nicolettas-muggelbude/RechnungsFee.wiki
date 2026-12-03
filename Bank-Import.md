@@ -26,6 +26,9 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | Finom | CSV-Export (nicht MT940) |
 | bunq | CSV-Export „Umsätze“ (nicht MT940) |
 | N26 | CSV-Export mit englischen Spalten (Booking Date, Amount (EUR) …) – gebucht wird der Euro-Betrag, Fremdwährungsangaben bleiben unberücksichtigt |
+| Finanzguru | Export als Excel (.xlsx) oder CSV, auch mit Buchungen mehrerer Konten in einer Datei (siehe [Mehrere Konten in einer Datei](#mehrere-konten-in-einer-datei)) |
+
+Neben CSV, XML (CAMT) und ZIP liest der Import auch **Excel-Dateien (.xlsx)**. Verwendet wird das erste Arbeitsblatt.
 
 Alle aufgeführten Banken werden automatisch erkannt – das passende Template wird beim Import selbstständig ausgewählt.
 
@@ -97,10 +100,26 @@ RechnungsFee erkennt dann beim Import automatisch welchem Konto der CSV-Auszug g
 
 - Passt genau ein Konto, ist es vorausgewählt („Konto … über … erkannt“). Mit **„Anderes Konto wählen“** kannst du trotzdem ein anderes nehmen.
 - Passen mehrere Konten (z. B. zwei PayPal-Konten mit derselben Adresse), ist nichts vorausgewählt: Die Liste zeigt nur die passenden Konten, du wählst das richtige aus.
-- Bankkonten und Konten mit Verwendung „Privat“ werden dabei nie vorgeschlagen.
+- Konten mit Verwendung „Privat“ werden dabei nie vorgeschlagen. Seit v0.7.16 zählen auch Bankkonten mit derselben Kennung mit.
+- Ein Konto kann mehrere Kennungen haben, getrennt durch Komma.
 - Enthält die Datei nur eine einzige Buchung, lässt sich die eigene Adresse nicht sicher bestimmen. Dann wählst du das Konto wie bisher von Hand.
 
 (PR #605, Beitrag von gitmacer)
+
+### Mehrere Konten in einer Datei
+
+Manche Exporte, z. B. aus Finanzguru, enthalten die Buchungen mehrerer Konten in einer Datei. Jede Zeile nennt dann ihr Herkunftskonto (IBAN, E-Mail-Adresse oder eine Konto-ID). Der Import-Dialog zeigt in diesem Fall für jedes Herkunftskonto eine eigene Auswahl:
+
+- **Konto wählen:** Erkennt RechnungsFee das Konto über IBAN, Kennung oder Namen, ist es vorausgewählt („erkannt über …“).
+- **Privat – nicht übernehmen:** Die Buchungen dieses Kontos werden nicht importiert. Als Privatkonto angelegte Konten stehen automatisch darauf.
+- **Fehlendes Konto anlegen …:** öffnet das Kontoformular, IBAN bzw. Kennung und Name sind schon eingetragen.
+- **IBAN am Konto hinterlegen / Kennung am Konto ergänzen:** Ist das Häkchen gesetzt, erkennt der nächste Import das Konto von selbst. Eine bereits vorhandene andere IBAN wird nie überschrieben.
+
+Importieren lässt sich erst, wenn jedem Herkunftskonto ein Konto zugeordnet oder „Privat“ gewählt ist. Jedes Konto bekommt einen eigenen Importeintrag, der Abgleich mit offenen Rechnungen läuft je Konto.
+
+Bei Bankkonten zeigt das Kontoformular das Feld **Kennung / Konto-ID** nur, wenn dort schon eine Kennung steht, z. B. aus einem solchen Import.
+
+(PR #637, Beitrag von macer-projects)
 
 Für den DATEV-Export hat jedes Konto eine eigene **DATEV-Kontonummer** (Einstellungen → Konten → Konto bearbeiten). Seit v0.7.15 bekommt jedes neue Konto automatisch die nächste freie Nummer aus dem Bankbereich des Kontenrahmens: SKR03 1200, 1210 … 1250, SKR04 1800, 1810 … 1850 („Bank“, „Bank 1“ … „Bank 5“). Das gilt auch im Einrichtungsassistenten und für PayPal und andere Zahlungsdienstleister. Hat das Steuerbüro global eine Nummer für Bank bzw. PayPal eingetragen, bekommt das erste passende Konto genau diese. Wechselst du später den Kontenrahmen (Einstellungen → Unternehmen), ziehen Nummern aus diesem Bereich mit, an dieselbe Stelle im neuen Rahmen (SKR03 1200 → SKR04 1800, 1210 → 1810 …). Eigene Nummern außerhalb des Bereichs bleiben, wie sie sind. Nennt dir dein Steuerbüro eine andere Nummer, trägst du sie am Konto ein.
 
