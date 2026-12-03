@@ -23,7 +23,7 @@ RechnungsFee enthält System-Templates für folgende Banken:
 | Postbank | Standard CSV |
 | PayPal | Standard CSV |
 | Vivid | Standard CSV |
-| Finom | CSV-Export (nicht MT940) |
+| Finom | CSV-Export (nicht MT940), sowohl der ausführliche Export als auch der normale Kontoauszug „Finom_statement_….csv“ |
 | bunq | CSV-Export „Umsätze“ (nicht MT940) |
 | N26 | CSV-Export mit englischen Spalten (Booking Date, Amount (EUR) …) – gebucht wird der Euro-Betrag, Fremdwährungsangaben bleiben unberücksichtigt |
 | Finanzguru | Export als Excel (.xlsx) oder CSV, auch mit Buchungen mehrerer Konten in einer Datei (siehe [Mehrere Konten in einer Datei](#mehrere-konten-in-einer-datei)) |
