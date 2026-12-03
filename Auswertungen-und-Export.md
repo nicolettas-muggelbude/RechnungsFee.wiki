@@ -707,9 +707,12 @@ Das **Gegenkonto** (Bank/Kasse-Konto) muss einmalig hinterlegt werden – der St
 | Bank / Überweisung | 1200 | 1800 |
 | Karte (EC / Kredit) | 1200 | 1800 |
 | PayPal | 1361 | 1460 |
+| Kassensystem (Kontoart „Kasse“, ab v0.7.17) | 1010 | 1610 |
 | Skonto | wie Bank | wie Bank |
 
-Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen und speichern.
+Eigene Nummern unter **⚙ DATEV-Konfiguration** auf der Exporte-Seite eintragen und speichern. Bank, Zahlungsdienstleister und Kassensystem haben zusätzlich eine eigene Nummer am jeweiligen Konto (Einstellungen → Konten), die Vorrang hat.
+
+> Bis v0.7.16 exportierte RechnungsFee Barbuchungen mit SKR04 ohne eigene Einstellung fälschlich auf 1000 (Roh-, Hilfs- und Betriebsstoffe) statt 1600. Hast du mit SKR04 ohne eigenes Kassenkonto exportiert, prüfe die Barbuchungen in DATEV.
 
 ### Was enthält die Datei?
 

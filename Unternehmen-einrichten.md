@@ -280,6 +280,20 @@ Effekt nach dem Speichern:
 
 ---
 
+## Kassensystem helloCash (ab v0.7.17, im Aufbau)
+
+Nutzt du die Kasse **helloCash**, kannst du sie unter **Funktionen → Kassensystem** anbinden. Bons, Tagesabschlüsse (Z-Bon) und das Kassenbuch der Ladenkasse bleiben in helloCash, denn dort ist die Kasse mit TSE beim Finanzamt gemeldet. RechnungsFee übernimmt daraus die Tagesumsätze und die Transfers in deine Handkasse.
+
+1. Haken **„helloCash-Kasse anbinden“** setzen.
+2. In helloCash unter Kasse → Einstellungen → Allgemein → **helloCash API** ein Token erzeugen und in RechnungsFee eintragen. Die Schnittstelle gibt es nur in den Tarifen Premium und Gastro. Das Token liegt wie die Mail-Passwörter im Schlüsselbund deines Betriebssystems.
+3. **„Kasse speichern“**, dann **„Verbindung testen“**. RechnungsFee zeigt die Zahlungsarten der Kasse und den Kassenstand in helloCash.
+4. Unter **Einstellungen → Konten** die Ladenkasse mit der Kontoart **„Kasse“** anlegen (nur wählbar, solange die Anbindung eingeschaltet ist). Sie braucht keine IBAN, wird nie Standardkonto und erscheint nicht im Bank-Import. Als DATEV-Nummer schlägt RechnungsFee die Nebenkasse vor (SKR03 1010, SKR04 1610). Führt dein Steuerbüro die Ladenkasse als Hauptkasse 1000 bzw. 1600, trägst du diese Nummer ein und gibst der Handkasse unter Export → DATEV-Konfiguration → **Bar (Kasse)** eine andere, z. B. 1010.
+5. Jede Zahlungsart der Kasse einem Konto zuordnen: Bar → Ladenkasse, Kartenzahlungen → Konto des Zahlungsdienstleisters (z. B. SumUp, Mollie).
+
+Das Abholen der Tagesumsätze folgt in einem der nächsten Updates (Issue #647).
+
+---
+
 ## Buchungsanzeige
 
 Unter **Funktionen → Buchungsanzeige** kannst du festlegen ob beim Buchen die SKR-Kontonummer hinter der Kategorie-Bezeichnung angezeigt wird.
