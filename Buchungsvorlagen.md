@@ -43,7 +43,7 @@ Die Art bestimmt:
 | Bezeichnung | Freitext, z. B. „Büromiete", „Eigenverbrauch Telefon" |
 | **Art** | 📤 Ausgabe oder 📥 Einnahme – bestimmt Kategorienliste und USt-Buchung |
 | Modus | Direkt oder Warte auf Beleg (nur bei Ausgaben) |
-| Intervall | Monatlich / Quartalsweise / Jährlich |
+| Intervall | Wöchentlich / Monatlich / Quartalsweise / Jährlich |
 | Nächste Fälligkeit | Datum der nächsten Ausführung |
 | Lieferant | Optional – nur bei Ausgaben; landet in der Buchung (Dauerauftrag) bzw. im Eingangsrechnungsformular (Beleg-Modus) |
 | Kunde | Optional – nur bei Einnahmen (z. B. Auftraggeber eines Honorarvertrags); landet in der Buchung |
