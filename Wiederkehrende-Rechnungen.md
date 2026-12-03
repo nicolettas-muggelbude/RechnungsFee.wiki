@@ -14,7 +14,7 @@ Für regelmäßige Leistungen (Hosting, Wartung, Miete, Abonnements) kannst du *
 | Feld | Hinweis |
 |------|---------|
 | Bezeichnung | Interne Bezeichnung der Vorlage (erscheint nicht auf der Rechnung) |
-| Intervall | Monatlich · Quartalsweise · Jährlich |
+| Intervall | Täglich · Wöchentlich · Alle 4 Wochen (ab v0.7.16) · Monatlich · Quartalsweise · Jährlich |
 | Erster / nächster Entwurf | Datum, an dem der nächste Entwurf erstellt werden soll |
 | Kunde | Optional – wird auf die erstellten Rechnungen übernommen |
 | Zahlungsziel (Tage) | Überschreibt den Unternehmens-Standard |
