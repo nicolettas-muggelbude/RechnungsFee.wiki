@@ -12,7 +12,7 @@ Erreichbar über **Stammdaten → Kunden**.
 | Firmenname / Name | Erscheint auf Rechnungen |
 | Anrede | Frau / Herr / divers / keine Angabe – für die Platzhalter `{anrede}` und `{sehr_geehrte}` im [Anrede-Satz](Unternehmen-einrichten#anrede) (z. B. „Sehr geehrte Frau Grün,") |
 | Eigene Anrede auf Dokumenten | Optional, z. B. „Liebe {vorname}," – ersetzt für diesen Kunden den Anrede-Satz aus den Unternehmenseinstellungen; dieselben Platzhalter möglich |
-| Adresse | Für Rechnungsanschrift |
+| Adresse | Für Rechnungsanschrift. Mit eingeschalteten **Adressvorschlägen** (Einstellungen → Unternehmen → Funktionen, ab v0.7.17) schlägt RechnungsFee beim Tippen Straße, PLZ und Ort vor (Deutschland, Österreich, Schweiz, Liechtenstein) und weist darauf hin, wenn der Ort nicht zur PLZ passt – speichern kannst du trotzdem. Die Daten kommen von openplzapi.org (Fremdanbieter), übertragen werden nur PLZ, Ort und Straße |
 | E-Mail | Für E-Mail-Versand |
 | Telefon / Mobil | Zwei Felder, z. B. Festnetz und Handy (Mobil ab v0.7.16). Gilt auch bei Lieferanten. In der Detailansicht ist die Nummer anklickbar; das QR-Symbol daneben zeigt einen QR-Code, den du mit dem Handy scannst, um direkt anzurufen (ab v0.7.17) |
 | Webseite | Optional (ab v0.7.16), z. B. „www.beispiel.de“ – in der Detailansicht öffnet ein Klick die Seite im Browser |
