@@ -293,6 +293,8 @@ Klick bei der Transaktion auf **„Umbuchung“**. RechnungsFee fragt, wo die Ge
 
 Beide Seiten landen auf der Kategorie [Geldtransit](Kategorien#geldtransit-umbuchung-zwischen-eigenen-konten). EÜR, Umsatzsteuer-Voranmeldung, Cockpit und Dashboard-Kacheln zählen sie nicht. Früher ignorierte Umbuchungen lassen sich auf demselben Weg nachträglich buchen.
 
+**Notiz (ab v0.7.16):** Über **„Notiz“** in der Aktionszeile hinterlegst du zu einer Transaktion einen eigenen Hinweis, z. B. was gekauft wurde, solange die Rechnung noch fehlt. Die Notiz steht klein unter dem Verwendungszweck, ein Klick darauf bearbeitet sie, ein leeres Feld löscht sie. Die Suche findet auch Notizen. An der Einordnung der Transaktion ändert die Notiz nichts.
+
 **Umbuchung zurücknehmen (ab v0.7.16):** Bei einer gebuchten Umbuchung steht **„Umbuchung rückgängig“**. Nach einer Rückfrage storniert RechnungsFee genau die Buchungen, die zusammen gebucht wurden: die eigene Seite, das Gegenstück auf dem anderen Konto bzw. die Bar-Buchung in der Kasse. Die Transaktionen sind danach wieder offen. Wurden beide Seiten einzeln mit „Nur diese Seite buchen“ gebucht, oder stammt die Umbuchung von vor v0.7.16, wird nur die eigene Seite storniert, die andere nimmst du dort separat zurück.
 
 > Kontotyp einstellen: Einstellungen → Konten → Konto bearbeiten → **Kontotyp**
