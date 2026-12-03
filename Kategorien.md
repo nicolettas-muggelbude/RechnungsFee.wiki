@@ -63,6 +63,7 @@ Nicht benötigte Kategorien lassen sich ausblenden, damit das Buchungsformular �
 | **SKR03/04-Konto** | Kleines Eingabefeld direkt in der Spalte; geänderte Werte erscheinen orange; ↩ setzt auf Standardwert zurück |
 | **EÜR-Zeile** | Auswahlliste in der Spalte; „—“ = kein EÜR-Eintrag |
 | **Verwendungsbeispiele** | 💬-Button am Anfang der Zeile öffnet einen Texteditor darunter |
+| **Aufteilen** (ab v0.7.16) | im selben Bereich unter dem 💬, nur bei Ausgaben- und Anlagekategorien, siehe unten |
 
 Was gesperrt bleibt: Name, Kontenart, USt-Satz, Vorsteuer % – diese Felder sind strukturell und nur bei eigenen Kategorien über den „Bearbeiten"-Button änderbar.
 
@@ -111,6 +112,21 @@ Was dann passiert:
 - Die **Anlage S** zeigt die Einnahmen getrennt in **Zeile 57** (Tätigkeit, Gesamtbetrag Kz 191, davon steuerfrei Kz 192); weitere Tätigkeiten zusammengefasst in Zeile 58.
 
 > **Hinweis:** Der Freibetrag gilt je Person und Jahr für alle begünstigten Tätigkeiten zusammen. Nutzt du ihn schon anderweitig (z. B. als Arbeitnehmer im Verein), passe den Betrag in ELSTER an. Betriebsausgaben, die mit den steuerfreien Einnahmen zusammenhängen, sind nur abziehbar, soweit sie den Freibetrag übersteigen – das berücksichtigt RechnungsFee nicht automatisch.
+
+---
+
+## Aufteilung voreinstellen (ab v0.7.16)
+
+Für Kategorien, die regelmäßig nur teilweise abziehbar sind, kannst du eine Aufteilung hinterlegen. Beispiele:
+
+- **Bewirtungskosten:** 30 % auf „Bewirtungskosten (nicht abzugsfähig)“
+- **Telefon & Internet:** 20 % auf „Privatentnahme“ (Kategorie leer lassen)
+
+Im Bearbeitungsmodus öffnest du bei der Kategorie das 💬 und trägst unter **Aufteilen** Prozentsatz und Kategorie ein, dann „Speichern“. Das geht auch bei den mitgelieferten Kategorien. In der Spalte Vorsteuer steht danach „30 % aufgeteilt“.
+
+Wählst du die Kategorie in einer Eingangsrechnung oder im Journal, ist die Aufteilung schon ausgefüllt und lässt sich dort für den einzelnen Beleg ändern. Wie gebucht wird, steht unter [Rechnungen → Ausgaben aufteilen](Rechnungen#ausgaben-aufteilen-ab-v0716). Prozent auf 0 setzen entfernt die Voreinstellung.
+
+Wird eine eigene Kategorie gelöscht, die als Ziel einer Voreinstellung eingetragen ist, entfällt diese Voreinstellung mit. Ist sie Ziel einer Aufteilung auf einer Rechnung, lässt sie sich nicht löschen.
 
 ---
 

@@ -336,7 +336,7 @@ Kaufst du eine Dienstleistung von einem ausländischen Anbieter (z. B. Google Ad
 
 ### Privater Anteil bei §13b (ab v0.7.16)
 
-Nutzt du eine solche Leistung teilweise privat (z. B. ein Software-Abo zur Hälfte), trägst du in der Eingangsrechnung den **privaten Anteil (%)** ein. Das Feld erscheint nur, wenn eine §13b-Kategorie gewählt ist. Dasselbe Feld gibt es im Journal im Fenster „Neue Buchung“, wenn du dort einen §13b-Sonderfall wählst.
+Nutzt du eine solche Leistung teilweise privat (z. B. ein Software-Abo zur Hälfte), trägst du in der Eingangsrechnung unter **Aufteilen** den privaten Anteil in Prozent ein und lässt die Kategorie auf „Privatentnahme“. Das Feld erscheint, wenn eine §13b-Kategorie gewählt ist. Dasselbe Feld gibt es im Journal im Fenster „Neue Buchung“, wenn du dort einen §13b-Sonderfall wählst. Wie das Feld allgemein funktioniert, steht unter [Ausgaben aufteilen](#ausgaben-aufteilen-ab-v0716).
 
 Nach § 13b Abs. 5 UStG schuldest du die Umsatzsteuer auch für den privaten Teil **voll**, die Vorsteuer bekommst du nur für den betrieblichen Teil. Beispiel: 18 € netto, 19 %, 50 % privat:
 
@@ -350,6 +350,28 @@ Nach § 13b Abs. 5 UStG schuldest du die Umsatzsteuer auch für den privaten Tei
 Beim Bezahlen wird die Zahlung in zwei Buchungen aufgeteilt: der betriebliche Teil auf die §13b-Kategorie, der private Teil als **Privatentnahme** mit seiner Steuer, aber ohne Vorsteuer. Beide Teile werden nur gemeinsam storniert oder korrigiert. In der EÜR steht die Steuer auf den privaten Teil in Zeile 17, weil die Differenz zur Vorsteuer tatsächlich ans Finanzamt geht (Zeile 58). Das Ergebnis ist dasselbe wie beim früheren Weg über eine unentgeltliche Wertabgabe.
 
 > **DATEV-Export:** Der betriebliche Teil geht mit BU-Schlüssel **94** (§ 13b mit Vorsteuerabzug) in den Buchungsstapel, der private Teil als Privatentnahme gegen das Bankkonto mit BU-Schlüssel **95** (§ 13b ohne Vorsteuerabzug). DATEV bucht die Steuer auf den privaten Teil damit selbst. Nur bei 7 % gibt es keinen passenden Schlüssel: Dort fehlt die Steuer auf den privaten Teil im Buchungsstapel, und der Export nennt Betrag und Belegnummer für dein Steuerbüro.
+
+### Ausgaben aufteilen (ab v0.7.16)
+
+Manche Belege gehören nur teilweise auf eine Kategorie. Typische Fälle:
+
+- **Bewirtung:** 70 % sind abziehbar, 30 % gehören auf „Bewirtungskosten (nicht abzugsfähig)“. Die Vorsteuer ist trotzdem voll abziehbar.
+- **Telefon / Internet:** z. B. 20 % private Nutzung. Dieser Teil ist eine Privatentnahme, die Vorsteuer darauf entfällt.
+
+Statt jede Position von Hand zu teilen, trägst du unter **Aufteilen** einen Prozentsatz und eine Kategorie ein. Beim Bezahlen bucht RechnungsFee jede Zahlungsbuchung zweimal: den Hauptteil auf die Kategorie der Rechnung und den Anteil auf die gewählte Kategorie. Das gilt für alle Positionen, Kategorien und Steuersätze des Belegs (7 %, 19 %, steuerfreies Trinkgeld …). Rundungsreste bleiben im Hauptteil, die Summe passt immer zum Beleg.
+
+| Kategorie des Anteils | Vorsteuer auf den Anteil |
+|---|---|
+| **Privatentnahme** (Standard, wenn du keine Kategorie wählst) | keine, die gezahlte Steuer ist Teil der Entnahme |
+| eine Ausgaben- oder Anlagekategorie | wie bei dieser Kategorie eingestellt (Bewirtung: voll) |
+
+Die Vorsteuer nach dem Soll-Prinzip (UStVA ab Rechnungsdatum) wird gleich gemindert. In der EÜR erscheinen beide Teile unter ihren Kategorien. Im DATEV-Export geht der Privatanteil brutto ohne Steuerschlüssel auf das Privatkonto, ein Anteil auf eine Aufwandskategorie mit ihrem üblichen Vorsteuerschlüssel. Beide Teile werden nur gemeinsam storniert oder korrigiert.
+
+**Voreinstellung je Kategorie:** Unter Stammdaten → Kategorien öffnest du bei der Kategorie das 💬 und trägst die Aufteilung dort ein, z. B. bei „Bewirtungskosten“ 30 % auf „Bewirtungskosten (nicht abzugsfähig)“. Das geht auch bei den mitgelieferten Kategorien. Wählst du die Kategorie in einer Eingangsrechnung oder im Journal, ist die Aufteilung schon ausgefüllt und lässt sich für den einzelnen Beleg ändern oder auf 0 setzen. Das Feld **Aufteilen** erscheint nur bei einer Kategorie mit Voreinstellung oder bei §13b, sonst bleibt das Formular wie gewohnt.
+
+Noch nicht möglich: Aufteilung in Buchungsvorlagen und Schnellbuchungen. Ein Skontoabzug beim Bezahlen wird nicht mit aufgeteilt, er bleibt beim Hauptteil.
+
+(Issue #617, Wunsch von wonsen)
 
 ---
 
