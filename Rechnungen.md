@@ -736,6 +736,8 @@ In der Rechnungsdetailansicht unterscheidet RechnungsFee zwischen Entwurf und fi
 |--------|-------------|
 | **Vorschau** | Generiert ein PDF zur Ansicht – kein Original wird gespeichert, kein `ausgegeben`-Flag gesetzt |
 
+Beträgt der Gesamtbetrag einer Rechnung, Gutschrift oder Abschlagsrechnung genau **0,00 €**, fragt RechnungsFee vor dem Finalisieren nach (ab v0.7.16). So fällt ein versehentlich leerer Betrag auf, bevor die Rechnung ihre Nummer bekommt. Ist die Nullrechnung gewollt (z. B. unentgeltliche Leistung), klickst du „Trotzdem finalisieren“.
+
 ### Finalisierte Rechnung
 
 | Aktion | Beschreibung |
