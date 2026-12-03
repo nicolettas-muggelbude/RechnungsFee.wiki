@@ -367,6 +367,8 @@ Statt jede Position von Hand zu teilen, trägst du unter **Aufteilen** einen Pro
 
 Die Vorsteuer nach dem Soll-Prinzip (UStVA ab Rechnungsdatum) wird gleich gemindert. In der EÜR erscheinen beide Teile unter ihren Kategorien. Im DATEV-Export geht der Privatanteil brutto ohne Steuerschlüssel auf das Privatkonto, ein Anteil auf eine Aufwandskategorie mit ihrem üblichen Vorsteuerschlüssel. Beide Teile werden nur gemeinsam storniert oder korrigiert.
 
+**Ab Werk:** „Bewirtungskosten“ ist auf 30 % „Bewirtungskosten (nicht abzugsfähig)“ voreingestellt, weil geschäftliche Bewirtung nur zu 70 % abziehbar ist (§ 4 Abs. 5 Nr. 2 EStG). Bewirtest du deine eigenen Mitarbeiter (z. B. Betriebsfeier), ist das voll abziehbar: dann im Beleg auf 0 setzen. In der EÜR steht der nicht abziehbare Teil in Zeile 63 gesondert und zählt nicht in die Summe.
+
 **Voreinstellung je Kategorie:** Unter Stammdaten → Kategorien öffnest du bei der Kategorie das 💬 und trägst die Aufteilung dort ein, z. B. bei „Bewirtungskosten“ 30 % auf „Bewirtungskosten (nicht abzugsfähig)“. Das geht auch bei den mitgelieferten Kategorien. Wählst du die Kategorie in einer Eingangsrechnung oder im Journal, ist die Aufteilung schon ausgefüllt und lässt sich für den einzelnen Beleg ändern oder auf 0 setzen. Das Feld **Aufteilen** erscheint nur bei einer Kategorie mit Voreinstellung oder bei §13b, sonst bleibt das Formular wie gewohnt.
 
 Noch nicht möglich: Aufteilung in Buchungsvorlagen und Schnellbuchungen. Ein Skontoabzug beim Bezahlen wird nicht mit aufgeteilt, er bleibt beim Hauptteil.

@@ -158,6 +158,9 @@ Wird automatisch aus dem `ust_betrag` aller Einnahmen-Buchungen summiert. Für K
 **Zeile 57 – Abziehbare Vorsteuer**  
 Wird automatisch aus dem `vorsteuer_betrag` aller Ausgaben-Buchungen summiert. Die Vorsteuer auf Bewirtungskosten ist umsatzsteuerlich zu 100 % abzugsfähig (§ 15 UStG) – der 70 %-Abzug nach § 4 Abs. 5 Nr. 2 EStG betrifft nur den ertragsteuerlichen Betriebsausgabenabzug, nicht die Vorsteuer.
 
+**Zeile 63 (2026: 64) – Bewirtungsaufwendungen**  
+Der Vordruck hat hier zwei Felder: „nicht abziehbar“ (Kz 165) und „abziehbar“ (Kz 175). In die Summe der Betriebsausgaben geht nur der abziehbare Teil. RechnungsFee zeigt in Zeile 63 die Kategorie „Bewirtungskosten“ (abziehbar, Kz 175) und darunter grau „Bewirtung nicht abziehbar (Kz 165)“ mit den Buchungen auf „Bewirtungskosten (nicht abzugsfähig)“. Dieser Betrag ist in keiner Summe enthalten. Bis v0.7.15 zählte er mit und minderte den Gewinn. Wie du einen Bewirtungsbeleg automatisch 70/30 aufteilst, steht unter [Rechnungen → Ausgaben aufteilen](Rechnungen#ausgaben-aufteilen-ab-v0716).
+
 **Fahrzeuge außerhalb des Betriebsvermögens (Zeile 71, ab 2026 Zeile 72, Kz 147)**  
 Ein privates Fahrzeug, das du betrieblich nutzt, gehört nicht in Zeile 70, sondern in die eigene Zeile „Fahrtkosten für nicht zum Betriebsvermögen gehörende Fahrzeuge (Nutzungseinlage)“. Dorthin fließen:
 - die km-Pauschale der Kategorie „Fahrtkosten Privat-PKW“ (0,30 €/km, direkt in der Journal-Buchung enthalten),

@@ -122,6 +122,8 @@ Für Kategorien, die regelmäßig nur teilweise abziehbar sind, kannst du eine A
 - **Bewirtungskosten:** 30 % auf „Bewirtungskosten (nicht abzugsfähig)“
 - **Telefon & Internet:** 20 % auf „Privatentnahme“ (Kategorie leer lassen)
 
+„Bewirtungskosten“ ist ab Werk auf 30 % „Bewirtungskosten (nicht abzugsfähig)“ eingestellt. Bestehende Installationen bekommen das mit v0.7.16, sofern dort noch keine eigene Voreinstellung steht.
+
 Im Bearbeitungsmodus öffnest du bei der Kategorie das 💬 und trägst unter **Aufteilen** Prozentsatz und Kategorie ein, dann „Speichern“. Das geht auch bei den mitgelieferten Kategorien. In der Spalte Vorsteuer steht danach „30 % aufgeteilt“.
 
 Wählst du die Kategorie in einer Eingangsrechnung oder im Journal, ist die Aufteilung schon ausgefüllt und lässt sich dort für den einzelnen Beleg ändern. Wie gebucht wird, steht unter [Rechnungen → Ausgaben aufteilen](Rechnungen#ausgaben-aufteilen-ab-v0716). Prozent auf 0 setzen entfernt die Voreinstellung.
