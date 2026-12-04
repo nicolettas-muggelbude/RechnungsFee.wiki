@@ -473,6 +473,7 @@ Monatlich oder quartalsweise – abhängig vom Voranmeldungsrhythmus, den du unt
 | **43** | Weitere steuerfreie Umsätze mit Vorsteuerabzug, z. B. **Ausfuhrlieferungen** (§4 Nr. 1a i. V. m. §6 UStG) | Ausgangsrechnung mit Haken „Ausfuhrlieferung“ |
 | **21** | Nicht steuerbare sonstige Leistungen an EU-Unternehmer (§3a Abs. 2 UStG) | Ausgangsrechnung mit Haken „Reverse Charge“ |
 | **45** | Übrige nicht steuerbare Umsätze (u. a. Dienstleistungen ins Drittland) | Ausgangsrechnung mit Haken „Drittland-Dienstleistung“ |
+| **60** | Steuerpflichtige Umsätze, für die der Kunde die Steuer nach §13b Abs. 5 UStG schuldet (ab v0.7.17) | Ausgangsrechnung mit Haken „Kunde schuldet die Steuer (§ 13b UStG im Inland)“ → [Reverse Charge im Inland](Rechnungen#reverse-charge-im-inland--bauleistungen-gebäudereinigung-13b-ustg-ab-v0717) |
 | **89** | Innergemeinschaftlicher Erwerb | Journal *oder* Eingangsrechnung ab 01.10.2026: `ust_sonderfall = ig_erwerb` |
 | **93** | USt aus ig. Erwerb | Auto aus KZ 89 |
 | **61** | Vorsteuer aus ig. Erwerb | = KZ 93 (selbst liquidierend) |

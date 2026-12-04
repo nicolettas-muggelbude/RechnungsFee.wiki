@@ -236,6 +236,24 @@ Bei einem Drittland-Kunden mit hinterlegter Steuer-/Unternehmens-ID können **be
 
 **Aus anderen Dokumenten:** Rechnungen aus Angebot, Auftrag, Proforma, Lieferschein oder einer wiederkehrenden Vorlage werden automatisch als steuerfrei gekennzeichnet, wenn ein Befreiungsgrund eingestellt ist und alle Positionen 0 % haben. Gutschrift und Ersatzrechnung übernehmen das Kennzeichen der Originalrechnung.
 
+---
+
+## Reverse Charge im Inland – Bauleistungen, Gebäudereinigung (§13b UStG, ab v0.7.17)
+
+Erbringst du Bauleistungen (z. B. als Maler, Elektriker, Dachdecker) oder Gebäudereinigung an ein Unternehmen, das selbst nachhaltig solche Leistungen erbringt, schuldet dein Kunde die Umsatzsteuer (§ 13b Abs. 2 Nr. 4 und 8, Abs. 5 UStG). Er weist das mit der Bescheinigung **USt 1 TG** seines Finanzamts nach, die höchstens drei Jahre gilt. Dasselbe gilt u. a. für Lieferungen von Schrott, Edelmetallen und Handys ab 5.000 € je Rechnung.
+
+**Einrichten:**
+1. Unter **Einstellungen → Unternehmen → Funktionen** „Reverse Charge im Inland“ einschalten. Für Kleinunternehmer gibt es den Schalter nicht, § 13b gilt dort nie.
+2. Beim Kunden den Haken **„Schuldet die Steuer nach § 13b UStG“** setzen und das Ablaufdatum der Bescheinigung eintragen. Für die E-Rechnung zusätzlich seine USt-IdNr. hinterlegen.
+
+**An der Rechnung:** Bei diesen Kunden ist der Haken **„Kunde schuldet die Steuer (§ 13b UStG im Inland)“** auf neuen Rechnungen gesetzt. Ist die Bescheinigung am Rechnungsdatum abgelaufen, erscheint ein Hinweis und der Haken bleibt leer.
+- Alle Positionen werden mit **0 % USt** berechnet
+- Auf dem PDF steht „Steuerschuldnerschaft des Leistungsempfängers“ (§ 14a Abs. 5 UStG)
+- In der E-Rechnung: Steuerkategorie **AE**
+- Beim Verbuchen der Zahlung: Kategorie „Erlöse § 13b UStG (Kunde schuldet die Steuer)“, Konto **8337** (SKR03) bzw. **4337** (SKR04), **EÜR Zeile 16**, in der **UStVA Kennzahl 60**
+
+Der Haken schließt sich mit den anderen Sonderfällen gegenseitig aus. Gutschrift und Ersatzrechnung übernehmen ihn.
+
 ### Land-Auswahl bei Kunden, Lieferanten und Unternehmen
 
 Das Land-Feld ist bei Kunden, Lieferanten und im eigenen Unternehmensprofil ein Dropdown mit allen EU-Ländern, der Schweiz und dem Vereinigten Königreich (vorher Freitext). Auf Rechnungen und Lieferscheinen erscheint das Land in der Adresse weiterhin nur, wenn es **nicht Deutschland** ist – die Vorauswahl „Deutschland" ändert am gewohnten Rechnungsbild für inländische Kunden nichts.

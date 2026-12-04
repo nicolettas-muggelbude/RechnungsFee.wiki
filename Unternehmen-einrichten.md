@@ -294,6 +294,12 @@ Das Abholen der Tagesumsätze folgt in einem der nächsten Updates (Issue #647).
 
 ---
 
+## Reverse Charge im Inland (ab v0.7.17)
+
+Rechnest du Bauleistungen oder Gebäudereinigung an Unternehmen ab, die die Umsatzsteuer selbst schulden (§ 13b UStG), schaltest du unter **Funktionen** „Reverse Charge im Inland (Bauleistungen, Gebäudereinigung)“ ein. Danach erscheint im Kundenformular der Haken „Schuldet die Steuer nach § 13b UStG“ mit dem Ablaufdatum der Bescheinigung USt 1 TG. Wie die Rechnung aussieht und gebucht wird: [Rechnungen → Reverse Charge im Inland](Rechnungen#reverse-charge-im-inland--bauleistungen-gebäudereinigung-13b-ustg-ab-v0717). Für Kleinunternehmer gibt es den Schalter nicht.
+
+---
+
 ## Buchungsanzeige
 
 Unter **Funktionen → Buchungsanzeige** kannst du festlegen ob beim Buchen die SKR-Kontonummer hinter der Kategorie-Bezeichnung angezeigt wird.
