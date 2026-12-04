@@ -371,7 +371,7 @@ Die Vorsteuer nach dem Soll-Prinzip (UStVA ab Rechnungsdatum) wird gleich gemind
 
 **Voreinstellung je Kategorie:** Unter Stammdaten → Kategorien öffnest du bei der Kategorie das 💬 und trägst die Aufteilung dort ein, z. B. bei „Bewirtungskosten“ 30 % auf „Bewirtungskosten (nicht abzugsfähig)“. Das geht auch bei den mitgelieferten Kategorien. Wählst du die Kategorie in einer Eingangsrechnung oder im Journal, ist die Aufteilung schon ausgefüllt und lässt sich für den einzelnen Beleg ändern oder auf 0 setzen. Das Feld **Aufteilen** erscheint nur bei einer Kategorie mit Voreinstellung oder bei §13b, sonst bleibt das Formular wie gewohnt.
 
-Noch nicht möglich: Aufteilung in Buchungsvorlagen und Schnellbuchungen. Ein Skontoabzug beim Bezahlen wird nicht mit aufgeteilt, er bleibt beim Hauptteil.
+Schnellbuchungen und Buchungsvorlagen übernehmen die Voreinstellung der Kategorie (siehe [Kategorien → Aufteilung voreinstellen](Kategorien#aufteilung-voreinstellen-ab-v0716)), direkt gebuchte Vorlagen seit v0.7.17. Ein eigenes Feld dafür haben die Vorlagen nicht. Ein Skontoabzug beim Bezahlen wird nicht mit aufgeteilt, er bleibt beim Hauptteil.
 
 (Issue #617, Wunsch von wonsen)
 

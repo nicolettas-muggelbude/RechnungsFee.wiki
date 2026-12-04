@@ -126,7 +126,7 @@ Für Kategorien, die regelmäßig nur teilweise abziehbar sind, kannst du eine A
 
 Im Bearbeitungsmodus öffnest du bei der Kategorie das 💬 und trägst unter **Aufteilen** Prozentsatz und Kategorie ein, dann „Speichern“. Das geht auch bei den mitgelieferten Kategorien. In der Spalte Vorsteuer steht danach „30 % aufgeteilt“.
 
-Wählst du die Kategorie in einer Eingangsrechnung oder im Journal, ist die Aufteilung schon ausgefüllt und lässt sich dort für den einzelnen Beleg ändern. Wie gebucht wird, steht unter [Rechnungen → Ausgaben aufteilen](Rechnungen#ausgaben-aufteilen-ab-v0716). Prozent auf 0 setzen entfernt die Voreinstellung.
+Wählst du die Kategorie in einer Eingangsrechnung oder im Journal, ist die Aufteilung schon ausgefüllt und lässt sich dort für den einzelnen Beleg ändern. Eine direkt gebuchte Buchungsvorlage mit dieser Kategorie teilt ebenfalls so auf (seit v0.7.17). Wie gebucht wird, steht unter [Rechnungen → Ausgaben aufteilen](Rechnungen#ausgaben-aufteilen-ab-v0716). Prozent auf 0 setzen entfernt die Voreinstellung.
 
 Wird eine eigene Kategorie gelöscht, die als Ziel einer Voreinstellung eingetragen ist, entfällt diese Voreinstellung mit. Ist sie Ziel einer Aufteilung auf einer Rechnung, lässt sie sich nicht löschen.
 
