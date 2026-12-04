@@ -115,6 +115,18 @@ Bei Sonderfällen (ig. Lieferung, Drittland, Ausfuhr, Reverse Charge, § 4 UStG,
 
 Als Kleinunternehmer weist du keine Umsatzsteuer aus. Auf dem PDF steht deshalb unter der Summe der Hinweis „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.“, und die Positionstabelle hat **keine Spalte „USt %“** – ein „0 %“ würde nach einem steuerfreien Umsatz aussehen. Die Betragsspalte heißt „Betrag“ statt Netto oder Brutto. Das gilt für beide Rechnungsvorlagen sowie für Angebote, Aufträge, Proforma-Rechnungen und Gutschriften.
 
+### Dienstleistungen an Unternehmer im Ausland (ab v0.7.17)
+
+Erbringst du als Kleinunternehmer eine Dienstleistung an einen Unternehmer in einem anderen EU-Land oder im Drittland (z. B. Schweiz, Großbritannien, USA), liegt der Leistungsort beim Kunden. Der Umsatz ist in Deutschland nicht steuerbar, § 19 betrifft ihn nicht.
+
+- **EU-Kunde:** Haken [Reverse Charge](#reverse-charge--innergemeinschaftliche-dienstleistungen-13b-ustg). Er erscheint, wenn du und der Kunde eine USt-IdNr. hinterlegt habt. Die eigene USt-IdNr. beantragst du beim Bundeszentralamt für Steuern, sie gehört bei diesen Rechnungen zu den Pflichtangaben (§ 14a Abs. 1 UStG).
+- **Kunde im Drittland:** Haken [Drittland-Dienstleistung](#drittland-dienstleistung-3a-abs-2-ustg). Er erscheint, wenn beim Kunden eine ausländische Steuernummer hinterlegt ist.
+- Auf dem PDF steht dann der Hinweis des Sonderfalls **statt** des § 19-Satzes, in der E-Rechnung die passende Steuerkategorie (AE bzw. O).
+- In der EÜR stehen die Einnahmen in Zeile 12 und nachrichtlich in Zeile 13 (nicht steuerbar). Zur 25.000-€-Grenze zählen sie nicht.
+- Eine Zusammenfassende Meldung gibst du als Kleinunternehmer nicht ab (§ 18a Abs. 4 UStG).
+
+Warenlieferungen ins Ausland (ig. Lieferung, Ausfuhr) bleiben für Kleinunternehmer ausgeblendet, die Steuerbefreiungen dafür gelten bei § 19 nicht.
+
 ---
 
 ## Reverse Charge – innergemeinschaftliche Dienstleistungen (§13b UStG)
