@@ -19,3 +19,7 @@ Alle Tastaturkürzel die innerhalb der App verfügbar sind – funktionieren auf
 | **Strg + 0** | App-Zoom zurücksetzen (100 %) |
 
 > Der Zoom-Level wird automatisch gespeichert und beim nächsten Start wiederhergestellt. Bereich: 50 %–200 %.
+
+## PDF-Vorschau
+
+Rechnungen, Berichte und andere PDFs öffnen sich in einem eigenen Fenster mit dem PDF-Betrachter deines Systems (Windows: Edge, Linux: WebKitGTK). Dort gelten die Kürzel dieses Betrachters, nicht die der App. **Strg + +** und **Strg + –** vergrößern bzw. verkleinern das Dokument, **Strg + 0** setzt zurück. Unter Windows dreht **Strg + ]** bzw. **Strg + [** die Seite.
