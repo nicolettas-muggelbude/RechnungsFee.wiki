@@ -249,7 +249,7 @@ Erbringst du Bauleistungen (z. B. als Maler, Elektriker, Dachdecker) oder Gebäu
 **An der Rechnung:** Bei diesen Kunden ist der Haken **„Kunde schuldet die Steuer (§ 13b UStG im Inland)“** auf neuen Rechnungen gesetzt. Ist die Bescheinigung am Rechnungsdatum abgelaufen, erscheint ein Hinweis und der Haken bleibt leer.
 - Alle Positionen werden mit **0 % USt** berechnet
 - Auf dem PDF steht „Steuerschuldnerschaft des Leistungsempfängers“ (§ 14a Abs. 5 UStG)
-- In der E-Rechnung: Steuerkategorie **AE**
+- In der E-Rechnung: Steuerkategorie **AE**. Die Prüfung der E-Rechnung verlangt dabei die USt-IdNr. des Kunden. Fehlt sie, fragt RechnungsFee beim Finalisieren nach. Die Rechnung selbst ist auch ohne sie gültig.
 - Beim Verbuchen der Zahlung: Kategorie „Erlöse § 13b UStG (Kunde schuldet die Steuer)“, Konto **8337** (SKR03) bzw. **4337** (SKR04), **EÜR Zeile 16**, in der **UStVA Kennzahl 60**
 
 Der Haken schließt sich mit den anderen Sonderfällen gegenseitig aus. Gutschrift und Ersatzrechnung übernehmen ihn.
