@@ -85,7 +85,7 @@ Name, Adresse, Steuernummer/USt-ID.
 
 **Steuernummer noch nicht zugeteilt?** Das Feld ist bewusst kein Pflichtfeld – bei einer Neugründung kann die Vergabe durch das Finanzamt einige Wochen dauern. Du kannst es leer lassen und später unter **Einstellungen → Unternehmen** nachtragen. Versuchst du danach eine Ausgangsrechnung zu finalisieren, ohne dass Steuernummer *oder* USt-IdNr. hinterlegt ist, weist dich RechnungsFee einmalig darauf hin (§14 Abs. 4 UStG verlangt eine von beiden als Pflichtangabe) – du kannst trotzdem bewusst fortfahren und die Rechnung später berichtigen.
 
-**Berufsauswahl:** Wähle deine Tätigkeitsart aus den Kacheln – die Berufsbezeichnung wird automatisch vorausgefüllt. Bei **Handwerk / Gewerbe** erscheint zusätzlich das Feld **„Bezeichnung des Gewerbes"** (z. B. „Tischlerei") – wird in der Anlage G Z. 4 übernommen.
+**Berufsauswahl:** Wähle deine Tätigkeitsart aus den Kacheln – die Berufsbezeichnung wird automatisch vorausgefüllt. Bei **Handwerk / Gewerbe** erscheint zusätzlich das Feld **„Bezeichnung des Gewerbes"** (z. B. „Tischlerei") – wird in der Anlage G Z. 4 übernommen. Die gewählte Kachel wird als **Branche** gespeichert. Bringt die Branche eigene Formularfelder mit (z. B. **Fahrradwerkstatt**: Modell, Rahmennummer usw. bei Waren), werden sie gleich angelegt. Ändern kannst du das später unter [Unternehmen einrichten → Branche & Felder](Unternehmen-einrichten#branche--felder-ab-v0717).
 
 **Kleinunternehmer §19 UStG:** Checkbox aktivieren → USt wird auf Rechnungen nicht ausgewiesen, Steuersatz gesperrt auf 0%.
 

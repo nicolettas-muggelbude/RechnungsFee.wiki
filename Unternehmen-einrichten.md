@@ -300,6 +300,30 @@ Rechnest du Bauleistungen oder Gebäudereinigung an Unternehmen ab, die die Umsa
 
 ---
 
+## Branche & Felder (ab v0.7.17)
+
+**Einstellungen → Unternehmen → Branche & Felder**
+
+Die Tätigkeit, die du im Einrichtungsassistenten wählst, wird als **Branche** gespeichert. Eine Branche kann passende Felder für Kunden, Waren und Dienstleistungen mitbringen. Den Anfang macht die **Fahrradwerkstatt**: Waren bekommen die Felder Modell, Ausstattung, Rahmenform, Rahmengröße, Rahmennummer, Farbe und Gewicht. Die übrigen Branchen bringen bisher nur Berufsbezeichnung und Kammer mit.
+
+**Branche wählen oder wechseln:** Branche auswählen und „Übernehmen …“ klicken. RechnungsFee zeigt vorher, welche Felder dazukommen. Es kommen nur Felder dazu, die es noch nicht gibt. Vorhandene Felder und deine Änderungen bleiben unverändert, beim Wechsel wird nichts gelöscht.
+
+**Felder anpassen:** Für Kunden, Waren und Dienstleistungen gibt es je eine Liste.
+- **sichtbar** – ausgeblendete Felder verschwinden aus dem Formular, gespeicherte Werte bleiben erhalten
+- **Pflicht** – das Formular lässt sich ohne Wert nicht speichern
+- **auf Rechnung** (nur Waren und Dienstleistungen) – der Wert steht auf der Rechnung unter der Position, z. B. „Modell: Kathmandu Hybrid · Rahmennummer: WCU12345“, und in der E-Rechnung als Artikelbeschreibung
+- **↑ / ↓** – Reihenfolge im Formular
+- **Bearbeiten** – Bezeichnung, Typ und Auswahlwerte ändern. Den Typ kannst du nur ändern, solange das Feld nirgends ausgefüllt ist
+- **Löschen** – nur, solange das Feld nirgends ausgefüllt ist. Sonst nur ausblenden, damit keine Daten verloren gehen
+
+**Eigene Felder:** „+ Feld hinzufügen“, Bezeichnung und Typ wählen: Text, Zahl, Datum oder Auswahl (feste Werte, mit Komma getrennt, z. B. „Bosch, Shimano, Yamaha“).
+
+**Auf der Rechnung festgeschrieben:** Solange die Rechnung ein Entwurf ist, zeigt sie den aktuellen Stand des Artikels. Beim Finalisieren werden die Angaben mit der Rechnung festgeschrieben, eine spätere Änderung am Artikel ändert die Rechnung nicht mehr. Rechnungen, die vor v0.7.17 finalisiert wurden, bleiben unverändert.
+
+> Kundenfelder erscheinen im Kundenformular, in der Detailansicht, in der DSGVO-Auskunft und im GoBD-Export. Beim Anonymisieren eines Kunden werden sie gelöscht. Auf der Rechnung stehen sie noch nicht.
+
+---
+
 ## Buchungsanzeige
 
 Unter **Funktionen → Buchungsanzeige** kannst du festlegen ob beim Buchen die SKR-Kontonummer hinter der Kategorie-Bezeichnung angezeigt wird.
