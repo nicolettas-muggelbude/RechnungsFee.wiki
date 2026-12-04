@@ -12,7 +12,15 @@ Mahnwesen, DATEV-Übergabe und Kontoauszüge.
 
 Zeigt **alle** Kunden und Lieferanten mit offenem Saldo auf einen Blick, statt jeden Partner einzeln öffnen zu müssen – sortiert nach Betrag, größter offener Posten zuerst. Zwei Kopfkacheln fassen zusammen: **Offene Salden gesamt** (was Kunden schulden bzw. was an Lieferanten zu zahlen ist) und **Guthaben gesamt** (Überzahlungen).
 
-Über die Filterbuttons **Alle / Offen / Guthaben** lässt sich die Liste eingrenzen. Ein Klick auf einen Partner öffnet direkt dessen Detailansicht mit bereits geöffnetem Tab „Kontokorrent".
+Über die Filterbuttons **Alle / Offen / Guthaben** lässt sich die Liste eingrenzen. Ein Klick auf einen Partner öffnet direkt dessen Detailansicht mit bereits geöffnetem Tab „Kontokorrent". Die Spalte **Nr.** zeigt die [Debitor- bzw. Kreditornummer](#debitor--und-kreditorennummern), unter der dein Steuerbüro den Partner führt.
+
+### Nach Fälligkeit aufteilen
+
+Mit dem Haken **„Nach Fälligkeit aufteilen“** siehst du, wie lange das Geld schon aussteht (Forderungsspiegel). Der offene Betrag der Rechnungen jedes Partners verteilt sich auf die Spalten **Nicht fällig / 1–30 / 31–60 / 61–90 / Über 90 Tage**, gezählt ab dem Fälligkeitsdatum (ohne Fälligkeit ab dem Rechnungsdatum). Darunter stehen die Summen, getrennt nach Kunden (Forderungen) und Lieferanten (Verbindlichkeiten).
+
+Aufgeteilt werden nur offene Rechnungen und Abschlagsrechnungen. Guthaben und Mahngebühren haben keine Fälligkeit, deshalb kann die Summe der Spalten vom Saldo abweichen. Ausgebuchte (uneinbringliche) Rechnungen zählen nicht mit.
+
+Die Übersicht zeigt immer den heutigen Stand. Eine Liste offener Posten zu einem Stichtag (z. B. für einen Jahresabschluss mit Bilanz) gibt es noch nicht. Für eine Liste der offenen Rechnungen eignet sich der Export der Rechnungsliste mit dem Filter „Offen“.
 
 > Partner mit ausgeglichenem Saldo (0,00 €) erscheinen hier bewusst nicht – die Übersicht ist gedacht für „wo muss ich noch handeln", nicht als vollständige Partnerliste.
 
