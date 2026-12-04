@@ -94,6 +94,8 @@ Bis v0.7.14 gingen die Abzüge verloren, wenn der Entwurf der Schlussrechnung im
 
 Übersteigt die Summe der verrechneten Abschlagsrechnungen die tatsächliche Gesamtleistung, wird die Schlussrechnung **negativ** – der Kunde hat dann de facto ein Guthaben. Das ist ein gültiger, speicherbarer Zustand (kein Fehler). Eine Zahlung auf eine solche Rechnung ist eine **Rückerstattung** an den Kunden statt einer Einnahme (das PDF zeigt entsprechend „Erstattungsbetrag“/„Wir erstatten Ihnen …“ statt „noch zu zahlen“, bei Barzahlung wird der Kassenstand geprüft).
 
+Überweist du den Betrag, findet der [Bank-Import](Bank-Import) die abgehende Überweisung im Abgleich und bucht sie als Rückerstattung (seit v0.7.17).
+
 ---
 
 ## Was passiert mit der verrechneten Abschlagsrechnung?
@@ -118,4 +120,3 @@ Eine **nicht verrechnete** Abschlagsrechnung (z. B. bei einem abgebrochenen Proj
 - **Nummernkreis** `AR-YY####` – konfigurierbar unter **Einstellungen → Nummernkreise**
 - **Kontokorrent** zeigt bei einer Abschlagsrechnung immer den tatsächlich gezahlten Betrag (inkl. Überzahlung) als Zahlungszeile – ein daraus entstehendes Guthaben ergibt sich automatisch aus der Saldo-Summe, nicht als eigener Posten
 - **E-Rechnung (ZUGFeRD/XRechnung)** – eine Abschlagsrechnung wird wie eine normale Rechnung exportiert. In der Schlussrechnung stehen die Positionen der gesamten Leistung, die verrechneten Abschlagsrechnungen gehen als bereits gezahlter Betrag in das Feld für Vorauszahlungen. Weil dieses Feld die Steuer nicht aufteilen kann, steht die Aufstellung je Abschlagsrechnung (netto, USt, brutto) zusätzlich als Bemerkung in der E-Rechnung. Bei genau einer Abschlagsrechnung verweist die E-Rechnung außerdem auf deren Nummer und Datum.
-- **Bank-Import:** eine Rückerstattung auf eine negative Schlussrechnung wird vom automatischen Bankabgleich aktuell noch nicht selbstständig erkannt – die manuelle Buchung über den Zahlungsdialog funktioniert bereits

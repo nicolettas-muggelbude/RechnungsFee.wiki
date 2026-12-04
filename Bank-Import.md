@@ -223,7 +223,7 @@ RechnungsFee gleicht Transaktionen nach dem Import automatisch ab. Dabei prüft 
 | **Rechnungsnummer** | Rechnungsnummer steht im Verwendungszweck – vollständig (`RE-24-0001`) oder nur der Zahlenteil (`240001`). Trennzeichen und Leerzeichen werden ignoriert. |
 | **Name** | Kunden-/Lieferantenname ähnelt dem Partnernamen der Transaktion |
 
-Die Richtung wird automatisch bestimmt: positive Transaktionen (Eingang) → Ausgangsrechnungen, negative (Ausgang) → Eingangsrechnungen. Für [Gutschriften](Rechnungen#gutschriften) gilt es umgekehrt: eine positive Transaktion (z. B. Erstattung eines Lieferanten) findet auch eine offene Lieferantengutschrift, eine negative (z. B. Kundenerstattung per Überweisung) auch eine offene Kundengutschrift.
+Die Richtung wird automatisch bestimmt: positive Transaktionen (Eingang) → Ausgangsrechnungen, negative (Ausgang) → Eingangsrechnungen. Für [Gutschriften](Rechnungen#gutschriften) gilt es umgekehrt: eine positive Transaktion (z. B. Erstattung eines Lieferanten) findet auch eine offene Lieferantengutschrift, eine negative (z. B. Kundenerstattung per Überweisung) auch eine offene Kundengutschrift oder eine [negative Schlussrechnung](Abschlagsrechnungen#negative-schlussrechnung-überdeckung) (seit v0.7.17).
 
 > **Skonto-Zahlungen:** Überweist der Kunde exakt den Betrag mit Skontoabzug innerhalb der auf der Rechnung hinterlegten Skonto-Frist, wird das automatisch erkannt – die Rechnung wird als vollständig bezahlt gebucht, inklusive korrektem Skonto-Journaleintrag. Nach Ablauf der Frist oder bei einem abweichenden Betrag zählt nur noch der volle Restbetrag als Treffer; siehe [Rechnungen → Skonto](Rechnungen#skonto).
 
