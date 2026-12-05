@@ -107,6 +107,7 @@ Sobald eine Abschlagsrechnung in einer Schlussrechnung verrechnet ist:
 - Sie fällt aus **Mahnwesen und Fälligkeitslisten** heraus (eine überfällige, aber bereits verrechnete Abschlagsrechnung wird nicht mehr gemahnt)
 - **Storno und Gutschrift** sind gesperrt, solange sie verrechnet ist – Hinweis: „storniere/bearbeite stattdessen die Schlussrechnung“
 - Sie steht für **keine weitere Schlussrechnung** mehr zur Auswahl
+- Ist sie nur teilweise bezahlt, steckt der offene Rest jetzt im Betrag der Schlussrechnung. Sobald die Schlussrechnung finalisiert ist, zählt der Rest deshalb nicht mehr als offen: Das Kontokorrent gleicht ihn mit einer Zeile **„Verrechnung“** am Datum der Schlussrechnung aus, und er fehlt in der Summe „Offen“ der Abschlagsrechnungen-Übersicht und in der Aufteilung nach Fälligkeit. Beispiel: Abschläge 4.000 € (2.500 € gezahlt) und 2.000 € (500 € gezahlt), Schlussrechnung 8.000 € − 3.000 € = 5.000 € → offen sind genau 5.000 € (bis v0.7.16 zeigte das Kontokorrent 8.000 €, Issue #657)
 
 Wird die **Schlussrechnung storniert** oder der **Entwurf gelöscht**, wird die Abschlagsrechnung automatisch wieder freigegeben – inklusive einer eventuell geschlossenen Kundenguthaben-Forderung, die dabei wieder öffnet.
 
