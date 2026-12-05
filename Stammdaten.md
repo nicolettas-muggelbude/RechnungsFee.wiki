@@ -355,7 +355,7 @@ Unter den Karten zeigt das Detail-Panel den **Bestandsverlauf**: jede Bewegung m
 |-----|----------------|
 | **Verkauf** | Finalisieren von Rechnung, Lieferschein oder Gutschrift |
 | **Verkauf storniert** | Storno eines dieser Dokumente; der ursprüngliche Verkauf wird als storniert markiert und zählt nicht mehr zum Abgang |
-| **Bestandskorrektur** | Bestand über das ✎-Symbol oder im Bearbeitungsformular geändert, z. B. nach einer Inventur |
+| **Bestandskorrektur** | Bestand über das ✎-Symbol oder im Bearbeitungsformular geändert, z. B. nach einer Inventur. Beim ✎-Symbol kannst du einen Grund eintragen (Inventur, Schwund, Bruch …), er steht dann im Verlauf. |
 
 Oben lassen sich Zeitraum und Art filtern. Die Kacheln darüber zeigen Anfangsbestand, Abgang, Stornos, Korrekturen und Endbestand des Zeitraums. Über **CSV** speicherst du die Liste.
 
