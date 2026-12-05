@@ -427,6 +427,8 @@ Schnellbuchungen und Buchungsvorlagen übernehmen die Voreinstellung der Kategor
 | **PDF (gescannt) / Foto** | ✅ Mit Tesseract OCR | Kassenbons, Handy-Fotos, eingescannte Rechnungen |
 | **POS-Kassenbon** | ✅ Automatisch | Erkennt Kassenbon-Layout (Beleg-Nr., USt-Tabelle) |
 
+**Gutschriften eines Lieferanten:** Ist die E-Rechnung eine Gutschrift (ZUGFeRD/XRechnung mit Rechnungsart 381 oder UBL-Gutschrift), übernimmt der Import sie nicht als Rechnung (ab v0.7.17). Stattdessen erscheint ein Hinweis mit der Nummer der Rechnung, auf die sie sich bezieht. Öffne diese Eingangsrechnung, lege über **„↩ Gutschrift“** die [Gutschrift](#gutschriften) an und hänge die Datei dort als Beleg an. Vorher wurde eine solche Gutschrift als zu zahlende Rechnung übernommen.
+
 ### E-Rechnungen lesbar anzeigen
 
 Eine XRechnung ist eine reine XML-Datei, und auch in einer ZUGFeRD-PDF stecken die maßgeblichen Daten in der eingebetteten XML. Mit **„Lesbar anzeigen“** zeigt RechnungsFee diese Daten als übersichtliche Seite (seit v0.7.14):
