@@ -428,8 +428,8 @@ Die **Vorschau** rechts neben dem Eingabefeld zeigt die Signatur sofort gerender
 
 #### Logo und Bilder in der Signatur (ab v0.7.17)
 
-- **Logo** fügt an der Schreibmarke dein Firmenlogo ein (der Knopf erscheint, sobald unter Firma ein Logo hinterlegt ist).
-- **Bild** öffnet die Dateiauswahl für ein Bild von deinem Rechner (PNG, JPEG, GIF, WEBP oder SVG, höchstens 2 MB). Es wird verkleinert in deinem Profil abgelegt.
+- **🏢 (Firmenlogo)** fügt an der Schreibmarke dein Firmenlogo ein (der Knopf erscheint, sobald unter Firma ein Logo hinterlegt ist).
+- **🖼️ (Bild)** öffnet die Dateiauswahl für ein Bild von deinem Rechner (PNG, JPEG, GIF, WEBP oder SVG, höchstens 2 MB). Es wird verkleinert in deinem Profil abgelegt.
 
 Beide werden beim Versand über SMTP **in die Mail eingebettet**: Der Empfänger sieht sie sofort, ohne dass sein Mailprogramm etwas aus dem Netz nachladen muss. Das Logo erscheint 60 Pixel hoch, SVG und WEBP werden für die Mail in PNG umgewandelt. Ein Pfad zu einer Datei auf deinem Rechner, z. B. `![](C:\Bilder\siegel.png)`, funktioniert dagegen nicht, denn diesen Pfad gibt es beim Empfänger nicht.
 
