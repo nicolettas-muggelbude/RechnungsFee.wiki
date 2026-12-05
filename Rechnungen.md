@@ -952,6 +952,7 @@ Beide funktionieren technisch identisch und teilen sich denselben Nummernkreis (
 3. RechnungsFee legt automatisch an:
    - Eigene Gutschrift-Nummer (`GS-YY####`) – sie wird beim Finalisieren vergeben
    - Alle Positionen der Originalrechnung mit **negativen Mengen** (spiegelt die Rechnung)
+   - Rechnungs- und Positionsrabatt sowie die Eingabeart (Netto/Brutto) der Rechnung – der Betrag entspricht also genau der Rechnung (ab v0.7.17; vorher fehlten Rabatte, und die Gutschrift ließ sich dann nicht finalisieren)
    - Status: **Entwurf** – noch bearbeitbar
 4. Im Entwurf kannst du Positionen anpassen (z. B. nur einzelne Positionen gutschreiben)
 5. **„Finalisieren"** → Gutschrift ist unveränderlich und kann erstattet werden
