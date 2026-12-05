@@ -347,6 +347,22 @@ Lieferschein und Rechnung zählen also zusammen genau einmal, egal in welcher Re
 
 > **Dokumente aus der Zeit vor v0.7.12:** Bis dahin haben auch Angebote und Proforma-Rechnungen abgebucht, Lieferschein + Rechnung teils doppelt. Diese Fehlbestände korrigiert das Update nicht automatisch. Prüfe bei Bedarf den Bestand und setze ihn über das ✎-Symbol im Artikel richtig (Inventur).
 
+#### Bestandsverlauf (ab v0.7.17)
+
+Unter den Karten zeigt das Detail-Panel den **Bestandsverlauf**: jede Bewegung mit Datum, Art, Menge, Bestand danach und Herkunft (z. B. „Lieferschein LS-260003“).
+
+| Art | Entsteht durch |
+|-----|----------------|
+| **Verkauf** | Finalisieren von Rechnung, Lieferschein oder Gutschrift |
+| **Verkauf storniert** | Storno eines dieser Dokumente; der ursprüngliche Verkauf wird als storniert markiert und zählt nicht mehr zum Abgang |
+| **Bestandskorrektur** | Bestand über das ✎-Symbol oder im Bearbeitungsformular geändert, z. B. nach einer Inventur |
+
+Oben lassen sich Zeitraum und Art filtern. Die Kacheln darüber zeigen Anfangsbestand, Abgang, Stornos, Korrekturen und Endbestand des Zeitraums. Über **CSV** speicherst du die Liste.
+
+> Bewegungen gibt es erst ab v0.7.12. Älterer Bestand steckt im Anfangsbestand, deshalb läuft der Verlauf immer genau auf den aktuellen Bestand hinaus.
+
+Ist die Lagerführung unter Einstellungen → Unternehmen ausgeschaltet, ist der Verlauf ausgeblendet. Artikel mit Lagerführung bleiben trotzdem bearbeitbar, die Lagerführung lässt sich am Artikel dann aber nicht neu einschalten.
+
 #### Fehlermeldung bei zu geringem Bestand
 
 Wenn eine Rechnung finalisiert wird und der Bestand eines Artikels nicht ausreicht **und** Minusbestand nicht erlaubt ist, erscheint ein Fehler-Popup mit Artikelname, verfügbarem Bestand und benötigter Menge.
