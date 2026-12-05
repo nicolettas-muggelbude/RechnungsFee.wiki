@@ -418,11 +418,22 @@ Die Signatur wird automatisch unter jeden versendeten Text gesetzt.
 | `*kursiv*` | *kursiv* |
 | `` `code` `` | `code` |
 | `[Text](URL)` | Link |
-| `![alt](bild-url)` | Bild |
+| `![alt](bild-url)` | Bild aus dem Netz |
+| `![Firmenlogo](logo)` | Firmenlogo, eingebettet |
+| `![name](bild:datei.png)` | eigenes Bild, eingebettet |
 
 HTML-Tags wie `<pre>` werden ebenfalls unterstützt.
 
 Die **Vorschau** rechts neben dem Eingabefeld zeigt die Signatur sofort gerendert – genau so wie sie der Empfänger in der HTML-Mail sieht. Der Empfänger erhält zusätzlich einen plain-text-Fallback.
+
+#### Logo und Bilder in der Signatur (ab v0.7.17)
+
+- **Logo** fügt an der Schreibmarke dein Firmenlogo ein (der Knopf erscheint, sobald unter Firma ein Logo hinterlegt ist).
+- **Bild** öffnet die Dateiauswahl für ein Bild von deinem Rechner (PNG, JPEG, GIF, WEBP oder SVG, höchstens 2 MB). Es wird verkleinert in deinem Profil abgelegt.
+
+Beide werden beim Versand über SMTP **in die Mail eingebettet**: Der Empfänger sieht sie sofort, ohne dass sein Mailprogramm etwas aus dem Netz nachladen muss. Das Logo erscheint 60 Pixel hoch, SVG und WEBP werden für die Mail in PNG umgewandelt. Ein Pfad zu einer Datei auf deinem Rechner, z. B. `![](C:\Bilder\siegel.png)`, funktioniert dagegen nicht, denn diesen Pfad gibt es beim Empfänger nicht.
+
+Beim Versand über Thunderbird oder dein Mailprogramm gelten dessen Signatur und Einstellungen, die Bilder entfallen dort. Hochgeladene Bilder, die nicht mehr in der Signatur vorkommen, räumt RechnungsFee beim Speichern auf.
 
 ---
 
