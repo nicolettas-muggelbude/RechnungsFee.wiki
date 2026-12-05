@@ -709,6 +709,7 @@ Gesamtbetrag    750,00 €
 - **Rechnungsrabatt:** steht seit v0.7.14 als Nachlass auf Belegebene in der E-Rechnung, je Steuersatz ein Eintrag mit dem Grund „Rabatt X %“ bzw. „Rabatt“. Positionssumme, Nachlass, Steuer und Zahlbetrag stimmen auf den Cent mit dem PDF überein. Vorher fehlte der Rechnungsrabatt in der E-Rechnung, dort stand der Betrag ohne Rabatt.
 - In einer **Schlussrechnung** gilt der Rechnungsrabatt nur für die Leistung, nicht für die abgezogenen Abschlagsrechnungen (→ [Abschlagsrechnungen](Abschlagsrechnungen)).
 - **Ohne USt-IdNr.** (z. B. als Kleinunternehmer) steht deine Steuernummer zusätzlich als Verkäuferkennung in der E-Rechnung (ab v0.7.17). Die Steuernummer allein zählt für Prüfprogramme nicht als Kennung (Regel BR-CO-26).
+- **Gutschrift:** ist in der E-Rechnung als Gutschrift gekennzeichnet (Rechnungsart 381) mit positiven Beträgen und verweist auf die korrigierte Rechnung (ab v0.7.17). Vorher stand sie als Rechnung mit negativen Beträgen darin.
 - **Prüfen mit dem KoSIT-Validator:** RechnungsFee erzeugt die E-Rechnung im XRechnung-Format. Der Validator verlangt dafür Telefon und E-Mail in deinen Unternehmensdaten sowie eine E-Mail-Adresse beim Kunden. Fehlen sie, meldet er Fehler (BR-DE-6, BR-DE-7, PEPPOL-EN16931-R010/R020).
 
 ---
