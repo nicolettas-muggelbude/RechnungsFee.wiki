@@ -429,6 +429,12 @@ Schnellbuchungen und Buchungsvorlagen übernehmen die Voreinstellung der Kategor
 
 **Gutschriften eines Lieferanten:** Ist die E-Rechnung eine Gutschrift (ZUGFeRD/XRechnung mit Rechnungsart 381 oder UBL-Gutschrift), übernimmt der Import sie nicht als Rechnung (ab v0.7.17). Stattdessen erscheint ein Hinweis mit der Nummer der Rechnung, auf die sie sich bezieht. Öffne diese Eingangsrechnung, lege über **„↩ Gutschrift“** die [Gutschrift](#gutschriften) an und hänge die Datei dort als Beleg an. Vorher wurde eine solche Gutschrift als zu zahlende Rechnung übernommen.
 
+**Prüfung der Pflichtangaben (ab v0.7.17):** Weist eine E-Rechnung Umsatzsteuer aus, prüft der Import, ob die Angaben für den Vorsteuerabzug nach § 14 Abs. 4 UStG in der XML stehen: Name und Anschrift von Lieferant und Empfänger, Steuernummer oder USt-IdNr. des Lieferanten, Rechnungsnummer, Rechnungsdatum, Leistungsdatum oder -zeitraum, Bezeichnung und Menge der Leistung, Steuersatz sowie Entgelt und Steuer je Satz. Außerdem rechnet er Steuer und Summen nach und vergleicht den Empfänger mit deinen Stammdaten. Fehlt etwas oder passt etwas nicht, erscheint ein Hinweis. Übernehmen kannst du die Rechnung trotzdem. Bitte den Lieferanten in dem Fall um eine berichtigte Rechnung. Maßgeblich für den Vorsteuerabzug ist der XML-Teil, nicht das sichtbare PDF.
+
+- Ohne ausgewiesene Steuer (z. B. Rechnung eines Kleinunternehmers) wird nicht geprüft, dort gibt es keine Vorsteuer.
+- Bis 250 € brutto gelten die Erleichterungen der Kleinbetragsrechnung (§ 33 UStDV): Empfänger, Steuernummer, Rechnungsnummer und Leistungsdatum sind dann nicht nötig.
+- Geprüft werden nur diese Pflichtangaben, keine vollständige technische Prüfung nach XRechnung/EN 16931 (Issue #663).
+
 ### E-Rechnungen lesbar anzeigen
 
 Eine XRechnung ist eine reine XML-Datei, und auch in einer ZUGFeRD-PDF stecken die maßgeblichen Daten in der eingebetteten XML. Mit **„Lesbar anzeigen“** zeigt RechnungsFee diese Daten als übersichtliche Seite (seit v0.7.14):
