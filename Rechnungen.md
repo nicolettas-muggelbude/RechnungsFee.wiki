@@ -48,6 +48,10 @@ Frei getippte Positionen ohne Artikel bleiben in der Spalte leer. Längere Numme
 
 > **Tipp:** Deine eigene Artikelnummer trägst du unter **Stammdaten → Artikel → Artikelcode** ein (bei allen Artikeltypen). Sie erscheint dann auch in der Artikelliste und bei der Artikelauswahl. Die automatisch vergebene Nummer bleibt daneben bestehen und wird intern für Suche und Verknüpfungen genutzt.
 
+### Fensterumschlag (DIN 5008)
+
+Beide Vorlagen und die Mahnung sind nach DIN 5008 Form B aufgebaut: Die Anschrift steht im Feld von 45 bis 90 mm unter dem oberen Blattrand und passt in Fensterumschläge DIN lang und C5/6. Der Dokumenttext (Titel wie „Rechnung RE-…“) beginnt ab v0.7.17 frühestens bei 98,5 mm, also unter dem Fenster. Vorher begann er direkt unter der Anschrift und war bei kurzen Anschriften im Fenster zu sehen. Bereits archivierte Original-PDFs bleiben unverändert.
+
 ### Positionsnummern (Spalte „Pos.")
 Unter **Einstellungen → Rechnungsvorlagen** kannst du **„Positionsnummern anzeigen"** einschalten. Das PDF bekommt dann ganz links eine Spalte „Pos." mit 1, 2, 3 … – praktisch, wenn du mit deinem Kunden über einzelne Positionen sprichst. Die Nummern gelten für Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Lieferscheine und Gutschriften.
 
