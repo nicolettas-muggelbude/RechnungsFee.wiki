@@ -22,8 +22,10 @@ Erzeugt ein ZIP-Archiv mit allen buchhalterisch relevanten Daten für ein Kalend
 | `lieferanten.csv` | Lieferantenstammdaten |
 | `integritaetspruefung.csv` | SHA-256-Signaturprüfung aller Journaleinträge und Tagesabschlüsse |
 | `belege.csv` | Index aller angehängten Belege mit SHA256-Prüfsumme |
-| `belege/` | Die zugehörigen Dateien: Eingangsbelege (PDF/A wenn verfügbar, sonst Original) sowie die archivierten Original-PDFs eigener Ausgangsrechnungen |
+| `belege/` | Die zugehörigen Dateien: Eingangsbelege (PDF/A wenn verfügbar, sonst Original) sowie die archivierten Original-PDFs eigener Ausgangsrechnungen (`ausgangsrechnung_<ID>_<Rechnungsnummer>.pdf`, derselbe Name steht in `belege.csv`) |
 | `gobd_pruefbericht.pdf` | Übersicht mit Summen und Validierungsergebnis |
+
+**Welche Belege kommen hinein?** Alle Belege zu Buchungen des Jahres und zusätzlich alle finalisierten Rechnungen, Gutschriften und Abschlagsrechnungen mit Rechnungsdatum im Jahr, auch wenn sie noch nicht bezahlt sind. Bei eigenen Rechnungen gibt es eine Datei erst, wenn das Original archiviert ist, also nach dem ersten Drucken, PDF-Speichern oder Versenden. Bis v0.7.16 fehlten unbezahlte Rechnungen ganz, und `index.xml` und der Prüfbericht nannten fest die Version 0.1 (Issue #662).
 
 **Verwendung:** Für Steuerberater, Betriebsprüfung oder eigene Archivierung. Jährlich exportieren und sicher aufbewahren (GoBD: 10 Jahre Aufbewahrungspflicht).
 
