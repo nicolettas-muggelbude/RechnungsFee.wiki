@@ -66,13 +66,17 @@ Fehlermeldung – z. B. **„Debitorennummer '10001' ist bereits vergeben."**
 | Spalte | Inhalt |
 |--------|--------|
 | **Datum** | Ausgabedatum (Rechnung) oder Buchungsdatum (Zahlung) |
-| **Typ** | Rechnung · Zahlung · Gutschrift · Storno |
+| **Typ** | Rechnung · Abschlag · Zahlung · Skonto · Gutschrift · Storno · Verrechnung · Mahngebühr · Verzugszinsen |
 | **Beleg-Nr.** | Rechnungs- oder Journalnummer |
 | **Betrag** | + Forderung / Verbindlichkeit, − Ausgleich |
 | **Saldo** | Laufender Saldo nach dieser Buchung |
 
 Der Saldo am Ende der Liste zeigt den aktuell offenen Posten.
 Grün = ausgeglichen oder Guthaben.
+
+**Skonto** steht als eigene Zeile neben der Zahlung: Zahlung und Skonto zusammen gleichen die Rechnung aus.
+
+**Mahngebühren:** Übernimmt eine Mahnung die noch offene Gebühr einer früheren Mahnung, steht die übernommene Gebühr nur einmal im Kontokorrent, bei der früheren Mahnung. Die neue Mahnung zeigt nur ihre eigene Gebühr, mit dem Hinweis, aus welcher Mahnung Beträge übernommen wurden.
 
 ---
 
