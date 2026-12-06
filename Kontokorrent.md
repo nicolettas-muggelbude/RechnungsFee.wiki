@@ -67,7 +67,7 @@ Fehlermeldung – z. B. **„Debitorennummer '10001' ist bereits vergeben."**
 |--------|--------|
 | **Datum** | Ausgabedatum (Rechnung) oder Buchungsdatum (Zahlung) |
 | **Typ** | Rechnung · Abschlag · Zahlung · Skonto · Gutschrift · Storno · Verrechnung · Mahngebühr · Verzugszinsen |
-| **Beleg-Nr.** | Rechnungs- oder Journalnummer |
+| **Beleg-Nr.** | Rechnungsnummer; bei Zahlung und Skonto die Nummer der bezahlten Rechnung (Journalnummer im Tooltip, Maus über die Nummer halten) |
 | **Betrag** | + Forderung / Verbindlichkeit, − Ausgleich |
 | **Saldo** | Laufender Saldo nach dieser Buchung |
 
