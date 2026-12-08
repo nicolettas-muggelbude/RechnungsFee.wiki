@@ -54,6 +54,8 @@ Beide Vorlagen und die Mahnung sind nach DIN 5008 Form B aufgebaut: Die Anschrif
 
 **Falz- und Lochmarken:** Unter **Einstellungen → Rechnungsvorlagen** kannst du **„Falz- und Lochmarken“** einschalten. Am linken Rand der ersten Seite erscheinen dann kurze graue Striche: die Falzmarken bei 105 und 210 mm für den Umschlag DIN lang und eine etwas längere Lochmarke in der Blattmitte (148,5 mm) für den Locher. Das gilt für beide Vorlagen, alle Dokumente und Mahnungen. Standardmäßig ist es aus. Die Einstellung wird beim Finalisieren eingefroren, bereits finalisierte Dokumente bleiben unverändert.
 
+**Lange Firmennamen:** Passt eine Angabe nicht in ihren Platz, setzt RechnungsFee die Schrift ab v0.7.17 kleiner, statt in die Nachbarspalte zu schreiben. Die Absenderzeile über der Anschrift geht bis 5 pt herunter, notfalls mit engeren Trennpunkten. Reicht das nicht, wird der Name gekürzt, Straße und Ort bleiben vollständig. Im Absenderblock oben rechts geht der Name bis 8 pt herunter und wird danach umgebrochen. In der Fußzeile gilt 6 pt für den Namen und 5,5 pt für die übrigen Zeilen, danach wird ebenfalls umgebrochen. Vorher überlappten lange Namen ab etwa 35 Zeichen.
+
 ### Positionsnummern (Spalte „Pos.")
 Unter **Einstellungen → Rechnungsvorlagen** kannst du **„Positionsnummern anzeigen"** einschalten. Das PDF bekommt dann ganz links eine Spalte „Pos." mit 1, 2, 3 … – praktisch, wenn du mit deinem Kunden über einzelne Positionen sprichst. Die Nummern gelten für Rechnungen, Angebote, Aufträge, Proforma-Rechnungen, Lieferscheine und Gutschriften.
 
