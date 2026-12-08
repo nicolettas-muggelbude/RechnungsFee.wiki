@@ -724,6 +724,7 @@ Gesamtbetrag    750,00 €
 - In einer **Schlussrechnung** gilt der Rechnungsrabatt nur für die Leistung, nicht für die abgezogenen Abschlagsrechnungen (→ [Abschlagsrechnungen](Abschlagsrechnungen)).
 - **Ohne USt-IdNr.** (z. B. als Kleinunternehmer) steht deine Steuernummer zusätzlich als Verkäuferkennung in der E-Rechnung (ab v0.7.17). Die Steuernummer allein zählt für Prüfprogramme nicht als Kennung (Regel BR-CO-26).
 - **Gutschrift:** ist in der E-Rechnung als Gutschrift gekennzeichnet (Rechnungsart 381) mit positiven Beträgen und verweist auf die korrigierte Rechnung (ab v0.7.17). Vorher stand sie als Rechnung mit negativen Beträgen darin.
+- **„ZUGFeRD ✓“ in der Detailansicht** erscheint ab v0.7.17 nur, wenn die PDF die E-Rechnung (XML) wirklich enthält. Sonst steht dort „ohne XML“ mit dem Grund. Häufig fehlen Steuernummer bzw. USt-IdNr., Straße, PLZ oder Ort in den Unternehmensdaten. Diese Angaben werden beim Finalisieren mit der Rechnung festgeschrieben, Nachtragen wirkt deshalb erst bei neuen Rechnungen. Wurde das Original schon ohne XML gespeichert (erster Druck oder Versand), bleibt es so, auch alle Kopien. Eine neue Rechnung mit XML bekommst du dann über Storno und Ersatzrechnung. Vorher zeigte das Häkchen nur, dass ZUGFeRD beim Kunden eingeschaltet ist.
 - **Prüfen mit dem KoSIT-Validator:** RechnungsFee erzeugt die E-Rechnung im XRechnung-Format. Der Validator verlangt dafür Telefon und E-Mail in deinen Unternehmensdaten sowie eine E-Mail-Adresse beim Kunden. Fehlen sie, meldet er Fehler (BR-DE-6, BR-DE-7, PEPPOL-EN16931-R010/R020).
 
 ---
