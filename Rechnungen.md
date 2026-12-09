@@ -311,7 +311,7 @@ Musterstraße 42
 
 ### Neuen Kunden anlegen
 
-Wenn du den Gelegenheitskunden in Zukunft häufiger benötigst, klicke neben dem Kundenfeld auf **„+"** → der Name wird ins Neuanlage-Formular übernommen. Nach dem Speichern ist der neue Stammdatensatz direkt im Kundenfeld ausgewählt.
+Wenn du den Gelegenheitskunden in Zukunft häufiger benötigst, klicke neben dem Kundenfeld auf **„+"** → Name und Adresse des Einmalkunden stehen schon im Neuanlage-Formular (der Name im Feld „Firmenname“, bei Privatkunden dort in Vor- und Nachname verschieben). Nach dem Speichern ist der neue Stammdatensatz direkt im Kundenfeld ausgewählt, das Dokument gehört dann zu diesem Kunden. Frühere Dokumente mit dem Einmalkunden (z. B. das Angebot) bleiben unverändert.
 
 ### Für alle Dokumenttypen
 
