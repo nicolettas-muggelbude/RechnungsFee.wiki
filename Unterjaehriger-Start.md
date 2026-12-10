@@ -41,7 +41,7 @@ Nimm einen **Monatsanfang**, am besten passend zu deinem Voranmeldungszeitraum (
 
 Im Setup-Assistenten als **Kassenbestand** den gezählten Bestand am Stichtag eintragen. Hast du den Schritt übersprungen, findest du in den [Häufigen Fragen](Haeufige-Fragen#allgemein), wie du ihn nachträgst.
 
-Bankkonten haben in RechnungsFee keinen Anfangssaldo – hier ist nichts zu tun.
+Bankkonten brauchen keinen Anfangssaldo. Willst du ihre Kontostände in RechnungsFee sehen, schalte die [Kontostände](Bank-Import#kontostände-und-kontoblatt) ein und trag den Stand am Stichtag ein.
 
 ### 3. Nummernkreise fortführen
 

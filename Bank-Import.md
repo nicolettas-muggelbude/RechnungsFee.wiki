@@ -135,6 +135,21 @@ Das Feld **Kontoinhaber (optional)** am Konto gehört nicht zum Import: Es besti
 
 ---
 
+## Kontostände und Kontoblatt
+
+Seit v0.7.18 optional: **Einstellungen → Unternehmen → Funktionen → Kontostände der Bank- und Zahlungskonten**. Beim Einschalten fragt RechnungsFee je Konto (Bankkonto, Zahlungsdienstleister, Kassensystem) den **Anfangsbestand** mit **Stichtag** ab. Gemeint ist der Stand zu Beginn des Stichtags, also der Endstand des Vortags laut Kontoauszug. Vorgeschlagen wird der Beginn des Wirtschaftsjahres. Buchungen vor dem Stichtag zählen nicht in den Kontostand. Ein leeres Feld trägst du später beim Konto (✏️) nach.
+
+Unter **Einstellungen → Konten** steht dann bei jedem aktiven Konto der aktuelle Stand, ohne Anfangsbestand der Hinweis „Anfangsbestand fehlt“. **Kontoblatt** öffnet alle Bewegungen mit laufendem Stand, wahlweise für einen Zeitraum und als CSV.
+
+Welche Buchungen zu welchem Konto gehören:
+1. Buchungen mit eigenem Konto (Bank-Import, Buchungsvorlagen) zählen zu diesem Konto.
+2. Alle anderen nach Zahlungsart: Bank und Karte zum Standard-Bankkonto (bei nur einem Bankkonto zu diesem), PayPal zum einzigen Zahlungsdienstleister, Kasse zum einzigen Kassensystem.
+3. Gibt es mehrere Konten derselben Art ohne Standard, zählt die Buchung zu keinem Konto. Unter den Konten steht dann ein Hinweis mit der Anzahl.
+
+Bereits gebuchte Einträge werden dafür nicht verändert, die Zuordnung passiert nur in der Auswertung. Die Barkasse hat ihren eigenen Kassenbestand und gehört nicht dazu.
+
+---
+
 ## Transaktionsliste
 
 Nach dem Import zeigt die Bank-Import-Seite alle Transaktionen des aktiven Kontos. Bei mehreren Konten wechselst du über die **Konto-Tabs** oben.
