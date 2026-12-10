@@ -141,8 +141,10 @@ Seit v0.7.18 optional: **Einstellungen → Unternehmen → Funktionen → Kontos
 
 Unter **Einstellungen → Konten** steht dann bei jedem aktiven Konto der aktuelle Stand, ohne Anfangsbestand der Hinweis „Anfangsbestand fehlt“. **Kontoblatt** öffnet alle Bewegungen mit laufendem Stand, wahlweise für einen Zeitraum und als CSV.
 
+Gibt es zu einer Zahlungsart mehrere Konten (z. B. Giro und Tagesgeld), erscheint im Buchungsformular, bei Split-Buchungen und bei „Zahlung erfassen“ unter der Zahlungsart das Feld **Konto**. Ohne Auswahl gilt das Standardkonto. Hat das gewählte Konto eine eigene DATEV-Nummer, nimmt der DATEV-Export diese.
+
 Welche Buchungen zu welchem Konto gehören:
-1. Buchungen mit eigenem Konto (Bank-Import, Buchungsvorlagen) zählen zu diesem Konto.
+1. Buchungen mit eigenem Konto (Auswahl beim Buchen, Bank-Import, Buchungsvorlagen) zählen zu diesem Konto.
 2. Alle anderen nach Zahlungsart: Bank und Karte zum Standard-Bankkonto (bei nur einem Bankkonto zu diesem), PayPal zum einzigen Zahlungsdienstleister, Kasse zum einzigen Kassensystem.
 3. Gibt es mehrere Konten derselben Art ohne Standard, zählt die Buchung zu keinem Konto. Unter den Konten steht dann ein Hinweis mit der Anzahl.
 
