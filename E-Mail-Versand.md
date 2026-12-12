@@ -119,7 +119,9 @@ Es öffnet sich ein Compose-Dialog:
 
 ## Vorlagen anpassen
 
-Betreff und Text werden aus den hinterlegten Vorlagen befüllt. Je Dokumenttyp gibt es eine eigene Vorlage (Reiter Rechnung, Angebot, Proforma, Auftrag, Mahnung).
+Betreff und Text werden aus den hinterlegten Vorlagen befüllt. Je Dokumenttyp gibt es eine eigene Vorlage (Reiter Rechnung, Abschlagsrechnung, Angebot, Proforma, Auftrag, Mahnung). Reiter erscheinen nur für eingeschaltete Funktionen, „Rechnung“ immer.
+
+**Abschlagsrechnung:** Solange du dort nichts speicherst, gilt die Vorlage „Rechnung“. „Zurücksetzen“ setzt einen Vorschlag ein, der von Abschlag spricht und auf die Verrechnung in der Schlussrechnung hinweist.
 
 → [Unternehmen einrichten → Mail-Vorlagen](Unternehmen-einrichten#mail-vorlagen)
 
