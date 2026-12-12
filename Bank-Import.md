@@ -149,6 +149,8 @@ Welche Buchungen zu welchem Konto gehören:
 3. Gibt es mehrere Konten derselben Art ohne Standard, zählt die Buchung zu keinem Konto. Unter den Konten steht dann ein Hinweis mit der Anzahl.
 4. Ein Storno zählt immer zum Konto der stornierten Buchung.
 
+Auf dem **Dashboard** lässt sich das Widget **Kontostände** einblenden (Dashboard anpassen). Liefert die CSV deiner Bank einen Kontostand je Umsatz, steht darunter „Laut Bank am …“ mit dem Stand nach dem letzten importierten Umsatz. Weicht RechnungsFee am selben Tag davon ab, erscheint die Differenz. Typische Ursachen sind noch nicht gebuchte Umsätze aus dem Bank-Import, ein falscher Anfangsbestand oder eine Buchung auf dem falschen Konto.
+
 Bereits gebuchte Einträge werden dafür nicht verändert, die Zuordnung passiert nur in der Auswertung. Die Barkasse hat ihren eigenen Kassenbestand und gehört nicht dazu.
 
 ---
