@@ -115,6 +115,8 @@ Manche Exporte, z. B. aus Finanzguru, enthalten die Buchungen mehrerer Konten in
 - **Fehlendes Konto anlegen …:** öffnet das Kontoformular, IBAN bzw. Kennung und Name sind schon eingetragen.
 - **IBAN am Konto hinterlegen / Kennung am Konto ergänzen:** Ist das Häkchen gesetzt, erkennt der nächste Import das Konto von selbst. Eine bereits vorhandene andere IBAN wird nie überschrieben.
 
+Enthält die Datei nur ein Herkunftskonto, gibt es keine eigene Auswahl je Konto. RechnungsFee erkennt das Konto dann wie bei anderen Banken über die IBAN bzw. die E-Mail-Adresse (Kennung) und wählt es vor, über den Kontonamen allein nicht.
+
 Importieren lässt sich erst, wenn jedem Herkunftskonto ein Konto zugeordnet oder „Privat“ gewählt ist. Jedes Konto bekommt einen eigenen Importeintrag, der Abgleich mit offenen Rechnungen läuft je Konto.
 
 Bei Bankkonten zeigt das Kontoformular das Feld **Kennung / Konto-ID** nur, wenn dort schon eine Kennung steht, z. B. aus einem solchen Import.
