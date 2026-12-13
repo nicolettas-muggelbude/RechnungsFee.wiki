@@ -289,6 +289,18 @@ Nutzt du die Kasse **helloCash**, kannst du sie unter **Funktionen → Kassensys
 3. **„Kasse speichern“**, dann **„Verbindung testen“**. RechnungsFee zeigt die Zahlungsarten der Kasse und den Kassenstand in helloCash.
 4. Unter **Einstellungen → Konten** die Ladenkasse mit der Kontoart **„Kasse“** anlegen (nur wählbar, solange die Anbindung eingeschaltet ist). Sie braucht keine IBAN, wird nie Standardkonto und erscheint nicht im Bank-Import. Als DATEV-Nummer schlägt RechnungsFee die Nebenkasse vor (SKR03 1010, SKR04 1610). Führt dein Steuerbüro die Ladenkasse als Hauptkasse 1000 bzw. 1600, trägst du diese Nummer ein und gibst der Handkasse unter Export → DATEV-Konfiguration → **Bar (Kasse)** eine andere, z. B. 1010.
 5. Jede Zahlungsart der Kasse einem Konto zuordnen: Bar → Ladenkasse, Kartenzahlungen → Konto des Zahlungsdienstleisters (z. B. SumUp, Mollie).
+6. **„Stammdaten übernehmen“** (ab v0.7.18): Artikel, Dienstleistungen und Kunden aus helloCash nach RechnungsFee holen, auf Wunsch mit den Lagerbeständen.
+
+### Stammdaten aus helloCash übernehmen (ab v0.7.18)
+
+Wähle aus, was übernommen werden soll, und klick auf **„Vorschau anzeigen“**. Die Vorschau zeigt je Bereich, was neu angelegt, was mit einem vorhandenen Eintrag verknüpft und was übersprungen würde. Gespeichert wird erst mit **„Übernehmen“**.
+
+- **Vorhandene Einträge** erkennt RechnungsFee am Artikelcode bzw. an der EAN, sonst an der gleichen Bezeichnung. Kunden erkennt es an der E-Mail-Adresse, sonst am Firmennamen bzw. an Vor- und Nachname. Erkannte Einträge werden nur verknüpft und bleiben unverändert.
+- **Übersprungen** wird, was sich nicht eindeutig zuordnen lässt (z. B. zwei Artikel mit derselben Bezeichnung), Einträge ohne Namen und Artikel mit einem Steuersatz, den es unter MwSt.-Sätze nicht gibt. Die Gründe stehen unter „Einzeln anzeigen“.
+- **Lagerbestände** gelten als Anfangsbestand: Neue Artikel bekommen den Bestand aus helloCash, bei verknüpften Artikeln wird er als Bestandskorrektur „Anfangsbestand aus helloCash“ im Artikel-Verlauf gebucht. Dafür muss die Lagerführung unter Funktionen eingeschaltet sein. Artikel, deren Bestand helloCash nicht führt, bleiben ohne Lagerführung.
+- Die Warengruppe aus helloCash wird als Warengruppe übernommen. Neue Artikel und Kunden bekommen Nummern aus deinen Nummernkreisen.
+
+Danach führt RechnungsFee Artikel, Kunden und Lager. Die Übernahme kannst du jederzeit wiederholen: Bereits verknüpfte Einträge bleiben unberührt, übernommen wird nur, was in helloCash neu dazugekommen ist.
 
 Das Abholen der Tagesumsätze folgt in einem der nächsten Updates (Issue #647).
 
