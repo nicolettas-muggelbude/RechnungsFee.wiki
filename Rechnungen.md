@@ -805,6 +805,8 @@ Beträgt der Gesamtbetrag einer Rechnung, Gutschrift oder Abschlagsrechnung gena
 
 > **Warum Original speichern?** Der Inhalt einer Rechnung kann sich nach der Finalisierung nicht mehr ändern – aber Stammdaten wie Firmenname oder Bankverbindung können es. Das gespeicherte Original friert den Zustand beim ersten Ausdruck ein, sodass alle Kopien immer identisch zum tatsächlich versendeten Dokument sind.
 
+**KOPIE-Wasserzeichen abschalten (ab v0.7.18):** Unter **Einstellungen → Rechnungsvorlagen → „Erneute Ausgabe als KOPIE kennzeichnen“** legst du fest, ob erneute Ausgaben das Wasserzeichen bekommen. Ab Werk ist der Haken gesetzt (Verhalten wie oben). Nimmst du ihn heraus, geht beim erneuten Drucken, beim PDF und bei allen Mailwegen immer das gespeicherte Original unverändert raus. Die Knöpfe heißen dann weiter „Drucken“ und „Mail senden“, und beim Versand über Thunderbird oder das Mailprogramm entfällt die Rückfrage. Im SMTP-Dialog ist der Haken „Als Kopie kennzeichnen“ nach der Einstellung vorbelegt und lässt sich im Einzelfall ändern. Rechtlich ist das in Ordnung: Ein inhaltlich identisches Mehrstück derselben Rechnung löst keine doppelte Steuer aus (Abschnitt 14c.1 Abs. 4 UStAE). Der [Verlauf](#verlauf-was-wann-mit-dem-dokument-passiert-ist) hält jede Ausgabe fest.
+
 ### Versand-Nachweis
 
 Nach dem ersten Drucken oder Mailen zeigt das Detail-Panel unter **„Original versandt"** Datum und Uhrzeit des Versands – z. B. `16.06.2026 10:30`. Das ist praktisch als schneller Nachweis wenn ein Kunde behauptet, das Dokument nicht erhalten zu haben, ohne dafür im Mailprogramm suchen zu müssen.
