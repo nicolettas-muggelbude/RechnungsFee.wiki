@@ -267,6 +267,17 @@ Im **Abgleich-Dialog** erscheinen alle passenden Rechnungen als Karten mit:
 
 Klick auf **„Als bezahlt markieren"** bucht die Transaktion gegen die gewählte Rechnung. Die Rechnung wechselt automatisch auf `bezahlt` (oder `teilweise` bei Anzahlung).
 
+Gilt für die Rechnung am Zahlungstag noch Skonto, steht auf der Karte zusätzlich „mit Skonto bis …“ mit dem Betrag nach Abzug.
+
+### Eine Zahlung für mehrere Rechnungen (ab v0.7.18)
+
+Bezahlt ein Kunde mehrere Rechnungen mit einer Überweisung (oder bezahlst du mehrere Rechnungen eines Lieferanten auf einmal), kreuzt du im Abgleich-Dialog die Rechnungen an. Rechnungen desselben Kunden erscheinen dort meist schon als „mögliche Treffer“, weil der Name passt. Unten zeigt RechnungsFee die Summe der offenen Beträge und wie die Zahlung verteilt wird. **„… Rechnungen als bezahlt markieren“** bucht je Rechnung eine eigene Zahlung.
+
+- **Skonto:** Passt die Zahlung auf die Beträge mit Skonto, wird jede Rechnung mit Skonto bezahlt und der Skonto je Rechnung gebucht. Hat der Kunde nur bei einigen Rechnungen Skonto gezogen, erkennt RechnungsFee auch das, solange genau eine Kombination passt.
+- **Passt nichts genau** (oder mehrere Skonto-Kombinationen gleich gut): Die Zahlung wird ohne Skonto verteilt, die älteste Rechnung zuerst. Reicht sie nicht, bleibt die jüngste teilweise offen. Ist sie größer, wird der Rest wie eine Überzahlung erfasst (Mahngebühren, sonst Guthaben).
+- Gutschriften und negative Schlussrechnungen lassen sich nicht in eine Sammelzahlung aufnehmen.
+- In der Transaktionsliste steht danach die erste Rechnung mit „+ 1 weitere“. Nimmst du eine dieser Zahlungen an der Rechnung zurück, bleibt die Transaktion gebucht, solange noch eine der anderen bezahlt ist. Erst wenn alle zurückgenommen sind, kannst du sie neu abgleichen.
+
 ### Ohne Rechnungsbezug buchen
 
 Im Abgleich-Dialog gibt es unten **„Ohne Rechnungsbezug buchen"** – für Transaktionen die keiner Rechnung entsprechen (Gehalt, Miete, Versicherungen …).
