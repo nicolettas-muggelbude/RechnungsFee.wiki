@@ -176,7 +176,7 @@ Du kannst auch nach einem **Betrag** suchen:
 - `119,00` findet genau 119,00 €
 - Das Vorzeichen spielt keine Rolle, Brutto- und Nettobetrag werden beide geprüft
 
-Die Summen oben rechts zeigen dann nur die gefundenen Buchungen. Suchst du über mehrere Jahre, stelle vorher den Modus **Zeitraum** ein. Der PDF-/CSV-Export enthält weiterhin den ganzen Zeitraum, nicht nur die Suchtreffer.
+Die Summen oben rechts zeigen dann nur die gefundenen Buchungen. Suchst du über mehrere Jahre, stelle vorher den Modus **Zeitraum** ein. Ab v0.7.18 enthält auch der PDF-/CSV-Export nur die Suchtreffer, der Suchbegriff steht dann in der Filterzeile (vorher wurde der ganze Zeitraum exportiert).
 
 ### Sortierung
 
@@ -206,16 +206,17 @@ Die Buttons **📄 PDF** und **CSV** sind immer oben rechts im Journal sichtbar 
 
 ### Was wird exportiert?
 
-Es werden genau die Buchungen exportiert, die der aktuellen Filterauswahl entsprechen: Zeitraum, Art, Kategorie und Zahlungsart werden berücksichtigt.
+Es werden genau die Buchungen exportiert, die der aktuellen Filterauswahl entsprechen: Zeitraum, Art, Kategorie, Zahlungsart und (ab v0.7.18) die Suche werden berücksichtigt.
 
 ### Filterangaben im Export
 
 Der Export dokumentiert welche Filter beim Erstellen aktiv waren:
 
 - **PDF:** Graue Zeile direkt unter dem Zeitraum-Titel, z. B.  
-  `Filter: Nur Einnahmen · Kategorie: Betriebseinnahmen · Nur Unbar`
-- **CSV:** Erste Zeile vor dem Spalten-Header:  
-  `Filter:;Nur Einnahmen · Kategorie: Betriebseinnahmen · Nur Unbar`
+  `Filter: Nur Einnahmen · Kategorie: Betriebseinnahmen · Nur Unbar · Suche: „RE-260042“`
+- **CSV:** Die ersten beiden Zeilen vor dem Spalten-Header nennen Zeitraum und Filter:  
+  `Zeitraum:;Dezember 2026`  
+  `Filter:;Nur Einnahmen · Kategorie: Betriebseinnahmen · Nur Unbar · Suche: „RE-260042“`
 
 Sind keine Filter gesetzt, steht **„Alle Buchungen"**.
 
