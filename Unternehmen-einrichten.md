@@ -298,7 +298,9 @@ Wähle aus, was übernommen werden soll, und klick auf **„Vorschau anzeigen“
 - **Vorhandene Einträge** erkennt RechnungsFee am Artikelcode bzw. an der EAN, sonst an der gleichen Bezeichnung. Kunden erkennt es an der E-Mail-Adresse, sonst am Firmennamen bzw. an Vor- und Nachname. Erkannte Einträge werden nur verknüpft und bleiben unverändert.
 - **Übersprungen** wird, was sich nicht eindeutig zuordnen lässt (z. B. zwei Artikel mit derselben Bezeichnung), Einträge ohne Namen und Artikel mit einem Steuersatz, den es unter MwSt.-Sätze nicht gibt. Die Gründe stehen unter „Einzeln anzeigen“.
 - **Lagerbestände** gelten als Anfangsbestand: Neue Artikel bekommen den Bestand aus helloCash, bei verknüpften Artikeln wird er als Bestandskorrektur „Anfangsbestand aus helloCash“ im Artikel-Verlauf gebucht. Dafür muss die Lagerführung unter Funktionen eingeschaltet sein. Artikel, deren Bestand helloCash nicht führt, bleiben ohne Lagerführung.
-- Die Warengruppe aus helloCash wird als Warengruppe übernommen. Neue Artikel und Kunden bekommen Nummern aus deinen Nummernkreisen.
+- Die Warengruppe aus helloCash wird als Warengruppe übernommen. Die Artikelnummer aus helloCash wird zum **Artikelcode**, die Artikelnummer selbst vergibt dein Nummernkreis.
+- **Neue Kunden behalten ihre Kundennummer aus helloCash**, damit ein Kunde nicht zwei Nummern hat. Ist die Nummer in RechnungsFee schon an einen anderen Kunden vergeben, wird der Kunde übersprungen. Bereits vorhandene Kunden, die nur verknüpft werden, behalten ihre bisherige Nummer, die Vorschau zeigt beide.
+- **Wichtig für den Nummernkreis:** helloCash vergibt Kundennummern als reine Zahlen (1, 2, 3 …). Kunden, die du danach in RechnungsFee anlegst, bekommen ihre Nummer aus dem Nummernkreis. Damit sich das nicht überschneidet, braucht er unter **Einstellungen → Nummernkreise** ein Präfix, z. B. das voreingestellte KD-####. Vergibt dein Nummernkreis reine Zahlen, weist die Übernahme darauf hin.
 
 Danach führt RechnungsFee Artikel, Kunden und Lager. Die Übernahme kannst du jederzeit wiederholen: Bereits verknüpfte Einträge bleiben unberührt, übernommen wird nur, was in helloCash neu dazugekommen ist.
 
