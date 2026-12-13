@@ -115,6 +115,8 @@ Brauchst du verschiedene Erlös-Kategorien auf einer Rechnung – z. B. Einnahme
 - **Teilzahlungen** werden nach dem **noch offenen Betrag je Kategorie** verteilt. Ist eine Kategorie schon voll bezahlt, geht die nächste Zahlung komplett auf die übrigen.
 - Beim **Korrigieren einer Zahlung** kann eine Kategorie nicht mehr bekommen, als ihre Positionen ausmachen – RechnungsFee nennt dann den noch möglichen Betrag.
 
+**Kategorie am Artikel (ab v0.7.18):** Hat ein Artikel im [Artikelstamm](Stammdaten#artikel) eine Erlös-Kategorie, steht sie nach der Auswahl des Artikels gleich bei der Position. Du kannst sie dort trotzdem ändern oder auf „automatisch“ zurücksetzen. Rechnungen aus Angebot, Auftrag, Proforma, Lieferschein oder einer wiederkehrenden Vorlage übernehmen die Kategorie des Artikels für alle Positionen, die noch keine eigene haben.
+
 Bei Sonderfällen (ig. Lieferung, Drittland, Ausfuhr, Reverse Charge, § 4 UStG, Differenzbesteuerung) legt RechnungsFee die Kategorie selbst fest; die Auswahl entfällt dort. Steuerfreie Übungsleiter- und Ehrenamtseinnahmen markierst du an der Kategorie selbst (→ [Kategorien](Kategorien#steuerfreie-einnahmen-nach--3-nr-26--26a-estg)).
 
 ---
