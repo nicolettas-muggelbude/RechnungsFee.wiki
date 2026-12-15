@@ -28,6 +28,18 @@ Daran wird gearbeitet: Damit Smart App Control RechnungsFee zulässt, müssen al
 
 > Davon zu unterscheiden ist die blaue **SmartScreen**-Meldung „Der Computer wurde durch Windows geschützt“. Dort kannst du über **Weitere Informationen → Trotzdem ausführen** fortfahren.
 
+#### Virenscanner meldet RechnungsFee
+
+Einzelne Virenscanner (zum Beispiel bei einer Prüfung auf VirusTotal) melden die Windows-Version gelegentlich als verdächtig. Das ist ein Fehlalarm. Der Rechenkern von RechnungsFee ist in Python geschrieben und entpackt sich beim Start in einen temporären Ordner. Dazu kommen die fehlende Signatur und der Zugriff auf Mail-Zugangsdaten und den Windows-Schlüsselbund (für Mailversand und Rechnungspostfach). Diese Mischung lässt manche Erkennungsregeln anschlagen.
+
+So kannst du selbst prüfen, ob deine Datei echt ist:
+
+- Lade RechnungsFee nur von der [Release-Seite auf GitHub](https://github.com/nicolettas-muggelbude/RechnungsFee/releases) oder der offiziellen Website.
+- Vergleiche die Prüfsumme (SHA256) mit der Datei **SHA256SUMS.txt** beim Release. In PowerShell: `Get-FileHash .\RechnungsFee_X.X.X_x64-setup.exe`
+- Jede Version wird öffentlich in GitHub Actions aus dem Quellcode gebaut, der Ablauf ist beim Release verlinkt nachlesbar.
+
+Schlägt nur ein einzelner Scanner an und stimmt die Prüfsumme, kannst du von einem Fehlalarm ausgehen. Fehlalarme melden wir an den jeweiligen Hersteller ([Issue #692](https://github.com/nicolettas-muggelbude/RechnungsFee/issues/692)).
+
 ### Linux
 Schnellinstallation per Skript (empfohlen):
 ```bash
