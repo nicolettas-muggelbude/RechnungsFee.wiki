@@ -81,6 +81,24 @@ In der Angebots-Detailansicht:
 
 Das Angebots-PDF hat das gleiche Layout wie eine Ausgangsrechnung, zeigt jedoch **„Angebot"** als Dokumententyp und das Gültigkeitsdatum.
 
+Unter **„Verlauf“** in der Detailansicht siehst du, wann das Angebot gedruckt, versendet oder erinnert wurde.
+
+---
+
+## An ein Angebot erinnern
+
+Hat sich der Kunde noch nicht gemeldet, erinnerst du ihn mit **„🔔 Erinnern“** an das Angebot. Den Knopf gibt es bei finalisierten Angeboten mit Status **Offen** oder **Abgelaufen**, solange noch keine Rechnung daraus erstellt wurde.
+
+Im Fenster stehen Empfänger, Betreff und Text aus der Vorlage **Angebotserinnerung** (→ [Mailvorlagen](Unternehmen-einrichten)). Du kannst alles vor dem Versand anpassen.
+
+- **Frist verlängern:** Trag bei Bedarf ein neues „Gültig bis“ ein. RechnungsFee übernimmt es ins Angebot und in den Text der Erinnerung, ein abgelaufenes Angebot ist danach wieder **Offen**. Ist die Frist schon vorbei, musst du eine neue eintragen.
+- **Versand:** wie beim Angebot über SMTP oder Thunderbird mit dem Angebots-PDF als Anhang, über das Standard-Mailprogramm ohne Anhang.
+- Die Erinnerung steht danach im **Verlauf** des Angebots und im Verlauf beim Kunden.
+
+**Dashboard:** Das Widget **„Angebote laufen ab“** zeigt offene Angebote, deren Frist in den nächsten Tagen endet (Standard 7 Tage) oder schon vorbei ist. Ein Klick öffnet das Angebot.
+
+> Abgelaufene Angebote werden nicht gelöscht. Ein verschicktes Angebot ist ein Geschäftsbrief und muss aufbewahrt werden.
+
 ---
 
 ## Rechnung aus Angebot erstellen

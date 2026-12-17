@@ -397,6 +397,7 @@ Für jeden Dokumenttyp kannst du eine eigene Betreff- und Textvorlage hinterlege
 |-----|---------|
 | **Rechnung** | Ausgangsrechnungen und Gutschriften |
 | **Angebot** | Angebote |
+| **Angebotserinnerung** | Erinnerung an ein offenes Angebot (Knopf „🔔 Erinnern“ → [Angebote](Angebote#an-ein-angebot-erinnern)). Hier legst du auch fest, wie viele Tage vor Ablauf das Dashboard ein Angebot anzeigt (Standard 7) |
 | **Proforma** | Proforma-Rechnungen |
 | **Auftrag** | Auftragsbestätigungen |
 | **Mahnung** | Mahnungs-Mails aller Stufen (SMTP und Mailprogramm) – eine Betreff-Vorlage der Mahnstufe hat Vorrang. Eigene Platzhalter: `{bezeichnung}`, `{stufe}`, `{mahnnummer}`, `{rechnungsnummer}`, `{kunde}`, `{firmenname}` |
